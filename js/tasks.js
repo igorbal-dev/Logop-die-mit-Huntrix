@@ -148,6 +148,8 @@
   }
   const svgEl = html => { const d = SA.el('div', ''); d.innerHTML = html; return d; };
   const place = (el, css) => { el.style.cssText = 'position:absolute;' + css; return el; };
+  /* для новых игр в других файлах (js/breath2.js и т. п.) */
+  X.breathGame = breathGame; X.svgEl = svgEl; X.place = place;
 
   /* 1. Pusteblume — длинный плавный выдох: пушинки улетают */
   X.dandelion = (o = {}) => { const per = o.level > 0 ? 200 : 130; return breathGame({id: 'pusteblume', intro: 't1_puste_intro', again: 't1_puste2', ru: 't1_ru_puste', scene(b){
@@ -490,6 +492,7 @@
     return firstOk;
   }
   /* знакомство с животными (учим слова — незнание слова не ошибка) — один раз за упражнение */
+  X.answer = answer; X.row = row;      /* для заданий в js/tasks2.js */
   X.animalsIntro = async () => {
     if (!X.once('tiere_intro')) return;
     const b = board(), r = SA.el('div', 'cards'); b.appendChild(r);
