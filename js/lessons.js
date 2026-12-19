@@ -42,7 +42,7 @@
     T.body(1, 'bye'); await say('t1_ende');
   };
   /* «Немецкий уголок» (с 19.12): у Эмили немецкий слабее русского — в каждой станции «слушаем» после звуков
-     одна короткая языковая игра (понимание слов, цвета, счёт, предлоги, глаголы, рифмы, один/много, что лишнее).
+     одна короткая языковая игра (понимание слов, цвета, счёт, предлоги, глаголы, рифмы, один/много, что лишнее, кто как говорит, большой/маленький).
      Каждый раз другая (X.pickFresh), 2 раунда. Ответ нажатием — объективно. */
   const LANG = {
     quatsch: () => { const ws = X.MEHRZAHL.length ? [...X.MEHRZAHL, ...Object.keys(SA.WORDS).filter(w => SA.hasPic(w) && A.LINES['t2_n_' + w])] : ['ball']; return X.quatsch(SA.pick(ws), Math.random() < 0.5); },
@@ -52,6 +52,8 @@
     passt: () => X.passtRandom(),
     reim: () => X.reimRandom(),
     verb: o => X.verbRandom(o),
+    tier: o => X.tierRandom(o),
+    gross: () => X.gross(SA.pick(X.GROSS)),
     wo: o => X.wo(SA.pick(o.level > 0 ? X.WO : ['auf', 'unter', 'in']), o)
   };
   const langCorner = (planned) => { const k = X.pickFresh('sa-lang-last', Object.keys(LANG), [planned || 'quatsch'], P.prog().cycle || P.prog().lesson > 1 ? 1 : 0)[0]; return [LANG[k], LANG[k]]; };

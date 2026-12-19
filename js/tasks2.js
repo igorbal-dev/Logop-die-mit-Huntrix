@@ -190,6 +190,38 @@
     return X.verb(right, SA.shuffle(X.VERBEN.filter(v => v !== right && !(NEARV[right] || []).includes(v))).slice(0, o.level > 0 ? 2 : 1));
   };
 
+  /* ---------- 8а. Кто как говорит: Wer macht Wau, wau? (19.12) ----------
+     Mira говорит звук животного по-немецки, Эмили находит животное; русская подсказка — русским звукоподражанием
+     («гав-гав»), которое она знает; после ответа — образец фразы с артиклем («Der Hund macht Wau, wau!»). */
+  X.TIERE = ['hund', 'katze', 'kuh', 'schaf', 'frosch', 'hahn', 'esel', 'schwein', 'vogel', 'biene', 'gans'].filter(w => SA.hasPic(w));
+  X.tierlaut = async (right, wrongs) => {
+    const order = SA.shuffle([right, ...wrongs]);
+    const b = X.board(), cards = X.row(b, order.map(w => SA.pic(w)));
+    if (order.length > 2) cards.forEach(c => { c.style.flexBasis = '29%'; });
+    X.help(2, ['t2_tier_intro']);
+    if (X.once('tierlaut')){ T.body(2, 'point'); await say('t2_tier_intro'); }
+    T.body(2, 'listen');
+    const first = await X.answer(cards, order.indexOf(right), {cue: () => say('t2_tier_' + right), prompts: [null, 't2_tier2_' + right, 't2_ru_tier_' + right]}, {block: 'listen', id: 'tier:' + right});
+    if (first !== null){ T.body(2, 'point'); await say('t2_tiern_' + right); }
+  };
+  X.tierRandom = (o = {}) => {
+    const right = SA.pick(X.TIERE);
+    return X.tierlaut(right, SA.shuffle(X.TIERE.filter(w => w !== right)).slice(0, o.level > 0 ? 2 : 1));
+  };
+
+  /* ---------- 8б. Groß oder klein? (19.12) — одна и та же картинка большая и маленькая; «Wo ist der kleine Ball?» ---------- */
+  X.GROSS = ['ball', 'hund', 'katze', 'haus', 'auto', 'baum', 'apfel', 'fisch', 'teddy', 'maus', 'elefant', 'stern'].filter(w => inW(w) && (SA.hasPic(w) || w === 'stern'));
+  X.gross = async (word, big = Math.random() < 0.5) => {
+    const order = SA.shuffle([true, false]);                     /* true — большая картинка */
+    const b = X.board(), cards = X.row(b, order.map(() => pic(word)));
+    cards.forEach((c, i) => { const p = c.firstElementChild; if (p && !order[i]){ p.style.transform = 'scale(.5)'; p.style.transformOrigin = '50% 70%'; } });
+    X.help(2, ['t2_gross_intro']);
+    if (X.once('gross')){ T.body(2, 'point'); await say('t2_gross_intro'); }
+    T.body(2, 'listen');
+    const k = big ? 'gross' : 'klein';
+    await X.answer(cards, order.indexOf(big), {cue: () => say(`t2_${k}_${word}`), prompts: [null, `t2_${k}2`, `t2_ru_${k}`]}, {block: 'listen', id: `${k}:${word}`});
+  };
+
   /* ---------- 9. Один или много ---------- */
   X.MEHRZAHL = ['hase', 'ball', 'apfel', 'blume', 'fisch', 'katze', 'schuh', 'stern', 'auto', 'ente', 'kerze', 'banane', 'maus', 'keks'].filter(inW);
   /* viele: true — «Viele Hasen!», false — «Ein Hase.»; не задано — случайно */

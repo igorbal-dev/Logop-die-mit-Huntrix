@@ -8276,6 +8276,376 @@
    "t": 2,
    "lang": "ru",
    "text": "Что любит пчела?"
+  },
+  "t2_tier_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hör gut zu! Welches Tier macht das? Tipp auf das Tier."
+  },
+  "t2_tier_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Wau, wau?"
+  },
+  "t2_tier2_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wau, wau! Welches Tier ist das?"
+  },
+  "t2_ru_tier_hund": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «гав-гав»? Покажи."
+  },
+  "t2_tiern_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Der Hund macht Wau, wau!"
+  },
+  "t2_tier_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Miau?"
+  },
+  "t2_tier2_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Miau! Welches Tier ist das?"
+  },
+  "t2_ru_tier_katze": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «мяу»? Покажи."
+  },
+  "t2_tiern_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Die Katze macht Miau!"
+  },
+  "t2_tier_kuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Muh?"
+  },
+  "t2_tier2_kuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Muh! Welches Tier ist das?"
+  },
+  "t2_ru_tier_kuh": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «му-у»? Покажи."
+  },
+  "t2_tiern_kuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Die Kuh macht Muh!"
+  },
+  "t2_tier_schaf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Mäh?"
+  },
+  "t2_tier2_schaf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Mäh! Welches Tier ist das?"
+  },
+  "t2_ru_tier_schaf": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «бе-е»? Покажи."
+  },
+  "t2_tiern_schaf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Schaf macht Mäh!"
+  },
+  "t2_tier_frosch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Quak, quak?"
+  },
+  "t2_tier2_frosch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Quak, quak! Welches Tier ist das?"
+  },
+  "t2_ru_tier_frosch": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «ква-ква»? Покажи."
+  },
+  "t2_tiern_frosch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Der Frosch macht Quak, quak!"
+  },
+  "t2_tier_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Kikeriki?"
+  },
+  "t2_tier2_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kikeriki! Welches Tier ist das?"
+  },
+  "t2_ru_tier_hahn": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «кукареку»? Покажи."
+  },
+  "t2_tiern_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Der Hahn macht Kikeriki!"
+  },
+  "t2_tier_esel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht I-a, i-a?"
+  },
+  "t2_tier2_esel": {
+   "t": 2,
+   "lang": "de",
+   "text": "I-a, i-a! Welches Tier ist das?"
+  },
+  "t2_ru_tier_esel": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «иа-иа»? Покажи."
+  },
+  "t2_tiern_esel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Der Esel macht I-a, i-a!"
+  },
+  "t2_tier_schwein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Oink, oink?"
+  },
+  "t2_tier2_schwein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Oink, oink! Welches Tier ist das?"
+  },
+  "t2_ru_tier_schwein": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «хрю-хрю»? Покажи."
+  },
+  "t2_tiern_schwein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Schwein macht Oink, oink!"
+  },
+  "t2_tier_vogel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Piep, piep?"
+  },
+  "t2_tier2_vogel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Piep, piep! Welches Tier ist das?"
+  },
+  "t2_ru_tier_vogel": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «чик-чирик»? Покажи."
+  },
+  "t2_tiern_vogel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Der Vogel macht Piep, piep!"
+  },
+  "t2_tier_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Summ, summ?"
+  },
+  "t2_tier2_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Summ, summ! Welches Tier ist das?"
+  },
+  "t2_ru_tier_biene": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «жу-жу»? Покажи."
+  },
+  "t2_tiern_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Die Biene macht Summ, summ!"
+  },
+  "t2_tier_gans": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht Schnatter, schnatter?"
+  },
+  "t2_tier2_gans": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schnatter, schnatter! Welches Tier ist das?"
+  },
+  "t2_ru_tier_gans": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «га-га-га»? Покажи."
+  },
+  "t2_tiern_gans": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Die Gans macht Schnatter, schnatter!"
+  },
+  "t2_gross_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Groß oder klein? Hör gut zu und tipp auf das richtige Bild."
+  },
+  "t2_gross2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf das große Bild!"
+  },
+  "t2_klein2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf das kleine Bild!"
+  },
+  "t2_ru_gross": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи большую картинку."
+  },
+  "t2_ru_klein": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи маленькую картинку."
+  },
+  "t2_gross_ball": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Ball?"
+  },
+  "t2_klein_ball": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Ball?"
+  },
+  "t2_gross_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Hund?"
+  },
+  "t2_klein_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Hund?"
+  },
+  "t2_gross_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist die große Katze?"
+  },
+  "t2_klein_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist die kleine Katze?"
+  },
+  "t2_gross_haus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist das große Haus?"
+  },
+  "t2_klein_haus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist das kleine Haus?"
+  },
+  "t2_gross_auto": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist das große Auto?"
+  },
+  "t2_klein_auto": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist das kleine Auto?"
+  },
+  "t2_gross_baum": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Baum?"
+  },
+  "t2_klein_baum": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Baum?"
+  },
+  "t2_gross_apfel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Apfel?"
+  },
+  "t2_klein_apfel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Apfel?"
+  },
+  "t2_gross_fisch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Fisch?"
+  },
+  "t2_klein_fisch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Fisch?"
+  },
+  "t2_gross_teddy": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Teddy?"
+  },
+  "t2_klein_teddy": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Teddy?"
+  },
+  "t2_gross_maus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist die große Maus?"
+  },
+  "t2_klein_maus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist die kleine Maus?"
+  },
+  "t2_gross_elefant": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Elefant?"
+  },
+  "t2_klein_elefant": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Elefant?"
+  },
+  "t2_gross_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der große Stern?"
+  },
+  "t2_klein_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der kleine Stern?"
   }
  }
 }
