@@ -67,6 +67,20 @@ def level_fix(f, target=-16.0):
     os.replace(tmp, f)
 
 
+def cut_syllable(src, dst, n=2):
+    """n-й слог цепочки вроде «Ra, ra, ra.» — между паузами. Слог отдельно голос произносит хуже (R в начале фразы
+    выходит глухим, слышится «Ha»), а в цепочке — чисто; вырезанный слог звучит так же, как в цепочке."""
+    out = subprocess.run(['ffmpeg', '-hide_banner', '-i', src, '-af', 'silencedetect=noise=-38dB:d=0.06', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    ss = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', out)]
+    se = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', out)]
+    gaps = [(s, e) for s, e in zip(ss, se) if s > 0.15]
+    if len(gaps) < n: raise RuntimeError(f'в цепочке нет {n} пауз')
+    a = 0.0 if n == 1 else gaps[n - 2][1] - 0.02
+    b = gaps[n - 1][0] + 0.03
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', src,
+                    '-af', f'afade=t=in:d=0.01,afade=t=out:st={b - a - 0.03:.3f}:d=0.03', '-ar', '24000', '-ac', '1', '-b:a', '48k', dst], check=True)
+
+
 def pcm16k(f):
     import numpy as np
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout
@@ -85,7 +99,7 @@ class Checker:
 
     def __call__(self, f, text, lang):
         import numpy as np
-        y = pcm16k(f)
+        y = np.clip(pcm16k(f), -1.0, 1.0)              # после пересэмплирования пики бывают чуть выше 1 — DNSMOS тогда падает
         if len(y) < 1600: return {'hyp': '', 'cer': 1.0, 'mos': 0, 'dur': 0}
         short = len(norm(text)) <= 6
         # короткое слово/слог: подсказываем распознавателю ожидаемый текст (иначе «Ma» он слышит как что угодно)
@@ -171,6 +185,20 @@ async def main():
             fx.write(await fx.sound(line['synth'], synth, v['voice']), snd(k), line['synth'])
             rep[k] = {'text': line['text'], 'hyp': '(звук)', 'cer': 0.0, 'mos': None, 'eng': 'fx'}
             print(f'[{i + 1}/{len(todo)}] {k}: звук «{line["synth"]}» из голоса', flush=True)
+            continue
+        if line.get('cut'):
+            # слог вырезается из цепочки (line['cut'] = «Ra, ra, ra.»), цепочка проверяется распознаванием целиком
+            try:
+                raw, out = os.path.join(tmp, f'{k}_raw.mp3'), os.path.join(tmp, f'{k}.mp3')
+                await synth(line['cut'], v['voice'], v.get('rate', '+0%'), v.get('pitch', '+0Hz'), raw)
+                ffmpeg_clean(raw, out)
+                r = chk(out, line['cut'], line['lang']) if chk else {'cer': 0, 'hyp': '', 'mos': None}
+                cut_syllable(out, snd(k), int(line.get('cut_n', 2)))
+                level_fix(snd(k))
+            except RuntimeError as e:
+                print(f'[{i + 1}/{len(todo)}] {k}: ОШИБКА {e}', flush=True); continue
+            rep[k] = {'text': line['text'], 'hyp': f'(слог из «{r["hyp"]}»)', 'cer': r['cer'], 'mos': r['mos'], 'eng': 'cut', 'voice': v['voice']}
+            print(f'[{i + 1}/{len(todo)}] {k}: слог из «{line["cut"]}» -> «{r["hyp"]}» cer {r["cer"]}', flush=True)
             continue
         if a.check:
             if os.path.exists(snd(k)) and chk: rep[k] = dict(chk(snd(k), line.get('expect', line['text']), line['lang']), text=line['text'], tries=rep.get(k, {}).get('tries', 1))

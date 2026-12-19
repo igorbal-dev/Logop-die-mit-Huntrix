@@ -5092,7 +5092,12 @@
   "t3_s_fee": {
    "t": 3,
    "lang": "de",
-   "text": "Das ist eine Fee."
+   "text": "Das ist eine Fee.",
+   "alts": [
+    "Das ist eine Fee!",
+    "Das ist eine Feh.",
+    "Das ist eine Feeh."
+   ]
   },
   "t2_w_fee": {
    "t": 2,
@@ -5102,7 +5107,12 @@
   "t2_n_fee": {
    "t": 2,
    "lang": "de",
-   "text": "Das ist eine Fee."
+   "text": "Das ist eine Fee.",
+   "alts": [
+    "Das ist eine Fee!",
+    "Das ist eine Feh.",
+    "Das ist eine Feeh."
+   ]
   },
   "t2_pl_fee": {
    "t": 2,
@@ -5252,7 +5262,12 @@
   "t2_pl_schirm": {
    "t": 2,
    "lang": "de",
-   "text": "Viele Schirme!"
+   "text": "Viele Schirme!",
+   "alts": [
+    "Viele Schirme.",
+    "Viele, Schirme!",
+    "Vihle Schirme!"
+   ]
   },
   "t3_w_roller": {
    "t": 3,
@@ -5377,7 +5392,12 @@
   "t2_pl_becher": {
    "t": 2,
    "lang": "de",
-   "text": "Viele Becher!"
+   "text": "Viele Becher!",
+   "alts": [
+    "Viele Becher.",
+    "Viele, Becher!",
+    "Vihle Becher!"
+   ]
   },
   "t3_w_kirsche": {
    "t": 3,
@@ -5828,9 +5848,7 @@
    "t": 2,
    "lang": "de",
    "text": "Rah!",
-   "alts": [
-    "Ra!"
-   ],
+   "cut": "Ra, ra, ra.",
    "expect": "Ra"
   },
   "t2_s_za": {
@@ -5923,7 +5941,7 @@
    "t": 3,
    "lang": "de",
    "text": "Saa, schaa, saa, schaa.",
-   "expect": "Sa scha sa scha"
+   "expect": "Za scha za scha"
   },
   "t3_r_zs": {
    "t": 3,
@@ -7276,7 +7294,8 @@
   "t2_st_rakete_2": {
    "t": 2,
    "lang": "de",
-   "text": "Drei, zwei, eins, los! Die Rakete fliegt hoch."
+   "text": "Drei, zwei, eins, los! Die Rakete fliegt hoch.",
+   "expect": "3, 2, 1, los! Die Rakete fliegt hoch."
   },
   "t2_st_rakete_3": {
    "t": 2,

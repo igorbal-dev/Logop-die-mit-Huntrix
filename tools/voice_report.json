@@ -89,6 +89,26 @@
   "tries": 2,
   "voice": "de-DE-AmalaNeural"
  },
+ "t1_drachen2": {
+  "cer": 0.0,
+  "dur": 1.58,
+  "eng": "edge1",
+  "hyp": "Mehr Wind für den Drachen.",
+  "mos": 3.33,
+  "text": "Mehr Wind für den Drachen!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_drachen_intro": {
+  "cer": 0.0,
+  "dur": 6.04,
+  "eng": "edge1",
+  "hyp": "Wir lassen den Drachen steigen.  Puste kräftig, dann fliegt er ganz hoch.",
+  "mos": 3.39,
+  "text": "Wir lassen den Drachen steigen! Puste kräftig, dann fliegt er ganz hoch.",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
  "t1_ende": {
   "cer": 0.04,
   "dur": 3.34,
@@ -96,6 +116,26 @@
   "hyp": "Das war Mundtornen. Bis gleich.",
   "mos": 3.4,
   "text": "Das war Mund-Turnen. Bis gleich!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_feder2": {
+  "cer": 0.0,
+  "dur": 3.08,
+  "eng": "edge1",
+  "hyp": "Weiter pusten, die Feder soll oben bleiben.",
+  "mos": 3.27,
+  "text": "Weiter pusten, die Feder soll oben bleiben!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_feder_intro": {
+  "cer": 0.0,
+  "dur": 6.88,
+  "eng": "edge1",
+  "hyp": "Schau, eine Feder.  Puste lange und ruhig, dann fliegt sie hoch bis zur Wolke.",
+  "mos": 3.41,
+  "text": "Schau, eine Feder! Puste lange und ruhig, dann fliegt sie hoch bis zur Wolke.",
   "tries": 1,
   "voice": "de-DE-AmalaNeural"
  },
@@ -286,6 +326,36 @@
   "hyp": "Spitze Lippen, wie ein Küsschen.",
   "mos": 3.13,
   "text": "Spitze Lippen, wie ein Küsschen!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_lagerfeuer2": {
+  "cer": 0.0,
+  "dur": 2.98,
+  "eng": "edge1",
+  "hyp": "Sanft weiterpusten, das Feuer wächst.",
+  "mos": 3.24,
+  "text": "Sanft weiterpusten, das Feuer wächst!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_lagerfeuer_ende": {
+  "cer": 0.0,
+  "dur": 2.91,
+  "eng": "edge1",
+  "hyp": "MMM, jetzt ist es schön warm.",
+  "mos": 3.09,
+  "text": "Mmm, jetzt ist es schön warm!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_lagerfeuer_intro": {
+  "cer": 0.0,
+  "dur": 6.81,
+  "eng": "edge1",
+  "hyp": "Das Feuer ist noch ganz klein.  Puste sanft und lange, dann wird es groß und warm.",
+  "mos": 3.14,
+  "text": "Das Feuer ist noch ganz klein. Puste sanft und lange, dann wird es groß und warm.",
   "tries": 1,
   "voice": "de-DE-AmalaNeural"
  },
@@ -585,6 +655,26 @@
   "tries": 1,
   "voice": "de-DE-AmalaNeural"
  },
+ "t1_papierflieger2": {
+  "cer": 0.0,
+  "dur": 2.66,
+  "eng": "edge1",
+  "hyp": "Puste, der Flieger will noch weiter.",
+  "mos": 3.34,
+  "text": "Puste, der Flieger will noch weiter!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_papierflieger_intro": {
+  "cer": 0.0,
+  "dur": 5.62,
+  "eng": "edge1",
+  "hyp": "Ein Papierflieger.  Puste lange, dann fliegt er über alle Häuser.",
+  "mos": 3.3,
+  "text": "Ein Papierflieger! Puste lange, dann fliegt er über alle Häuser.",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
  "t1_pfannkuchen": {
   "cer": 0.0,
   "dur": 5.73,
@@ -805,6 +895,26 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t1_ru_drachen": {
+  "cer": 0.0,
+  "dur": 3.74,
+  "eng": "edge1",
+  "hyp": "Подуй сильно-сильно, как ветер, и змей взлетит в небо.",
+  "mos": 3.21,
+  "text": "Подуй сильно-сильно, как ветер, — и змей взлетит в небо!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t1_ru_feder": {
+  "cer": 0.02,
+  "dur": 3.39,
+  "eng": "edge1",
+  "hyp": "Дуй долго и ровно, чтобы перышко взлетело к облачку",
+  "mos": 2.84,
+  "text": "Дуй долго и ровно, чтобы пёрышко взлетело к облачку!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t1_ru_floete": {
   "cer": 0.0,
   "dur": 2.79,
@@ -875,6 +985,16 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t1_ru_lagerfeuer": {
+  "cer": 0.02,
+  "dur": 3.37,
+  "eng": "edge1",
+  "hyp": "Дуй на костер мягко и долго, чтобы огонь разгорелся.",
+  "mos": 2.99,
+  "text": "Дуй на костёр мягко и долго, чтобы огонь разгорелся!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t1_ru_loewe": {
   "cer": 0.0,
   "dur": 2.1,
@@ -932,6 +1052,16 @@
   "hyp": "ТСС, не говори, просто подуй.",
   "mos": 2.66,
   "text": "Тсс, не говори — просто подуй!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t1_ru_papierflieger": {
+  "cer": 0.02,
+  "dur": 3.59,
+  "eng": "edge1",
+  "hyp": "Дуй долго-долго, чтобы самолетик пролетел над домиками.",
+  "mos": 2.61,
+  "text": "Дуй долго-долго, чтобы самолётик пролетел над домиками!",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -1025,6 +1155,16 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t1_ru_schmetterling": {
+  "cer": 0.0,
+  "dur": 4.29,
+  "eng": "edge1",
+  "hyp": "Вдохни носом и подуй, бабочка перелетит на следующий цветок.",
+  "mos": 3.21,
+  "text": "Вдохни носом и подуй — бабочка перелетит на следующий цветок!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t1_ru_spiegel": {
   "cer": 0.0,
   "dur": 2.38,
@@ -1064,6 +1204,16 @@
   "text": "Язык как часики: влево, вправо!",
   "tries": 1,
   "voice": "de-DE-SeraphinaMultilingualNeural"
+ },
+ "t1_ru_watte": {
+  "cer": 0.0,
+  "dur": 7.18,
+  "eng": "edge1",
+  "hyp": "Дуй коротко и сильно, ПФ  ПФ  Сдуй все ватные шарики в корзинку",
+  "mos": 3.15,
+  "text": "Дуй коротко и сильно: пф! пф! — сдуй все ватные шарики в корзинку!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
  },
  "t1_ru_wechsel": {
   "cer": 0.0,
@@ -1195,6 +1345,26 @@
   "tries": 1,
   "voice": "de-DE-AmalaNeural"
  },
+ "t1_schmetterling2": {
+  "cer": 0.0,
+  "dur": 2.55,
+  "eng": "edge1",
+  "hyp": "Luft holen, und noch eine Blume.",
+  "mos": 2.05,
+  "text": "Luft holen, und noch eine Blume!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_schmetterling_intro": {
+  "cer": 0.0,
+  "dur": 6.73,
+  "eng": "edge1",
+  "hyp": "Der Schmetterling will zu den Blumen.  Einmal pusten, und er fliegt zur nächsten Blume.",
+  "mos": 2.97,
+  "text": "Der Schmetterling will zu den Blumen. Einmal pusten, und er fliegt zur nächsten Blume.",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
  "t1_schsch": {
   "cer": 0.0,
   "eng": "fx",
@@ -1316,6 +1486,26 @@
   "hyp": "Tick, tack, tick, tack.",
   "mos": 2.96,
   "text": "Tick, tack, tick, tack!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_watte2": {
+  "cer": 0.0,
+  "dur": 3.07,
+  "eng": "edge1",
+  "hyp": "Kurz und kräftig. Das nächste Bällchen.",
+  "mos": 2.99,
+  "text": "Kurz und kräftig: das nächste Bällchen!",
+  "tries": 1,
+  "voice": "de-DE-AmalaNeural"
+ },
+ "t1_watte_intro": {
+  "cer": 0.0,
+  "dur": 10.06,
+  "eng": "edge1",
+  "hyp": "Auf dem Tisch liegen Wattebällchen.  Puste kurz und kräftig, pf.  pf.  Dann fallen sie in den Korb.",
+  "mos": 3.23,
+  "text": "Auf dem Tisch liegen Wattebällchen. Puste kurz und kräftig: Pf! Pf! Dann fallen sie in den Korb.",
   "tries": 1,
   "voice": "de-DE-AmalaNeural"
  },
@@ -2199,6 +2389,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_klatsch_f": {
+  "cer": 0.0,
+  "dur": 4.16,
+  "eng": "edge1",
+  "hyp": "Wenn du hörst, klatsch auf die Hand.",
+  "mos": 2.83,
+  "text": "Wenn du Fff hörst, klatsch auf die Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klatsch_l": {
+  "cer": 0.04,
+  "dur": 2.98,
+  "eng": "edge1",
+  "hyp": "Wenn du la hörst, klatsch auf die Hand.",
+  "mos": 3.21,
+  "text": "Wenn du Lah hörst, klatsch auf die Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_klatsch_m": {
   "cer": 0.0,
   "dur": 3.44,
@@ -2206,6 +2416,16 @@
   "hyp": "Wenn du MMMM hörst, klatsch auf die Hand.",
   "mos": 2.9,
   "text": "Wenn du Mmm hörst, klatsch auf die Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klatsch_s": {
+  "cer": 0.0,
+  "dur": 4.53,
+  "eng": "edge1",
+  "hyp": "Wenn du die Schlange hörst, klatsch auf die Hand.",
+  "mos": 2.37,
+  "text": "Wenn du die Schlange hörst, Sss, klatsch auf die Hand!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2741,12 +2961,12 @@
  },
  "t2_n_fee": {
   "cer": 0.17,
-  "dur": 1.38,
+  "dur": 1.49,
   "eng": "edge1",
   "hyp": "Das ist eine Vieh.",
-  "mos": 2.85,
+  "mos": 2.96,
   "text": "Das ist eine Fee.",
-  "tries": 3,
+  "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
  "t2_n_fenster": {
@@ -3960,13 +4180,13 @@
   "voice": "de-DE-KatjaNeural"
  },
  "t2_pl_becher": {
-  "cer": 0.45,
-  "dur": 1.06,
+  "cer": 0.0,
+  "dur": 1.11,
   "eng": "edge1",
-  "hyp": "Fühle besser.",
-  "mos": 2.97,
+  "hyp": "Viele Becher.",
+  "mos": 2.86,
   "text": "Viele Becher!",
-  "tries": 3,
+  "tries": 4,
   "voice": "de-DE-KatjaNeural"
  },
  "t2_pl_bett": {
@@ -4770,13 +4990,13 @@
   "voice": "de-DE-KatjaNeural"
  },
  "t2_pl_schirm": {
-  "cer": 0.42,
-  "dur": 1.28,
+  "cer": 0.0,
+  "dur": 1.14,
   "eng": "edge1",
-  "hyp": "Fie la chame.",
-  "mos": 2.38,
+  "hyp": "Viele Schirme",
+  "mos": 2.56,
   "text": "Viele Schirme!",
-  "tries": 2,
+  "tries": 4,
   "voice": "de-DE-KatjaNeural"
  },
  "t2_pl_schlange": {
@@ -5469,6 +5689,26 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_klatsch_f": {
+  "cer": 0.0,
+  "dur": 3.54,
+  "eng": "edge1",
+  "hyp": "Услышишь?  Хлопни по ладошке.",
+  "mos": 2.86,
+  "text": "Услышишь «ффф» — хлопни по ладошке!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_klatsch_l": {
+  "cer": 0.04,
+  "dur": 3.04,
+  "eng": "edge1",
+  "hyp": "Услышишь Лу, хлопни по ладошке.",
+  "mos": 3.25,
+  "text": "Услышишь «ла» — хлопни по ладошке!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_klatsch_m": {
   "cer": 0.0,
   "dur": 3.45,
@@ -5476,6 +5716,16 @@
   "hyp": "Услышишь МММММ, хлопни по ладошке.",
   "mos": 3.14,
   "text": "Услышишь «ммм» — хлопни по ладошке!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_klatsch_s": {
+  "cer": 0.03,
+  "dur": 4.08,
+  "eng": "edge1",
+  "hyp": "Услышишь змейку?  Сссссс.  Хлопни по ладошке.",
+  "mos": 2.34,
+  "text": "Услышишь змейку «ссс» — хлопни по ладошке!",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -5536,6 +5786,326 @@
   "hyp": "Это змея или поезд.  Нажми.",
   "mos": 2.79,
   "text": "Это змея или поезд? Нажми!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_frosch_q1": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Кто сидит у воды?",
+  "mos": 3.18,
+  "text": "Кто сидит у воды?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_frosch_q2": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Что появилось на небе?",
+  "mos": 2.83,
+  "text": "Что появилось на небе?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_frosch_q3": {
+  "cer": 0.0,
+  "dur": 1.7,
+  "eng": "edge1",
+  "hyp": "На кого прыгнула лягушка?",
+  "mos": 2.63,
+  "text": "На кого прыгнула лягушка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_frosch_q4": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Кто говорит «ква»?",
+  "mos": 2.85,
+  "text": "Кто говорит «ква»?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_kuh_q1": {
+  "cer": 0.0,
+  "dur": 1.77,
+  "eng": "edge1",
+  "hyp": "У кого день рождения?",
+  "mos": 3.03,
+  "text": "У кого день рождения?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_kuh_q2": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Что принесла кошка?",
+  "mos": 3.0,
+  "text": "Что принесла кошка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_kuh_q3": {
+  "cer": 0.06,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Кто принес печенье?",
+  "mos": 2.69,
+  "text": "Кто принёс печенье?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_kuh_q4": {
+  "cer": 0.14,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Что принес песик?",
+  "mos": 2.61,
+  "text": "Что принёс пёсик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_loewe_q1": {
+  "cer": 0.0,
+  "dur": 1.62,
+  "eng": "edge1",
+  "hyp": "Кто хочет кушать?",
+  "mos": 3.32,
+  "text": "Кто хочет кушать?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_loewe_q2": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Что ест лев?",
+  "mos": 3.13,
+  "text": "Что ест лев?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_loewe_q3": {
+  "cer": 0.0,
+  "dur": 1.29,
+  "eng": "edge1",
+  "hyp": "Чем ест лев?",
+  "mos": 3.26,
+  "text": "Чем ест лев?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_loewe_q4": {
+  "cer": 0.0,
+  "dur": 2.07,
+  "eng": "edge1",
+  "hyp": "Что светит вечером в комнате?",
+  "mos": 3.19,
+  "text": "Что светит вечером в комнате?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_mama_q1": {
+  "cer": 0.08,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Кто зовет маму?",
+  "mos": 2.78,
+  "text": "Кто зовёт маму?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_mama_q2": {
+  "cer": 0.0,
+  "dur": 1.77,
+  "eng": "edge1",
+  "hyp": "Кого спросил мышонок?",
+  "mos": 2.78,
+  "text": "Кого спросил мышонок?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_mama_q3": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Что принесла мама?",
+  "mos": 3.0,
+  "text": "Что принесла мама?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_mama_q4": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Что светит ночью?",
+  "mos": 3.13,
+  "text": "Что светит ночью?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_rakete_q1": {
+  "cer": 0.0,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Кто летит на ракете?",
+  "mos": 2.87,
+  "text": "Кто летит на ракете?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_rakete_q2": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Куда летит ракета?",
+  "mos": 2.98,
+  "text": "Куда летит ракета?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_rakete_q3": {
+  "cer": 0.0,
+  "dur": 1.31,
+  "eng": "edge1",
+  "hyp": "Что нашёл Мишка?",
+  "mos": 2.68,
+  "text": "Что нашёл мишка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_rakete_q4": {
+  "cer": 0.07,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "На чем летит Мишка?",
+  "mos": 3.11,
+  "text": "На чём летит мишка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schaf_q1": {
+  "cer": 0.0,
+  "dur": 3.29,
+  "eng": "edge1",
+  "hyp": "Что нашла овечка?  Покажи.",
+  "mos": 2.94,
+  "text": "Что нашла овечка? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schaf_q2": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Кто сидит на кораблике?",
+  "mos": 2.96,
+  "text": "Кто сидит на кораблике?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schaf_q3": {
+  "cer": 0.0,
+  "dur": 1.89,
+  "eng": "edge1",
+  "hyp": "Куда побежала овечка?",
+  "mos": 2.99,
+  "text": "Куда побежала овечка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schaf_q4": {
+  "cer": 0.07,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Кто нашел ботинок?",
+  "mos": 3.14,
+  "text": "Кто нашёл ботинок?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_sonne_q1": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Что съела мышка?",
+  "mos": 3.0,
+  "text": "Что съела мышка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_sonne_q2": {
+  "cer": 0.08,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Что пьет мышка?",
+  "mos": 3.33,
+  "text": "Что пьёт мышка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_sonne_q3": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Кто вышел из домика?",
+  "mos": 2.58,
+  "text": "Кто вышел из домика?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_sonne_q4": {
+  "cer": 0.0,
+  "dur": 1.66,
+  "eng": "edge1",
+  "hyp": "Что светит на небе?",
+  "mos": 3.26,
+  "text": "Что светит на небе?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_teddy_q1": {
+  "cer": 0.09,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Кому едет Эдди?",
+  "mos": 2.87,
+  "text": "К кому едет Тедди?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_teddy_q2": {
+  "cer": 0.08,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "На чем едет Тедди?",
+  "mos": 2.83,
+  "text": "На чём едет Тедди?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_teddy_q3": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Что собрал Тедди?",
+  "mos": 2.95,
+  "text": "Что собрал Тедди?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_teddy_q4": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Что стоит на столе?",
+  "mos": 3.15,
+  "text": "Что стоит на столе?",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -5839,6 +6409,16 @@
   "tries": 2,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_s_ha": {
+  "cer": 0.0,
+  "dur": 0.54,
+  "eng": "edge1",
+  "hyp": "Ha",
+  "mos": 2.53,
+  "text": "Hah!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_s_ka": {
   "cer": 0.0,
   "dur": 0.49,
@@ -5919,6 +6499,14 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_s_ra": {
+  "cer": 0.17,
+  "eng": "cut",
+  "hyp": "(слог из «Ha, ra, ra.»)",
+  "mos": 3.04,
+  "text": "Rah!",
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_s_sa": {
   "cer": 0.0,
   "dur": 0.45,
@@ -5945,6 +6533,16 @@
   "eng": "edge1",
   "hyp": "Schoh!",
   "mos": 2.49,
+  "text": "Schoh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_s_scho2": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Schoh!",
+  "mos": 3.02,
   "text": "Schoh!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
@@ -5996,6 +6594,16 @@
   "hyp": "Tah!",
   "mos": 3.14,
   "text": "Tah!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_s_za": {
+  "cer": 0.0,
+  "dur": 0.53,
+  "eng": "edge1",
+  "hyp": "Za",
+  "mos": 3.09,
+  "text": "Zah!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6122,6 +6730,1034 @@
   "hyp": "(звук)",
   "mos": null,
   "text": "ssss (звук)"
+ },
+ "t2_st_frosch_1": {
+  "cer": 0.0,
+  "dur": 4.48,
+  "eng": "edge1",
+  "hyp": "Der Frosch sitzt am Wasser.  Da kommt eine Wolke.",
+  "mos": 3.04,
+  "text": "Der Frosch sitzt am Wasser. Da kommt eine Wolke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_2": {
+  "cer": 0.06,
+  "dur": 6.12,
+  "eng": "edge1",
+  "hyp": "Es regnet.  Der Frosch freut sich.  Quark, Quark.",
+  "mos": 2.92,
+  "text": "Es regnet! Der Frosch freut sich. Quak, quak!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_3": {
+  "cer": 0.0,
+  "dur": 5.11,
+  "eng": "edge1",
+  "hyp": "Im Wasser schwimmt ein Fisch.  Und da kommt ein großer Wal.",
+  "mos": 3.23,
+  "text": "Im Wasser schwimmt ein Fisch. Und da kommt ein großer Wal!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_4": {
+  "cer": 0.0,
+  "dur": 5.45,
+  "eng": "edge1",
+  "hyp": "Der Frosch springt auf den Wal.  Zusammen schwimmen sie weit weg.",
+  "mos": 2.8,
+  "text": "Der Frosch springt auf den Wal. Zusammen schwimmen sie weit weg.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q1": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Wer sitzt am Wasser?",
+  "mos": 3.07,
+  "text": "Wer sitzt am Wasser?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q1b": {
+  "cer": 0.0,
+  "dur": 2.32,
+  "eng": "edge1",
+  "hyp": "Wer freut sich über den Regen?",
+  "mos": 3.12,
+  "text": "Wer freut sich über den Regen?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q2": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Was kommt am Himmel?",
+  "mos": 3.09,
+  "text": "Was kommt am Himmel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q2b": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Woher kommt der Regen?",
+  "mos": 3.1,
+  "text": "Woher kommt der Regen?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q3": {
+  "cer": 0.05,
+  "dur": 1.84,
+  "eng": "edge1",
+  "hyp": "Auf wem springt der Frosch?",
+  "mos": 3.0,
+  "text": "Auf wen springt der Frosch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q3b": {
+  "cer": 0.0,
+  "dur": 2.05,
+  "eng": "edge1",
+  "hyp": "Mit wem schwimmt der Frosch weg?",
+  "mos": 3.1,
+  "text": "Mit wem schwimmt der Frosch weg?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q4": {
+  "cer": 0.09,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Wer sagt Quark?",
+  "mos": 3.04,
+  "text": "Wer sagt Quak?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_frosch_q4b": {
+  "cer": 0.12,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Wer macht Quark, Quark?",
+  "mos": 2.94,
+  "text": "Wer macht quak, quak?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_1": {
+  "cer": 0.0,
+  "dur": 2.43,
+  "eng": "edge1",
+  "hyp": "Die Kuh hat heute Geburtstag.",
+  "mos": 3.31,
+  "text": "Die Kuh hat heute Geburtstag.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_2": {
+  "cer": 0.0,
+  "dur": 3.99,
+  "eng": "edge1",
+  "hyp": "Die Katze kommt.  Sie bringt einen Kuchen.",
+  "mos": 2.86,
+  "text": "Die Katze kommt. Sie bringt einen Kuchen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_3": {
+  "cer": 0.0,
+  "dur": 4.25,
+  "eng": "edge1",
+  "hyp": "Der Hund kommt auch.  Er bringt einen Keks.",
+  "mos": 3.15,
+  "text": "Der Hund kommt auch. Er bringt einen Keks.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_4": {
+  "cer": 0.0,
+  "dur": 5.48,
+  "eng": "edge1",
+  "hyp": "Alle essen Kuchen und Kekse.  Alles Gute, liebe Kuh!",
+  "mos": 3.38,
+  "text": "Alle essen Kuchen und Kekse. Alles Gute, liebe Kuh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q1": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Wer hat Geburtstag?",
+  "mos": 3.23,
+  "text": "Wer hat Geburtstag?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q1b": {
+  "cer": 0.0,
+  "dur": 1.47,
+  "eng": "edge1",
+  "hyp": "Wer feiert heute?",
+  "mos": 3.28,
+  "text": "Wer feiert heute?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q2": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Was bringt die Katze?",
+  "mos": 3.02,
+  "text": "Was bringt die Katze?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q2b": {
+  "cer": 0.0,
+  "dur": 1.98,
+  "eng": "edge1",
+  "hyp": "Was hat die Katze für die Kuh?",
+  "mos": 3.23,
+  "text": "Was hat die Katze für die Kuh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q3": {
+  "cer": 0.0,
+  "dur": 1.66,
+  "eng": "edge1",
+  "hyp": "Wer bringt den Keks?",
+  "mos": 3.4,
+  "text": "Wer bringt den Keks?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q3b": {
+  "cer": 0.0,
+  "dur": 1.89,
+  "eng": "edge1",
+  "hyp": "Wer kommt mit dem Keks?",
+  "mos": 3.35,
+  "text": "Wer kommt mit dem Keks?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q4": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Was bringt der Hund?",
+  "mos": 3.12,
+  "text": "Was bringt der Hund?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_kuh_q4b": {
+  "cer": 0.0,
+  "dur": 1.97,
+  "eng": "edge1",
+  "hyp": "Was hat der Hund für die Kuh?",
+  "mos": 3.04,
+  "text": "Was hat der Hund für die Kuh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_1": {
+  "cer": 0.0,
+  "dur": 3.72,
+  "eng": "edge1",
+  "hyp": "Es ist Abend. Die Lampe leuchtet.",
+  "mos": 3.09,
+  "text": "Es ist Abend. Die Lampe leuchtet.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_2": {
+  "cer": 0.0,
+  "dur": 4.61,
+  "eng": "edge1",
+  "hyp": "Der Löwe sitzt am Tisch.  Er hat großen Hunger.",
+  "mos": 3.18,
+  "text": "Der Löwe sitzt am Tisch. Er hat großen Hunger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_3": {
+  "cer": 0.0,
+  "dur": 4.92,
+  "eng": "edge1",
+  "hyp": "Auf dem Teller sind Nudeln.  Der Löwe nimmt den Löffel.",
+  "mos": 3.2,
+  "text": "Auf dem Teller sind Nudeln. Der Löwe nimmt den Löffel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_4": {
+  "cer": 0.0,
+  "dur": 6.82,
+  "eng": "edge1",
+  "hyp": "Lecker! Der Teller ist leer. Der Löwe ist satt und lacht.",
+  "mos": 3.12,
+  "text": "Lecker! Der Teller ist leer. Der Löwe ist satt und lacht.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q1": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Wer hat Hunger?",
+  "mos": 3.27,
+  "text": "Wer hat Hunger?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q1b": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Wer sitzt am Tisch?",
+  "mos": 3.21,
+  "text": "Wer sitzt am Tisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q2": {
+  "cer": 0.0,
+  "dur": 1.63,
+  "eng": "edge1",
+  "hyp": "Was ist der Löwe?",
+  "mos": 2.98,
+  "text": "Was isst der Löwe?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q2b": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Was ist auf dem Teller?",
+  "mos": 2.81,
+  "text": "Was ist auf dem Teller?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q3": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Was nimmt der Löwe?",
+  "mos": 3.0,
+  "text": "Was nimmt der Löwe?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q3b": {
+  "cer": 0.0,
+  "dur": 1.68,
+  "eng": "edge1",
+  "hyp": "Womit ist der Löwe?",
+  "mos": 3.01,
+  "text": "Womit isst der Löwe?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q4": {
+  "cer": 0.0,
+  "dur": 1.83,
+  "eng": "edge1",
+  "hyp": "Was leuchtet am Abend?",
+  "mos": 3.29,
+  "text": "Was leuchtet am Abend?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_loewe_q4b": {
+  "cer": 0.0,
+  "dur": 2.02,
+  "eng": "edge1",
+  "hyp": "Was macht das Licht im Zimmer?",
+  "mos": 2.66,
+  "text": "Was macht das Licht im Zimmer?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_1": {
+  "cer": 0.0,
+  "dur": 3.55,
+  "eng": "edge1",
+  "hyp": "Es ist Nacht. Der Mond scheint.",
+  "mos": 3.0,
+  "text": "Es ist Nacht. Der Mond scheint.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_2": {
+  "cer": 0.0,
+  "dur": 6.46,
+  "eng": "edge1",
+  "hyp": "Die kleine Maus ist allein.  Sie ruft, Mama.  Mama.",
+  "mos": 3.04,
+  "text": "Die kleine Maus ist allein. Sie ruft: Mama! Mama!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_3": {
+  "cer": 0.0,
+  "dur": 3.56,
+  "eng": "edge1",
+  "hyp": "Die kleine Maus fragt die Kuh, wo ist meine Mama?",
+  "mos": 3.33,
+  "text": "Die kleine Maus fragt die Kuh: Wo ist meine Mama?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_4": {
+  "cer": 0.0,
+  "dur": 7.77,
+  "eng": "edge1",
+  "hyp": "Da kommt Mama Maus.  Sie bringt warme Milch.  Gute Nacht, kleine Maus.",
+  "mos": 3.22,
+  "text": "Da kommt Mama Maus! Sie bringt warme Milch. Gute Nacht, kleine Maus!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q1": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Wer ruft Mama?",
+  "mos": 3.0,
+  "text": "Wer ruft Mama?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q1b": {
+  "cer": 0.0,
+  "dur": 2.5,
+  "eng": "edge1",
+  "hyp": "Wer ist allein und sucht Mama?",
+  "mos": 3.05,
+  "text": "Wer ist allein und sucht Mama?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q2": {
+  "cer": 0.0,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Wen fragt die kleine Maus?",
+  "mos": 3.39,
+  "text": "Wen fragt die kleine Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q2b": {
+  "cer": 0.0,
+  "dur": 2.27,
+  "eng": "edge1",
+  "hyp": "Mit wem spricht die kleine Maus?",
+  "mos": 3.23,
+  "text": "Mit wem spricht die kleine Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q3": {
+  "cer": 0.0,
+  "dur": 1.79,
+  "eng": "edge1",
+  "hyp": "Was bringt Mama Maus?",
+  "mos": 3.26,
+  "text": "Was bringt Mama Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q3b": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Was trinkt die kleine Maus?",
+  "mos": 3.26,
+  "text": "Was trinkt die kleine Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q4": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Was scheint in der Nacht?",
+  "mos": 3.04,
+  "text": "Was scheint in der Nacht?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_mama_q4b": {
+  "cer": 0.0,
+  "dur": 2.43,
+  "eng": "edge1",
+  "hyp": "Was leuchtet in der Nacht am Himmel?",
+  "mos": 3.11,
+  "text": "Was leuchtet in der Nacht am Himmel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_1": {
+  "cer": 0.0,
+  "dur": 4.99,
+  "eng": "edge1",
+  "hyp": "Der Bär hat eine Rakete.  Die Rakete ist groß.",
+  "mos": 3.48,
+  "text": "Der Bär hat eine Rakete. Die Rakete ist groß.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_2": {
+  "cer": 0.0,
+  "dur": 5.6,
+  "hyp": "3, 2, 1, los.  Die Rakete fliegt hoch.",
+  "mos": 3.33,
+  "text": "Drei, zwei, eins, los! Die Rakete fliegt hoch.",
+  "tries": 3
+ },
+ "t2_st_rakete_3": {
+  "cer": 0.0,
+  "dur": 5.16,
+  "eng": "edge1",
+  "hyp": "Die Rakete landet auf dem Mond.  Der Bär steigt aus.",
+  "mos": 3.32,
+  "text": "Die Rakete landet auf dem Mond. Der Bär steigt aus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_4": {
+  "cer": 0.0,
+  "dur": 5.38,
+  "eng": "edge1",
+  "hyp": "Auf dem Mond findet der Bär einen Ring.  Der Ring glitzert.",
+  "mos": 3.19,
+  "text": "Auf dem Mond findet der Bär einen Ring. Der Ring glitzert!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q1": {
+  "cer": 0.0,
+  "dur": 2.0,
+  "eng": "edge1",
+  "hyp": "Wer fliegt mit der Rakete?",
+  "mos": 3.05,
+  "text": "Wer fliegt mit der Rakete?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q1b": {
+  "cer": 0.0,
+  "dur": 1.87,
+  "eng": "edge1",
+  "hyp": "Wem gehört die Rakete?",
+  "mos": 3.33,
+  "text": "Wem gehört die Rakete?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q2": {
+  "cer": 0.0,
+  "dur": 1.93,
+  "eng": "edge1",
+  "hyp": "Wohin fliegt die Rakete?",
+  "mos": 3.03,
+  "text": "Wohin fliegt die Rakete?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q2b": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Wo landet die Rakete?",
+  "mos": 3.32,
+  "text": "Wo landet die Rakete?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q3": {
+  "cer": 0.0,
+  "dur": 1.63,
+  "eng": "edge1",
+  "hyp": "Was findet der Bär?",
+  "mos": 3.23,
+  "text": "Was findet der Bär?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q3b": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Was glitzert auf dem Mond?",
+  "mos": 3.18,
+  "text": "Was glitzert auf dem Mond?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q4": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Womit fliegt der Bär?",
+  "mos": 3.07,
+  "text": "Womit fliegt der Bär?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_rakete_q4b": {
+  "cer": 0.0,
+  "dur": 2.18,
+  "eng": "edge1",
+  "hyp": "Was fliegt hoch in den Himmel?",
+  "mos": 2.59,
+  "text": "Was fliegt hoch in den Himmel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_1": {
+  "cer": 0.0,
+  "dur": 4.35,
+  "eng": "edge1",
+  "hyp": "Das ist das Schaf.  Das Schaf geht spazieren.",
+  "mos": 3.09,
+  "text": "Das ist das Schaf. Das Schaf geht spazieren.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_2": {
+  "cer": 0.0,
+  "dur": 4.71,
+  "eng": "edge1",
+  "hyp": "Oh. Da liegt ein Schuh. Ein roter Schuh.",
+  "mos": 3.0,
+  "text": "Oh! Da liegt ein Schuh. Ein roter Schuh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_3": {
+  "cer": 0.0,
+  "dur": 3.22,
+  "eng": "edge1",
+  "hyp": "Das Schaf nimmt den Schuh und läuft zum Schiff.",
+  "mos": 2.87,
+  "text": "Das Schaf nimmt den Schuh und läuft zum Schiff.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_4": {
+  "cer": 0.0,
+  "dur": 8.01,
+  "eng": "edge1",
+  "hyp": "Im Schiff sitzt das Schwein.  Das Schwein ruft, mein Schuh.  Danke, liebes Schaf.",
+  "mos": 3.24,
+  "text": "Im Schiff sitzt das Schwein. Das Schwein ruft: Mein Schuh! Danke, liebes Schaf!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q1": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Was findet das Schaf?",
+  "mos": 3.1,
+  "text": "Was findet das Schaf?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q1b": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Was liegt da im Gras?",
+  "mos": 3.28,
+  "text": "Was liegt da im Gras?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q2": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Wer sitzt im Schiff?",
+  "mos": 2.69,
+  "text": "Wer sitzt im Schiff?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q2b": {
+  "cer": 0.0,
+  "dur": 2.33,
+  "eng": "edge1",
+  "hyp": "Wer wartet im Schiff auf das Schaf?",
+  "mos": 3.19,
+  "text": "Wer wartet im Schiff auf das Schaf?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q3": {
+  "cer": 0.0,
+  "dur": 1.57,
+  "eng": "edge1",
+  "hyp": "Wohin läuft das Schaf?",
+  "mos": 3.18,
+  "text": "Wohin läuft das Schaf?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q3b": {
+  "cer": 0.0,
+  "dur": 2.33,
+  "eng": "edge1",
+  "hyp": "Wo läuft das Schaf mit dem Schuh hin?",
+  "mos": 3.3,
+  "text": "Wo läuft das Schaf mit dem Schuh hin?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q4": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Wer findet den Schuh?",
+  "mos": 3.15,
+  "text": "Wer findet den Schuh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schaf_q4b": {
+  "cer": 0.0,
+  "dur": 2.89,
+  "eng": "edge1",
+  "hyp": "Wer geht spazieren und findet den Schuh?",
+  "mos": 3.27,
+  "text": "Wer geht spazieren und findet den Schuh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_1": {
+  "cer": 0.0,
+  "dur": 3.43,
+  "eng": "edge1",
+  "hyp": "Die Sonne scheint. Es ist heiß.",
+  "mos": 3.22,
+  "text": "Die Sonne scheint. Es ist heiß.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_2": {
+  "cer": 0.0,
+  "dur": 5.04,
+  "eng": "edge1",
+  "hyp": "Die Maus kommt aus dem Haus.  Puh, ist das heiß.",
+  "mos": 3.08,
+  "text": "Die Maus kommt aus dem Haus. Puh, ist das heiß!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_3": {
+  "cer": 0.0,
+  "dur": 6.07,
+  "eng": "edge1",
+  "hyp": "Die Maus trinkt Saft und ist ein Eis.  MMM, lecker.",
+  "mos": 3.06,
+  "text": "Die Maus trinkt Saft und isst ein Eis. Mmm, lecker!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_4": {
+  "cer": 0.0,
+  "dur": 4.52,
+  "eng": "edge1",
+  "hyp": "Jetzt ist die Maus froh.  Sie tanzt in der Sonne.",
+  "mos": 3.12,
+  "text": "Jetzt ist die Maus froh. Sie tanzt in der Sonne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q1": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Was ist die Maus?",
+  "mos": 2.98,
+  "text": "Was isst die Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q1b": {
+  "cer": 0.0,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Was schmeckt der Maus so gut?",
+  "mos": 2.9,
+  "text": "Was schmeckt der Maus so gut?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q2": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Was trinkt die Maus?",
+  "mos": 3.05,
+  "text": "Was trinkt die Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q2b": {
+  "cer": 0.0,
+  "dur": 2.0,
+  "eng": "edge1",
+  "hyp": "Was hat die Maus im Glas?",
+  "mos": 3.31,
+  "text": "Was hat die Maus im Glas?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q3": {
+  "cer": 0.0,
+  "dur": 1.88,
+  "eng": "edge1",
+  "hyp": "Wer kommt aus dem Haus?",
+  "mos": 3.34,
+  "text": "Wer kommt aus dem Haus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q3b": {
+  "cer": 0.0,
+  "dur": 1.93,
+  "eng": "edge1",
+  "hyp": "Wer wohnt in dem Haus?",
+  "mos": 3.17,
+  "text": "Wer wohnt in dem Haus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q4": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Was scheint am Himmel?",
+  "mos": 2.92,
+  "text": "Was scheint am Himmel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_sonne_q4b": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Was macht es so heiß?",
+  "mos": 3.16,
+  "text": "Was macht es so heiß?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_1": {
+  "cer": 0.0,
+  "dur": 4.82,
+  "eng": "edge1",
+  "hyp": "Teddy packt seine Tasche.  Er fährt heute zu Oma.",
+  "mos": 3.21,
+  "text": "Teddy packt seine Tasche. Er fährt heute zu Oma.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_2": {
+  "cer": 0.0,
+  "dur": 5.54,
+  "eng": "edge1",
+  "hyp": "Teddy fährt mit dem Bus. Brumm, brumm macht der Bus.",
+  "mos": 3.14,
+  "text": "Teddy fährt mit dem Bus. Brumm, brumm, macht der Bus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_3": {
+  "cer": 0.14,
+  "dur": 6.44,
+  "eng": "edge1",
+  "hyp": "Da ist Omas Haus.  Teddy klopft an die Tür.  Tchock, tchock, tchock.",
+  "mos": 3.18,
+  "text": "Da ist Omas Haus. Teddy klopft an die Tür: Tock, tock, tock!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_4": {
+  "cer": 0.0,
+  "dur": 5.6,
+  "eng": "edge1",
+  "hyp": "Oma macht die Tür auf. Auf dem Tisch steht ein Kuchen für Teddy.",
+  "mos": 3.35,
+  "text": "Oma macht die Tür auf. Auf dem Tisch steht ein Kuchen für Teddy!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q1": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Zu wem fährt Teddy?",
+  "mos": 3.15,
+  "text": "Zu wem fährt Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q1b": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Wen besucht Teddy?",
+  "mos": 2.93,
+  "text": "Wen besucht Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q2": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Womit fährt Teddy?",
+  "mos": 3.12,
+  "text": "Womit fährt Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q2b": {
+  "cer": 0.0,
+  "dur": 1.98,
+  "eng": "edge1",
+  "hyp": "Was macht Brumm, Brumm?",
+  "mos": 2.82,
+  "text": "Was macht brumm, brumm?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q3": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Was packt Teddy?",
+  "mos": 3.04,
+  "text": "Was packt Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q3b": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Was nimmt Teddy mit?",
+  "mos": 3.23,
+  "text": "Was nimmt Teddy mit?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q4": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Was steht auf dem Tisch?",
+  "mos": 2.63,
+  "text": "Was steht auf dem Tisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_teddy_q4b": {
+  "cer": 0.0,
+  "dur": 1.81,
+  "eng": "edge1",
+  "hyp": "Was hat Oma für Teddy?",
+  "mos": 3.03,
+  "text": "Was hat Oma für Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_ende": {
+  "cer": 0.0,
+  "dur": 1.94,
+  "eng": "edge1",
+  "hyp": "Und das ist das Ende.",
+  "mos": 2.59,
+  "text": "Und das ist das Ende.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_ende2": {
+  "cer": 0.0,
+  "dur": 2.03,
+  "eng": "edge1",
+  "hyp": "So endet die Geschichte.",
+  "mos": 2.96,
+  "text": "So endet die Geschichte.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_ende3": {
+  "cer": 0.0,
+  "dur": 2.79,
+  "eng": "edge1",
+  "hyp": "Ende. Das war schön.",
+  "mos": 3.14,
+  "text": "Ende! Das war schön.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_frage": {
+  "cer": 0.0,
+  "dur": 5.02,
+  "eng": "edge1",
+  "hyp": "Jetzt frage ich dich etwas. Tipp auf das richtige Bild.",
+  "mos": 3.16,
+  "text": "Jetzt frage ich dich etwas. Tipp auf das richtige Bild!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_intro": {
+  "cer": 0.0,
+  "dur": 4.81,
+  "eng": "edge1",
+  "hyp": "Ich erzähle dir eine kleine Geschichte.  Hör gut zu.",
+  "mos": 3.29,
+  "text": "Ich erzähle dir eine kleine Geschichte. Hör gut zu!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_los": {
+  "cer": 0.0,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Jetzt kommt eine Geschichte.",
+  "mos": 3.25,
+  "text": "Jetzt kommt eine Geschichte!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_story_los2": {
+  "cer": 0.0,
+  "dur": 3.69,
+  "eng": "edge1",
+  "hyp": "Noch eine Geschichte für dich. Hör zu!",
+  "mos": 3.06,
+  "text": "Noch eine Geschichte für dich. Hör zu!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
  },
  "t2_trommel2": {
   "cer": 0.0,
@@ -8283,6 +9919,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_fehlt_da": {
+  "cer": 0.0,
+  "dur": 1.39,
+  "eng": "edge1",
+  "hyp": "Da ist es wieder.",
+  "mos": 3.29,
+  "text": "Da ist es wieder!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_fehlt_frage2": {
+  "cer": 0.0,
+  "dur": 3.56,
+  "eng": "edge1",
+  "hyp": "Welches Bild ist weg?  Sag es mir.",
+  "mos": 3.0,
+  "text": "Welches Bild ist weg? Sag es mir!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_fehlt_intro": {
   "cer": 0.0,
   "dur": 4.79,
@@ -8347,6 +10003,36 @@
   "text": "Скажи слово — и поймаешь рыбку!",
   "tries": 1
  },
+ "t3_g_aquarium_ende": {
+  "cer": 0.0,
+  "dur": 3.37,
+  "eng": "edge1",
+  "hyp": "So viele Fische.  Blub, blub.",
+  "mos": 3.05,
+  "text": "So viele Fische! Blubb, blubb!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_aquarium_intro": {
+  "cer": 0.0,
+  "dur": 5.89,
+  "eng": "edge1",
+  "hyp": "Das Aquarium ist noch leer.  Für jedes Wort schwimmt ein Fisch herein.",
+  "mos": 3.09,
+  "text": "Das Aquarium ist noch leer. Für jedes Wort schwimmt ein Fisch herein.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_aquarium_ru": {
+  "cer": 0.0,
+  "dur": 3.06,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и в аквариум приплывёт рыбка.",
+  "mos": 3.24,
+  "text": "Скажи слово — и в аквариум приплывёт рыбка!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t3_g_ballons_ende": {
   "cer": 0.0,
   "dur": 2.32,
@@ -8394,6 +10080,66 @@
   "mos": 3.41,
   "text": "Скажи слово — и вырастет цветок!",
   "tries": 1
+ },
+ "t3_g_burg_ende": {
+  "cer": 0.0,
+  "dur": 3.24,
+  "eng": "edge1",
+  "hyp": "Was für eine tolle Burg.  Hurra!",
+  "mos": 3.33,
+  "text": "Was für eine tolle Burg! Hurra!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_burg_intro": {
+  "cer": 0.0,
+  "dur": 5.3,
+  "eng": "edge1",
+  "hyp": "Wir bauen eine Sandburg.  Mit jedem Wort wird sie größer.",
+  "mos": 3.28,
+  "text": "Wir bauen eine Sandburg! Mit jedem Wort wird sie größer.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_burg_ru": {
+  "cer": 0.0,
+  "dur": 3.42,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и замок из песка станет больше",
+  "mos": 3.22,
+  "text": "Скажи слово — и замок из песка станет больше!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t3_g_eis_ende": {
+  "cer": 0.0,
+  "dur": 3.38,
+  "eng": "edge1",
+  "hyp": "Was für ein großes Eis!  Lecker!",
+  "mos": 3.16,
+  "text": "Was für ein großes Eis! Lecker!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_eis_intro": {
+  "cer": 0.0,
+  "dur": 5.61,
+  "eng": "edge1",
+  "hyp": "Wir machen ein riesiges Eis.  Für jedes Wort gibt es eine Kugel.",
+  "mos": 3.29,
+  "text": "Wir machen ein riesiges Eis! Für jedes Wort gibt es eine Kugel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_eis_ru": {
+  "cer": 0.02,
+  "dur": 3.89,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и на мороженом появится еще один шарик.",
+  "mos": 3.11,
+  "text": "Скажи слово — и на мороженом появится ещё один шарик!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
  },
  "t3_g_feuerwerk_ende": {
   "cer": 0.0,
@@ -8443,6 +10189,66 @@
   "text": "Скажи слово — и откроем следующий подарок!",
   "tries": 1
  },
+ "t3_g_kette_ende": {
+  "cer": 0.0,
+  "dur": 3.97,
+  "eng": "edge1",
+  "hyp": "Die Kette ist fertig.  Der Bär freut sich.",
+  "mos": 3.36,
+  "text": "Die Kette ist fertig! Der Bär freut sich.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_kette_intro": {
+  "cer": 0.0,
+  "dur": 4.6,
+  "eng": "edge1",
+  "hyp": "Wir basteln eine Kette.  Jedes Wort ist eine Perle.",
+  "mos": 3.3,
+  "text": "Wir basteln eine Kette! Jedes Wort ist eine Perle.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_kette_ru": {
+  "cer": 0.0,
+  "dur": 3.26,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и на нитке появится бусинка.",
+  "mos": 3.32,
+  "text": "Скажи слово — и на нитке появится бусинка!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t3_g_pizza_ende": {
+  "cer": 0.0,
+  "dur": 3.96,
+  "eng": "edge1",
+  "hyp": "Die Pizza ist fertig.  Guten Appetit!",
+  "mos": 3.35,
+  "text": "Die Pizza ist fertig! Guten Appetit!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_pizza_intro": {
+  "cer": 0.0,
+  "dur": 5.3,
+  "eng": "edge1",
+  "hyp": "Wir backen eine Pizza.  Jedes Wort legt etwas Leckeres darauf.",
+  "mos": 3.24,
+  "text": "Wir backen eine Pizza! Jedes Wort legt etwas Leckeres darauf.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_pizza_ru": {
+  "cer": 0.0,
+  "dur": 3.21,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и на пицце появится начинка",
+  "mos": 3.25,
+  "text": "Скажи слово — и на пицце появится начинка!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t3_g_puzzle_ende": {
   "cer": 0.0,
   "dur": 1.65,
@@ -8474,6 +10280,36 @@
   "mos": 3.35,
   "text": "Die Rakete fliegt zu den Sternen!",
   "tries": 1
+ },
+ "t3_g_regenbogen_ende": {
+  "cer": 0.0,
+  "dur": 4.26,
+  "eng": "edge1",
+  "hyp": "Oh, wie bunt.  Der Regenbogen ist fertig.",
+  "mos": 3.33,
+  "text": "Oh, wie bunt! Der Regenbogen ist fertig!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_regenbogen_intro": {
+  "cer": 0.0,
+  "dur": 5.32,
+  "eng": "edge1",
+  "hyp": "Wir malen einen Regenbogen.  Jedes Wort ist eine neue Farbe.",
+  "mos": 3.2,
+  "text": "Wir malen einen Regenbogen! Jedes Wort ist eine neue Farbe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_g_regenbogen_ru": {
+  "cer": 0.0,
+  "dur": 3.29,
+  "eng": "edge1",
+  "hyp": "Скажи слово, и у радуги появится новый цвет",
+  "mos": 3.18,
+  "text": "Скажи слово — и у радуги появится новый цвет!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
  },
  "t3_g_schneemann_ende": {
   "cer": 0.0,
@@ -8570,6 +10406,16 @@
   "mos": 2.92,
   "text": "Скажи слово — и прицепим вагончик!",
   "tries": 1
+ },
+ "t3_h_intro": {
+  "cer": 0.0,
+  "dur": 4.83,
+  "eng": "edge1",
+  "hyp": "Wir hauchen, wie auf einen kalten Spiegel.  Ha, ha, ha.",
+  "mos": 3.18,
+  "text": "Wir hauchen, wie auf einen kalten Spiegel: Haa, haa, haa!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
  },
  "t3_hallo_kurz": {
   "cer": 0.0,
@@ -8762,6 +10608,16 @@
   "hyp": "Alle fünf geschafft.  Super, Emily.",
   "mos": 2.89,
   "text": "Alle fünf geschafft! Super, Emily!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_lektion_fertig2": {
+  "cer": 0.0,
+  "dur": 5.11,
+  "eng": "edge1",
+  "hyp": "Die ganze Lektion ist geschafft.  Toll gemacht, Emily.",
+  "mos": 3.06,
+  "text": "Die ganze Lektion ist geschafft! Toll gemacht, Emily!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -9021,6 +10877,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_p_b1": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Der Ball ist bunt.",
+  "mos": 3.0,
+  "text": "Der Ball ist bunt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_p_ch1": {
   "cer": 0.0,
   "dur": 1.14,
@@ -9088,6 +10954,56 @@
   "hyp": "Der Frosch springt.",
   "mos": 2.76,
   "text": "Der Frosch springt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_h1": {
+  "cer": 0.0,
+  "dur": 1.35,
+  "eng": "edge1",
+  "hyp": "Der Hase hüpft.",
+  "mos": 3.13,
+  "text": "Der Hase hüpft.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_h2": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Der Hut ist hoch.",
+  "mos": 2.85,
+  "text": "Der Hut ist hoch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_ich1": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Ich bin Emily.",
+  "mos": 2.12,
+  "text": "Ich bin Emily.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_ich2": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Ich mag Kuchen.",
+  "mos": 2.54,
+  "text": "Ich mag Kuchen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_ich3": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Ich sehe einen Stern.",
+  "mos": 2.54,
+  "text": "Ich sehe einen Stern.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -9168,6 +11084,26 @@
   "hyp": "Der Teller ist leer.",
   "mos": 3.05,
   "text": "Der Teller ist leer.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_m1": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Die Mama malt.",
+  "mos": 3.32,
+  "text": "Die Mama malt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_p_n1": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Die Nase ist nass.",
+  "mos": 3.25,
+  "text": "Die Nase ist nass.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -9421,6 +11357,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_r_h": {
+  "cer": 0.0,
+  "dur": 2.02,
+  "eng": "edge1",
+  "hyp": "Ha ho hu hi",
+  "mos": 3.03,
+  "text": "Haa, hoo, huu, hii.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_r_ka": {
   "cer": 0.12,
   "dur": 2.02,
@@ -9448,6 +11394,16 @@
   "hyp": "Lah, lah, lah.",
   "mos": 2.66,
   "text": "Lah, lah, lah.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_r_lr": {
+  "cer": 0.0,
+  "dur": 2.35,
+  "eng": "edge1",
+  "hyp": "La, Ra, La, Ra.",
+  "mos": 3.21,
+  "text": "Lah, rah, lah, rah.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -9511,6 +11467,14 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_r_ssch": {
+  "cer": 0.5,
+  "dur": 2.62,
+  "hyp": "Za, ša, za, ša.",
+  "mos": 2.98,
+  "text": "Saa, schaa, saa, schaa.",
+  "tries": 1
+ },
  "t3_r_ta": {
   "cer": 0.0,
   "dur": 1.54,
@@ -9521,6 +11485,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_r_w": {
+  "cer": 0.12,
+  "dur": 2.15,
+  "eng": "edge1",
+  "hyp": "Wa, wo, wu, vi.",
+  "mos": 2.9,
+  "text": "Waa, woo, wuu, wii.",
+  "tries": 4,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_r_z": {
   "cer": 0.12,
   "dur": 2.59,
@@ -9528,6 +11502,16 @@
   "hyp": "ZA, ZU, ZU, ZI",
   "mos": 3.3,
   "text": "Za, zo, zu, zi.",
+  "tries": 2,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_r_zs": {
+  "cer": 0.25,
+  "dur": 2.78,
+  "eng": "edge1",
+  "hyp": "Sa, sa, sa, sa.",
+  "mos": 3.11,
+  "text": "Zaa, saa, zaa, saa.",
   "tries": 2,
   "voice": "de-DE-KatjaNeural"
  },
@@ -9670,6 +11654,16 @@
   "text": "Atz, otz, utz, itz.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
+ },
+ "t3_ru_fehlt": {
+  "cer": 0.0,
+  "dur": 3.44,
+  "eng": "edge1",
+  "hyp": "Какая картинка спряталась?  Скажи",
+  "mos": 3.1,
+  "text": "Какая картинка спряталась? Скажи!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
  },
  "t3_ru_fuettern": {
   "cer": 0.0,
@@ -10113,12 +12107,12 @@
  },
  "t3_s_fee": {
   "cer": 0.17,
-  "dur": 1.31,
+  "dur": 1.49,
   "eng": "edge1",
   "hyp": "Das ist eine Vieh.",
-  "mos": 3.04,
+  "mos": 3.22,
   "text": "Das ist eine Fee.",
-  "tries": 3,
+  "tries": 7,
   "voice": "de-DE-KatjaNeural"
  },
  "t3_s_fenster": {
@@ -11167,6 +13161,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_saetze_los": {
+  "cer": 0.0,
+  "dur": 4.3,
+  "eng": "edge1",
+  "hyp": "Heute sagen wir kleine Sätze.  Das kannst du schon.",
+  "mos": 3.18,
+  "text": "Heute sagen wir kleine Sätze. Das kannst du schon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_satz_intro": {
   "cer": 0.0,
   "dur": 5.16,
@@ -11304,6 +13308,46 @@
   "hyp": "Tipp auf das nächste Bild.",
   "mos": 3.19,
   "text": "Tipp auf das nächste Bild!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_sticker1": {
+  "cer": 0.0,
+  "dur": 1.66,
+  "eng": "edge1",
+  "hyp": "Ein neuer Sticker für dich.",
+  "mos": 3.43,
+  "text": "Ein neuer Sticker für dich!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_sticker2": {
+  "cer": 0.0,
+  "dur": 2.86,
+  "eng": "edge1",
+  "hyp": "Schau mal, ein Sticker für dein Album.",
+  "mos": 3.45,
+  "text": "Schau mal, ein Sticker für dein Album!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_sticker3": {
+  "cer": 0.0,
+  "dur": 3.36,
+  "eng": "edge1",
+  "hyp": "Oh, ein neuer Sticker.  Toll.",
+  "mos": 3.36,
+  "text": "Oh, ein neuer Sticker! Toll!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_sticker_gold": {
+  "cer": 0.0,
+  "dur": 2.32,
+  "eng": "edge1",
+  "hyp": "Wow, ein goldener Sticker.",
+  "mos": 3.06,
+  "text": "Wow, ein goldener Sticker!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -12790,6 +14834,16 @@
   "hyp": "Und jetzt Wörter, die wir schon kennen.",
   "mos": 3.34,
   "text": "Und jetzt Wörter, die wir schon kennen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_wind_intro": {
+  "cer": 0.0,
+  "dur": 5.48,
+  "eng": "edge1",
+  "hyp": "Heute machen wir Wind mit den Lippen.  Hör gut zu und sag es nach.",
+  "mos": 3.17,
+  "text": "Heute machen wir Wind mit den Lippen. Hör gut zu und sag es nach.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
