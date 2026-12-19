@@ -4,7 +4,7 @@
    - во время реплики известна громкость (SA.A.level) — по ней учительница открывает рот;
    - реплики идут строго по очереди; пока говорит учительница, микрофон не слушает (SA.A.speaking). */
 (function(){
-  const A = SA.A = {ctx: null, BUF: {}, LINES: {}, speaking: 0, level: 0, onSpeak: null, lang: 'de'};
+  const A = SA.A = {ctx: null, BUF: {}, RAW: {}, LINES: {}, speaking: 0, level: 0, onSpeak: null, lang: 'de'};
   let chain = Promise.resolve(), curStop = null, gen = 0;
   /* ребёнок уже ответил — учительница замолкает: обрывается текущая реплика и всё, что стояло в очереди */
   A.cut = () => { gen++; if (curStop) curStop(); try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch(e){} };
@@ -27,15 +27,30 @@
     const j = await SA.fetchJSON(`content/${lang}/lines.json`);
     Object.assign(A.LINES, j.lines);
   };
-  /* записи грузим все сразу (≈140 коротких mp3); каких нет — скажет голос браузера */
+  /* Записи (≈1600 mp3, ≈54 мин звука). Раньше все раскодировались при старте — это ≈600 МБ памяти на iPhone (48 кГц float):
+     вкладка могла перезагружаться, а старт ждал всё. Теперь в памяти — сжатые mp3 (A.RAW, ≈22 МБ), реплика раскодируется
+     перед проигрыванием (10–40 мс), раскодированные хранятся только последние BUF_MAX (≈70 МБ). Каких нет — скажет голос браузера. */
+  const BUF_MAX = 150, NO = {};
+  const fetchRaw = async k => {
+    if (A.RAW[k] || NO[k]) return;
+    try { const r = await fetch(SA.ver(`assets/snd/${k}.mp3`)); if (!r.ok){ NO[k] = 1; return; } A.RAW[k] = await r.arrayBuffer(); } catch(e){}
+  };
   A.loadSounds = async (keys) => {
     if (!A.ctx) return;
-    await Promise.all(keys.map(async k => {
-      if (A.BUF[k]) return;
-      try { const r = await fetch(SA.ver(`assets/snd/${k}.mp3`)); if (!r.ok) return; A.BUF[k] = await decode(await r.arrayBuffer()); } catch(e){}
-    }));
+    let i = 0;                                   /* не больше 12 запросов одновременно — телефону так легче */
+    await Promise.all(Array.from({length: 12}, async () => { while (i < keys.length) await fetchRaw(keys[i++]); }));
   };
-  A.has = k => !!A.BUF[k];
+  /* раскодированная запись (из памяти или сейчас); последние BUF_MAX — в памяти, старые выбрасываются */
+  A.buf = async k => {
+    if (A.BUF[k]){ const b = A.BUF[k]; delete A.BUF[k]; A.BUF[k] = b; return b; }
+    if (!A.ctx) return null;
+    if (!A.RAW[k]) await fetchRaw(k);
+    if (!A.RAW[k]) return null;
+    try { const b = await decode(A.RAW[k].slice(0)); A.BUF[k] = b;      /* slice: decodeAudioData «забирает» буфер */
+      const ks = Object.keys(A.BUF); for (let j = 0; j < ks.length - BUF_MAX; j++) delete A.BUF[ks[j]];
+      return b; } catch(e){ return null; }
+  };
+  A.has = k => !!(A.RAW[k] || A.BUF[k]);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && A.ctx && A.ctx.state !== 'running') A.ctx.resume().catch(() => {}); });
 
   /* голос браузера: немецкий — Anna (iOS) / Google Deutsch (Android); русский — Milena / Google */
@@ -77,8 +92,9 @@
     A.speaking++;
     if (A.onSpeak) A.onSpeak(line.t, true, key, opt);
     try {
-      const b = A.BUF[key];
-      if (b && A.ctx){
+      const g0 = gen, b = A.ctx ? await A.buf(key) : null;
+      if (g0 !== gen) return;                      /* пока раскодировалось, ребёнок уже ответил (A.cut) — не начинать */
+      if (b){
         /* iPhone после звонка / блокировки: звук «спит» — сначала разбудить (до 1,5 с), иначе реплика пропадала молча */
         if (A.ctx.state !== 'running'){ try { await Promise.race([A.ctx.resume(), new Promise(r => setTimeout(r, 1500))]); } catch(e){} }
         await new Promise(resolve => {

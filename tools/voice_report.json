@@ -5869,6 +5869,46 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_st_licht_q1": {
+  "cer": 0.06,
+  "dur": 3.22,
+  "eng": "edge1",
+  "hyp": "Что пьет Эмили?  Покажи.",
+  "mos": 3.12,
+  "text": "Что пьёт Эмили? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_licht_q2": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Кто тоже хочет молока?",
+  "mos": 3.13,
+  "text": "Кто тоже хочет молока?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_licht_q3": {
+  "cer": 0.0,
+  "dur": 1.95,
+  "eng": "edge1",
+  "hyp": "Что Эмили выключает?",
+  "mos": 3.19,
+  "text": "Что Эмили выключает?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_licht_q4": {
+  "cer": 0.0,
+  "dur": 1.92,
+  "eng": "edge1",
+  "hyp": "Где спят Эмили и Мишка?",
+  "mos": 2.26,
+  "text": "Где спят Эмили и мишка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_st_loewe_q1": {
   "cer": 0.0,
   "dur": 1.62,
@@ -6029,6 +6069,46 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_st_schnecke_q1": {
+  "cer": 0.0,
+  "dur": 3.85,
+  "eng": "edge1",
+  "hyp": "Кто хотел покачаться на качелях?  Покажи.",
+  "mos": 3.26,
+  "text": "Кто хотел покачаться на качелях? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schnecke_q2": {
+  "cer": 0.0,
+  "dur": 1.95,
+  "eng": "edge1",
+  "hyp": "Что увидела улитка?",
+  "mos": 2.66,
+  "text": "Что увидела улитка?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schnecke_q3": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Кто раскачал качели?",
+  "mos": 2.93,
+  "text": "Кто раскачал качели?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_schnecke_q4": {
+  "cer": 0.05,
+  "dur": 2.22,
+  "eng": "edge1",
+  "hyp": "Кто ползет очень медленно.",
+  "mos": 2.86,
+  "text": "Кто ползёт очень медленно?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_st_sonne_q1": {
   "cer": 0.0,
   "dur": 1.36,
@@ -6116,6 +6196,26 @@
   "hyp": "Кто хотел поехать на поезде?  Покажи.",
   "mos": 3.3,
   "text": "Кто хотел поехать на поезде? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_zug_q2": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Что было у кошки?",
+  "mos": 3.19,
+  "text": "Что было у кошки?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_zug_q3": {
+  "cer": 0.0,
+  "dur": 2.22,
+  "eng": "edge1",
+  "hyp": "На чём звери едут в зоопарк?",
+  "mos": 3.07,
+  "text": "На чём звери едут в зоопарк?",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -6861,6 +6961,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_st_hase_1": {
+  "cer": 0.0,
+  "dur": 4.37,
+  "eng": "edge1",
+  "hyp": "Der Hase liegt auf dem Sofa.  Er hat Hunger.",
+  "mos": 3.2,
+  "text": "Der Hase liegt auf dem Sofa. Er hat Hunger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_st_kuh_1": {
   "cer": 0.0,
   "dur": 2.43,
@@ -6978,6 +7088,126 @@
   "hyp": "Was hat der Hund für die Kuh?",
   "mos": 3.04,
   "text": "Was hat der Hund für die Kuh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_1": {
+  "cer": 0.0,
+  "dur": 4.78,
+  "eng": "edge1",
+  "hyp": "Es ist Abend.  Emily trinkt Milch aus dem Becher.",
+  "mos": 2.93,
+  "text": "Es ist Abend. Emily trinkt Milch aus dem Becher.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_2": {
+  "cer": 0.0,
+  "dur": 5.24,
+  "eng": "edge1",
+  "hyp": "Da kommt der Teddy. Der Teddy sagt, ich möchte auch Milch.",
+  "mos": 3.25,
+  "text": "Da kommt der Teddy. Der Teddy sagt: Ich möchte auch Milch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_3": {
+  "cer": 0.0,
+  "dur": 4.81,
+  "eng": "edge1",
+  "hyp": "Jetzt geht Emily ins Bett.  Sie macht das Licht aus.",
+  "mos": 2.78,
+  "text": "Jetzt geht Emily ins Bett. Sie macht das Licht aus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_4": {
+  "cer": 0.0,
+  "dur": 5.48,
+  "eng": "edge1",
+  "hyp": "Emily sagt, ich hab dich lieb, Teddy. Schlaf gut.",
+  "mos": 3.23,
+  "text": "Emily sagt: Ich hab dich lieb, Teddy. Schlaf gut!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q1": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Was trinkt Emily?",
+  "mos": 2.7,
+  "text": "Was trinkt Emily?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q1b": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Was ist im Becher?",
+  "mos": 2.7,
+  "text": "Was ist im Becher?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q2": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Wer möchte auch Milch?",
+  "mos": 3.23,
+  "text": "Wer möchte auch Milch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q2b": {
+  "cer": 0.04,
+  "dur": 2.66,
+  "eng": "edge1",
+  "hyp": "Wer sagt, ich möchte auch mich?",
+  "mos": 2.91,
+  "text": "Wer sagt: Ich möchte auch Milch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q3": {
+  "cer": 0.0,
+  "dur": 1.8,
+  "eng": "edge1",
+  "hyp": "Was macht Emily aus?",
+  "mos": 2.93,
+  "text": "Was macht Emily aus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q3b": {
+  "cer": 0.0,
+  "dur": 2.59,
+  "eng": "edge1",
+  "hyp": "Was macht Emily am Abend aus?",
+  "mos": 3.15,
+  "text": "Was macht Emily am Abend aus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q4": {
+  "cer": 0.0,
+  "dur": 2.4,
+  "eng": "edge1",
+  "hyp": "Wo schlafen Emily und Teddy?",
+  "mos": 3.2,
+  "text": "Wo schlafen Emily und Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_licht_q4b": {
+  "cer": 0.0,
+  "dur": 1.97,
+  "eng": "edge1",
+  "hyp": "Wo ist Emily am Ende?",
+  "mos": 2.33,
+  "text": "Wo ist Emily am Ende?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -7459,6 +7689,126 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_st_schnecke_1": {
+  "cer": 0.0,
+  "dur": 3.44,
+  "eng": "edge1",
+  "hyp": "Die Schnecke kriecht ganz langsam über die Wiese.",
+  "mos": 3.1,
+  "text": "Die Schnecke kriecht ganz langsam über die Wiese.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_2": {
+  "cer": 0.0,
+  "dur": 4.76,
+  "eng": "edge1",
+  "hyp": "Schau, eine Schaukel.  Die Schnecke möchte schaukeln.",
+  "mos": 3.22,
+  "text": "Schau, eine Schaukel! Die Schnecke möchte schaukeln.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_3": {
+  "cer": 0.0,
+  "dur": 4.45,
+  "eng": "edge1",
+  "hyp": "Da kommt das Schaf.  Das Schaf schubst die Schaukel.",
+  "mos": 3.22,
+  "text": "Da kommt das Schaf. Das Schaf schubst die Schaukel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_4": {
+  "cer": 0.0,
+  "dur": 5.92,
+  "eng": "edge1",
+  "hyp": "Die Schnecke schaukelt hoch und runter.  Juhu, ist das schön!",
+  "mos": 3.0,
+  "text": "Die Schnecke schaukelt hoch und runter. Juhu, ist das schön!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q1": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Wer möchte schaukeln?",
+  "mos": 3.29,
+  "text": "Wer möchte schaukeln?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q1b": {
+  "cer": 0.0,
+  "dur": 1.9,
+  "eng": "edge1",
+  "hyp": "Wer kriecht über die Wiese?",
+  "mos": 3.23,
+  "text": "Wer kriecht über die Wiese?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q2": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Was sieht die Schnecke?",
+  "mos": 3.01,
+  "text": "Was sieht die Schnecke?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q2b": {
+  "cer": 0.0,
+  "dur": 1.91,
+  "eng": "edge1",
+  "hyp": "Worauf schaukelt die Schnecke?",
+  "mos": 3.17,
+  "text": "Worauf schaukelt die Schnecke?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q3": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Wer schubst die Schaukel?",
+  "mos": 3.21,
+  "text": "Wer schubst die Schaukel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q3b": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Wer hilft der Schnecke?",
+  "mos": 3.04,
+  "text": "Wer hilft der Schnecke?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q4": {
+  "cer": 0.0,
+  "dur": 2.05,
+  "eng": "edge1",
+  "hyp": "Wer kriecht ganz langsam?",
+  "mos": 3.2,
+  "text": "Wer kriecht ganz langsam?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_schnecke_q4b": {
+  "cer": 0.0,
+  "dur": 2.41,
+  "eng": "edge1",
+  "hyp": "Wer schaukelt hoch und runter?",
+  "mos": 2.53,
+  "text": "Wer schaukelt hoch und runter?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_st_sonne_1": {
   "cer": 0.0,
   "dur": 3.43,
@@ -7776,6 +8126,46 @@
   "hyp": "Was essen die Katze und das Zebra?",
   "mos": 3.02,
   "text": "Was essen die Katze und das Zebra?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q3": {
+  "cer": 0.0,
+  "dur": 2.42,
+  "eng": "edge1",
+  "hyp": "Womit fahren die Tiere zum Zoo?",
+  "mos": 3.25,
+  "text": "Womit fahren die Tiere zum Zoo?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q3b": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Was fährt zum Zoo?",
+  "mos": 3.16,
+  "text": "Was fährt zum Zoo?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q4": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Wer sitzt im Zug?",
+  "mos": 3.17,
+  "text": "Wer sitzt im Zug?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q4b": {
+  "cer": 0.0,
+  "dur": 2.44,
+  "eng": "edge1",
+  "hyp": "Wer gibt dem Zebra die Pizza?",
+  "mos": 3.28,
+  "text": "Wer gibt dem Zebra die Pizza?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },

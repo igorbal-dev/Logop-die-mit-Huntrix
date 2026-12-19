@@ -22,7 +22,9 @@
     try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch(e){}
     try { const de = document.documentElement; if (!document.fullscreenElement && de.requestFullscreen && !/iPhone|iPad/.test(navigator.userAgent)) de.requestFullscreen().catch(() => {}); } catch(e){}
     SA.$('#loading').hidden = false;
-    await Promise.all([SA.A.loadSounds(Object.keys(SA.A.LINES)), SA.AUTO ? null : SA.M.setup(), T.ready]);
+    /* записи качаются в фоне (сжатые, из кэша — быстро); старт ждёт их не дольше 1,5 с — чего нет, докачается при проигрывании */
+    const snd = SA.A.loadSounds(Object.keys(SA.A.LINES));
+    await Promise.all([Promise.race([snd, SA.AUTO ? snd : new Promise(r => setTimeout(r, 1500))]), SA.AUTO ? null : SA.M.setup(), T.ready]);
     SA.$('#loading').hidden = true;
     running = false;
     SA.openMap();
