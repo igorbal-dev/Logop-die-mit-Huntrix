@@ -15,3 +15,12 @@
 @keyframes lgtw{from{transform:scale(.8) rotate(-10deg);opacity:.7}to{transform:scale(1.1) rotate(10deg);opacity:1}}
 .card.lghole{background:#efe6fa;box-shadow:inset 0 0 0 5px #d9c8ef}
 .lgq{width:100%;height:100%;display:grid;place-items:center;font-size:min(11vw,22vh);font-weight:700;color:#b9a3da}
+
+/* части тела (X.koerper): рисунок по центру доски, области нажатия .hit прозрачные, подсвечиваются */
+.kp-box{position:absolute;left:8%;right:8%;top:3%;bottom:3%;display:flex;justify-content:center}
+.kp-box svg{max-width:100%;max-height:100%}
+.bp{cursor:pointer}
+.bp .hit{fill:transparent;pointer-events:all;transition:fill .2s}
+.bp.glow .hit{fill:rgba(255,236,80,.45)}
+.bp.ok .hit{fill:rgba(76,195,94,.42)}
+.bp.no .hit{fill:rgba(255,90,90,.3)}

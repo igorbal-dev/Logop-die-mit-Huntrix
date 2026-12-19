@@ -227,6 +227,47 @@
     await X.answer(cards, order.indexOf(big), {cue: () => say(`t2_${k}_${word}`), prompts: [null, `t2_${k}2`, `t2_ru_${k}`]}, {block: 'listen', id: `${k}:${word}`});
   };
 
+  /* ---------- 8в. Части тела: Wo ist die Nase? (19.12) ----------
+     Эмили нажимает на место на рисунке. Лицо (волосы, глаза, уши, нос, рот) — крупным лицом во весь экран, чтобы
+     маленький палец попадал; тело (живот, ладошки, ноги, ступни) — фигуркой целиком. Над каждой частью — прозрачная
+     область нажатия побольше (.hit), она же подсвечивается (жёлтым — подсказка, зелёным — верно). */
+  const SK = '#ffd9c2', INK2 = '#4a3550', ST = `stroke="${INK2}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`;
+  const g = (part, art, hit) => `<g class="bp" data-part="${part}">${art}${hit.replace(/<(\w+)/g, '<$1 class="hit"')}</g>`;
+  const FACE = () => `<svg viewBox="0 0 260 270" style="width:100%;height:100%">
+    ${g('ohr', `<ellipse cx="42" cy="146" rx="20" ry="30" fill="${SK}" ${ST}/><ellipse cx="218" cy="146" rx="20" ry="30" fill="${SK}" ${ST}/>`,
+        `<ellipse cx="38" cy="146" rx="32" ry="44"/><ellipse cx="222" cy="146" rx="32" ry="44"/>`)}
+    <circle cx="130" cy="146" r="92" fill="${SK}" ${ST}/><circle cx="82" cy="180" r="13" fill="#ffb3c7"/><circle cx="178" cy="180" r="13" fill="#ffb3c7"/>
+    ${g('haare', `<path d="M38 140 q-6 -112 92 -112 q98 0 92 112 q-22 -62 -92 -66 q-70 4 -92 66 z" fill="#8a5a3b" ${ST}/>`, `<path d="M30 140 q-8 -122 100 -122 q108 0 100 122 q-22 -56 -100 -60 q-78 4 -100 60 z"/>`)}
+    ${g('auge', `<ellipse cx="96" cy="136" rx="17" ry="14" fill="#fff" ${ST}/><circle cx="98" cy="137" r="7" fill="${INK2}"/><ellipse cx="164" cy="136" rx="17" ry="14" fill="#fff" ${ST}/><circle cx="166" cy="137" r="7" fill="${INK2}"/>`,
+        `<circle cx="96" cy="134" r="27"/><circle cx="164" cy="134" r="27"/>`)}
+    ${g('nase', `<path d="M130 148 q-12 24 -2 28 q8 3 14 -3" fill="none" ${ST}/>`, `<ellipse cx="130" cy="165" rx="20" ry="22"/>`)}
+    ${g('mund', `<path d="M98 198 q32 32 64 0 q-32 9 -64 0 z" fill="#e86a6a" ${ST}/>`, `<ellipse cx="130" cy="206" rx="42" ry="22"/>`)}
+  </svg>`;
+  const BODY = () => `<svg viewBox="0 0 220 330" style="width:100%;height:100%">
+    <path d="M76 104 L36 168 M144 104 L184 168" stroke="#5aa9ff" stroke-width="22" stroke-linecap="round" fill="none"/>
+    ${g('bein', `<rect x="78" y="186" width="28" height="92" rx="10" fill="#4a5a8a" ${ST}/><rect x="114" y="186" width="28" height="92" rx="10" fill="#4a5a8a" ${ST}/>`,
+        `<rect x="70" y="190" width="40" height="84"/><rect x="110" y="190" width="40" height="84"/>`)}
+    ${g('bauch', `<rect x="68" y="90" width="84" height="108" rx="26" fill="#5aa9ff" ${ST}/><circle cx="110" cy="160" r="4" fill="${INK2}"/>`, `<rect x="62" y="96" width="96" height="96" rx="26"/>`)}
+    <circle cx="110" cy="52" r="36" fill="${SK}" ${ST}/><path d="M74 50 q0 -42 36 -42 q36 0 36 42 q-10 -22 -36 -24 q-26 2 -36 24 z" fill="#8a5a3b" ${ST}/>
+    <circle cx="98" cy="54" r="4" fill="${INK2}"/><circle cx="122" cy="54" r="4" fill="${INK2}"/><path d="M100 68 q10 9 20 0" fill="none" ${ST}/>
+    ${g('hand', `<circle cx="32" cy="176" r="15" fill="${SK}" ${ST}/><circle cx="188" cy="176" r="15" fill="${SK}" ${ST}/>`, `<circle cx="30" cy="178" r="30"/><circle cx="190" cy="178" r="30"/>`)}
+    ${g('fuss', `<ellipse cx="86" cy="292" rx="26" ry="14" fill="#ff7a59" ${ST}/><ellipse cx="134" cy="292" rx="26" ry="14" fill="#ff7a59" ${ST}/>`,
+        `<ellipse cx="84" cy="294" rx="34" ry="24"/><ellipse cx="136" cy="294" rx="34" ry="24"/>`)}
+  </svg>`;
+  X.KOERPER = {haare: 'face', auge: 'face', ohr: 'face', nase: 'face', mund: 'face', bauch: 'body', hand: 'body', bein: 'body', fuss: 'body'};
+  X.koerper = async (part) => {
+    const face = X.KOERPER[part] === 'face', b = X.board();
+    const box = SA.el('div', 'kp-box pop', face ? FACE() : BODY()); b.appendChild(box);
+    const parts = [...box.querySelectorAll('.bp')], right = parts.findIndex(p => p.dataset.part === part);
+    X.help(2, ['t2_kp_intro']);
+    if (X.once('koerper')){ T.body(2, 'point'); await say('t2_kp_intro'); }
+    T.body(2, 'listen');
+    const first = await X.answer(parts, right, {cue: () => say('t2_kp_' + part), prompts: [null, 't2_kp2_' + part, 't2_ru_kp_' + part]}, {block: 'listen', id: 'koerper:' + part});
+    if (first !== null){ T.body(2, 'point'); await say('t2_kpn_' + part); }
+  };
+  let lastKp = null;
+  X.koerperRandom = () => { const p = lastKp = SA.pick(Object.keys(X.KOERPER).filter(x => x !== lastKp)); return X.koerper(p); };
+
   /* ---------- 9. Один или много ---------- */
   X.MEHRZAHL = ['hase', 'ball', 'apfel', 'blume', 'fisch', 'katze', 'schuh', 'stern', 'auto', 'ente', 'kerze', 'banane', 'maus', 'keks'].filter(inW);
   /* viele: true — «Viele Hasen!», false — «Ein Hase.»; не задано — случайно */

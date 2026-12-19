@@ -8653,6 +8653,191 @@
    "t": 2,
    "lang": "de",
    "text": "Wo ist der kleine Stern?"
+  },
+  "t2_kp_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hör gut zu und tipp auf das, was ich sage!"
+  },
+  "t2_kp_haare": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Haare?"
+  },
+  "t2_kp2_haare": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Haare!"
+  },
+  "t2_kpn_haare": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Haare!"
+  },
+  "t2_ru_kp_haare": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где волосы? Покажи."
+  },
+  "t2_kp_auge": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Augen?"
+  },
+  "t2_kp2_auge": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Augen!"
+  },
+  "t2_kpn_auge": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Augen!"
+  },
+  "t2_ru_kp_auge": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где глазки? Покажи."
+  },
+  "t2_kp_ohr": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Ohren?"
+  },
+  "t2_kp2_ohr": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Ohren!"
+  },
+  "t2_kpn_ohr": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Ohren!"
+  },
+  "t2_ru_kp_ohr": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где ушки? Покажи."
+  },
+  "t2_kp_nase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist die Nase?"
+  },
+  "t2_kp2_nase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Nase!"
+  },
+  "t2_kpn_nase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das ist die Nase!"
+  },
+  "t2_ru_kp_nase": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где носик? Покажи."
+  },
+  "t2_kp_mund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Mund?"
+  },
+  "t2_kp2_mund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf den Mund!"
+  },
+  "t2_kpn_mund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das ist der Mund!"
+  },
+  "t2_ru_kp_mund": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где ротик? Покажи."
+  },
+  "t2_kp_bauch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Bauch?"
+  },
+  "t2_kp2_bauch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf den Bauch!"
+  },
+  "t2_kpn_bauch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das ist der Bauch!"
+  },
+  "t2_ru_kp_bauch": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где животик? Покажи."
+  },
+  "t2_kp_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Hände?"
+  },
+  "t2_kp2_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Hände!"
+  },
+  "t2_kpn_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Hände!"
+  },
+  "t2_ru_kp_hand": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где ладошки? Покажи."
+  },
+  "t2_kp_bein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Beine?"
+  },
+  "t2_kp2_bein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Beine!"
+  },
+  "t2_kpn_bein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Beine!"
+  },
+  "t2_ru_kp_bein": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где ножки? Покажи."
+  },
+  "t2_kp_fuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind die Füße?"
+  },
+  "t2_kp2_fuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tipp auf die Füße!"
+  },
+  "t2_kpn_fuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das sind die Füße!"
+  },
+  "t2_ru_kp_fuss": {
+   "t": 2,
+   "lang": "ru",
+   "text": "На что надевают ботинки? Покажи."
   }
  }
 }
