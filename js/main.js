@@ -15,6 +15,8 @@
     SA.$('#loading').hidden = true;
   }
 
+  /* просим постоянное хранилище — где браузер это умеет, данные сайта не стираются сами */
+  try { navigator.storage && navigator.storage.persist && navigator.storage.persist().catch(() => {}); } catch(e){}
   let running = false;
   SA.$('#go').addEventListener('click', async () => {
     if (running) return; running = true;

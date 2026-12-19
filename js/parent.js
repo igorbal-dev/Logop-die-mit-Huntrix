@@ -57,6 +57,7 @@
     }).join('');
 
     box.innerHTML = `<h1>Speech Academy — для родителей <button class="close" id="pclose" aria-label="Закрыть">✕</button></h1>
+      ${safetyHtml(d)}
       <div class="box">
         <label>Длительность занятия: <input type="range" id="sMin" min="10" max="30" step="5" value="${st.minutes}"> <b id="sMinV">${st.minutes} мин</b></label>
         <p class="muted">Для 5 лет лучше 10–15 минут каждый день, чем одно длинное занятие. Задания подстраиваются под время сами.</p>
@@ -168,7 +169,9 @@ ${soundsHtml(d)}
   function transferUI(){
     const msg = (t, ok) => { const m = SA.$('#xMsg'); if (m){ m.textContent = t; m.style.color = ok ? '#1f8a5a' : '#a33'; } };
     const day = () => { const n = new Date(), z = x => String(x).padStart(2, '0'); return `${n.getFullYear()}-${z(n.getMonth() + 1)}-${z(n.getDate())}`; };
+    const backedUp = () => P.setSetting('lastBackup', new Date().toISOString());
     SA.$('#xSave').onclick = () => {
+      backedUp();
       const url = URL.createObjectURL(new Blob([exportText()], {type: 'application/json'})), a = document.createElement('a');
       a.href = url; a.download = `speech-academy-progress-${day()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
       msg('Файл сохранён в загрузки. Перешлите его на другое устройство (почта, мессенджер, AirDrop) и там нажмите «Из файла».', true);
@@ -176,6 +179,7 @@ ${soundsHtml(d)}
     SA.$('#xCopy').onclick = async () => {
       const txt = exportText(), ta = SA.$('#xOutText');
       let ok = false; try { await navigator.clipboard.writeText(txt); ok = true; } catch(e){}
+      backedUp();
       if (ok){ ta.hidden = true; msg('Скопировано. Вставьте этот текст в поле «вставьте сюда» на другом устройстве (переслать можно через заметки или мессенджер).', true); }
       else { ta.hidden = false; ta.value = txt; ta.focus(); ta.select(); msg('Не удалось скопировать автоматически. Текст выделен в поле выше — скопируйте его вручную.', false); }
     };
@@ -191,6 +195,18 @@ ${soundsHtml(d)}
     };
     SA.$('#xFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => load(r.result); r.onerror = () => msg('Файл не читается.', false); r.readAsText(f); e.target.value = ''; };
     SA.$('#xLoad').onclick = () => { const t = SA.$('#xText').value; if (!t.trim()){ msg('Сначала вставьте текст в поле выше.', false); return; } load(t); };
+  }
+  /* ---------- сохранность прогресса: Safari на iPhone/iPad стирает данные сайта, если им не пользовались 7 дней
+     (с иконки на экране «Домой» — не стирает, но у неё СВОЯ память: прогресс надо перенести). Плюс напоминание о копии. ---------- */
+  function safetyHtml(d){
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const app = navigator.standalone || matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches;
+    const last = d.settings.lastBackup, old = !last || Date.now() - new Date(last) > 30*864e5, out = [];
+    if (ios && !app) out.push(`<p><b>Чтобы iPhone/iPad не стёр прогресс</b> (Safari стирает данные сайта, если 7 дней не заниматься):</p>
+      <ol><li>внизу этого раздела нажмите «Скопировать как текст»;</li><li>в Safari: кнопка «Поделиться» → «На экран „Домой“»;</li>
+      <li>откройте Speech Academy с новой иконки, родительский раздел → вставьте текст → «Загрузить из текста»;</li><li>дальше заниматься только с иконки.</li></ol>`);
+    if (d.sessions.length >= 10 && old) out.push(`<p><b>Резервная копия</b> ${last ? 'делалась больше месяца назад' : 'ещё не делалась'} — внизу раздела «Сохранить прогресс в файл» (или «Скопировать как текст» и сохранить в заметки).</p>`);
+    return out.length ? `<div class="box" style="background:#fff7d6;border:2px solid #ffd84d">${out.join('')}</div>` : '';
   }
   /* ---------- советы логопеда: как заниматься самим (с 19.12 — без Claude) ---------- */
   /* сводка для живого логопеда — по-немецки (логопед в Берлине), только факты из приложения */
