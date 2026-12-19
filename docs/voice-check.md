@@ -3,7 +3,7 @@
 Создаётся `tools/tts.py`. Распознавание речи сравнивает запись с текстом; DNSMOS — оценка чистоты звука (1–5).
 Распознавание не гарантирует естественность — сомнительное надо послушать (родительский раздел → Озвучка).
 
-Всего реплик: 1501. Не совпало с текстом: 10. Низкая чистота звука: 83.
+Всего реплик: 1614. Не совпало с текстом: 10. Низкая чистота звука: 91.
 
 ## Не совпало с текстом — послушать
 
@@ -57,12 +57,20 @@
 | t2_pl_vase | Viele Vasen! | 2.54 |
 | t2_r_la | Lah, lah, lah. | 2.55 |
 | t2_ru_klatsch_s | Услышишь змейку «ссс» — хлопни по ладошке! | 2.34 |
+| t2_ru_st_biene_q2 | Кто прилетел к цветку? | 2.32 |
+| t2_ru_st_biene_q4 | Что любит пчела? | 2.51 |
+| t2_ru_st_licht_q4 | Где спят Эмили и мишка? | 2.26 |
 | t2_ru_st_sonne_q3 | Кто вышел из домика? | 2.58 |
 | t2_s_ha | Hah! | 2.53 |
 | t2_s_mi | Mie! | 2.32 |
 | t2_s_scho | Schoh! | 2.49 |
 | t2_s_schu | Schuh! | 2.49 |
+| t2_st_ballon_q1 | Was fliegt weg? | 2.53 |
+| t2_st_ballon_q1b | Was fliegt in den Baum? | 2.32 |
+| t2_st_ballon_q4 | Was isst Lili? | 2.19 |
+| t2_st_licht_q4b | Wo ist Emily am Ende? | 2.33 |
 | t2_st_rakete_q4b | Was fliegt hoch in den Himmel? | 2.59 |
+| t2_st_schnecke_q4b | Wer schaukelt hoch und runter? | 2.53 |
 | t2_story_ende | Und das ist das Ende. | 2.59 |
 | t2_verb_winken | Wer winkt? | 2.3 |
 | t2_w_blume | Blume! | 2.53 |

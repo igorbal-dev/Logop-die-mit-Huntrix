@@ -5789,6 +5789,86 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_st_ballon_q1": {
+  "cer": 0.0,
+  "dur": 2.85,
+  "eng": "edge1",
+  "hyp": "Что улетело?  Покажи.",
+  "mos": 3.21,
+  "text": "Что улетело? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_ballon_q2": {
+  "cer": 0.0,
+  "dur": 1.77,
+  "eng": "edge1",
+  "hyp": "Куда улетел шарик?",
+  "mos": 2.83,
+  "text": "Куда улетел шарик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_ballon_q3": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Что принесла Лили?",
+  "mos": 2.95,
+  "text": "Что принесла Лили?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_ballon_q4": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Что ела Лили?",
+  "mos": 2.65,
+  "text": "Что ела Лили?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_biene_q1": {
+  "cer": 0.0,
+  "dur": 3.22,
+  "eng": "edge1",
+  "hyp": "Кто сидел под деревом?  Покажи.",
+  "mos": 3.16,
+  "text": "Кто сидел под деревом? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_biene_q2": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Кто прилетел к цветку?",
+  "mos": 2.32,
+  "text": "Кто прилетел к цветку?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_biene_q3": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Что было у папы?",
+  "mos": 3.24,
+  "text": "Что было у папы?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_biene_q4": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Что любит пчела?",
+  "mos": 2.51,
+  "text": "Что любит пчела?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_st_frosch_q1": {
   "cer": 0.0,
   "dur": 1.24,
@@ -5826,6 +5906,86 @@
   "hyp": "Кто говорит «ква»?",
   "mos": 2.85,
   "text": "Кто говорит «ква»?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_hase_q1": {
+  "cer": 0.0,
+  "dur": 3.21,
+  "eng": "edge1",
+  "hyp": "Кто лежал на диване?  Покажи.",
+  "mos": 2.89,
+  "text": "Кто лежал на диване? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_hase_q2": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Что ест зайчик?",
+  "mos": 3.03,
+  "text": "Что ест зайчик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_hase_q3": {
+  "cer": 0.08,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Что пьет зайчик?",
+  "mos": 3.17,
+  "text": "Что пьёт зайчик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_hase_q4": {
+  "cer": 0.0,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Где спит зайчик?",
+  "mos": 2.72,
+  "text": "Где спит зайчик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_koffer_q1": {
+  "cer": 0.0,
+  "dur": 3.14,
+  "eng": "edge1",
+  "hyp": "Кто собирал чемодан?  Покажи.",
+  "mos": 2.93,
+  "text": "Кто собирал чемодан? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_koffer_q2": {
+  "cer": 0.0,
+  "dur": 2.21,
+  "eng": "edge1",
+  "hyp": "Что кошка положила в чемодан?",
+  "mos": 3.22,
+  "text": "Что кошка положила в чемодан?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_koffer_q3": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Кому подарили огурец?",
+  "mos": 2.92,
+  "text": "Кому подарили огурец?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_koffer_q4": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Что собирала кошка?",
+  "mos": 2.72,
+  "text": "Что собирала кошка?",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -6216,6 +6376,16 @@
   "hyp": "На чём звери едут в зоопарк?",
   "mos": 3.07,
   "text": "На чём звери едут в зоопарк?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_zug_q4": {
+  "cer": 0.0,
+  "dur": 2.09,
+  "eng": "edge1",
+  "hyp": "Кто сидел в поезде спицей?",
+  "mos": 2.97,
+  "text": "Кто сидел в поезде с пиццей?",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -6841,6 +7011,246 @@
   "mos": null,
   "text": "ssss (звук)"
  },
+ "t2_st_ballon_1": {
+  "cer": 0.0,
+  "dur": 5.54,
+  "eng": "edge1",
+  "hyp": "Das ist Lili. Lili ist einen Loli.  Und sie hat einen Ballon.",
+  "mos": 2.94,
+  "text": "Das ist Lili. Lili isst einen Lolli. Und sie hat einen Ballon.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_2": {
+  "cer": 0.0,
+  "dur": 6.45,
+  "eng": "edge1",
+  "hyp": "Oh nein! Der Ballon fliegt weg. Er fliegt hoch in den Baum.",
+  "mos": 2.99,
+  "text": "Oh nein! Der Ballon fliegt weg. Er fliegt hoch in den Baum.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_3": {
+  "cer": 0.0,
+  "dur": 4.87,
+  "eng": "edge1",
+  "hyp": "Lili holt die Leiter.  Sie klettert langsam hoch.",
+  "mos": 3.29,
+  "text": "Lili holt die Leiter. Sie klettert langsam hoch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_4": {
+  "cer": 0.0,
+  "dur": 4.36,
+  "eng": "edge1",
+  "hyp": "Lili hat den Ballon wieder.  Toll, Lili.",
+  "mos": 3.08,
+  "text": "Lili hat den Ballon wieder! Toll, Lili!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q1": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Was fliegt weg?",
+  "mos": 2.53,
+  "text": "Was fliegt weg?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q1b": {
+  "cer": 0.06,
+  "dur": 1.87,
+  "eng": "edge1",
+  "hyp": "Was liegt in den Baum?",
+  "mos": 2.32,
+  "text": "Was fliegt in den Baum?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q2": {
+  "cer": 0.0,
+  "dur": 1.72,
+  "eng": "edge1",
+  "hyp": "Wohin fliegt der Ballon?",
+  "mos": 2.82,
+  "text": "Wohin fliegt der Ballon?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q2b": {
+  "cer": 0.0,
+  "dur": 2.0,
+  "eng": "edge1",
+  "hyp": "Wo bleibt der Ballon hängen?",
+  "mos": 3.04,
+  "text": "Wo bleibt der Ballon hängen?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q3": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Was holt Lili?",
+  "mos": 2.68,
+  "text": "Was holt Lili?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q3b": {
+  "cer": 0.0,
+  "dur": 2.03,
+  "eng": "edge1",
+  "hyp": "Womit klettert Lili hoch?",
+  "mos": 2.92,
+  "text": "Womit klettert Lili hoch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q4": {
+  "cer": 0.0,
+  "dur": 1.34,
+  "eng": "edge1",
+  "hyp": "Was ist lili?",
+  "mos": 2.19,
+  "text": "Was isst Lili?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_ballon_q4b": {
+  "cer": 0.0,
+  "dur": 2.09,
+  "eng": "edge1",
+  "hyp": "Was ist Lili am Anfang?",
+  "mos": 2.84,
+  "text": "Was isst Lili am Anfang?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_1": {
+  "cer": 0.0,
+  "dur": 4.64,
+  "eng": "edge1",
+  "hyp": "Papa sitzt unter dem Baum.  Da ist eine Blume.",
+  "mos": 3.08,
+  "text": "Papa sitzt unter dem Baum. Da ist eine Blume.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_2": {
+  "cer": 0.0,
+  "dur": 4.5,
+  "eng": "edge1",
+  "hyp": "Da kommt eine Biene.  Die Biene fliegt zur Blume.",
+  "mos": 3.09,
+  "text": "Da kommt eine Biene. Die Biene fliegt zur Blume.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_3": {
+  "cer": 0.0,
+  "dur": 5.34,
+  "eng": "edge1",
+  "hyp": "Papa hat eine Banane.  Aber die Biene mag keine Banane.",
+  "mos": 3.22,
+  "text": "Papa hat eine Banane. Aber die Biene mag keine Banane.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_4": {
+  "cer": 0.0,
+  "dur": 5.52,
+  "eng": "edge1",
+  "hyp": "Die Biene mag die Blume.  Papa sagt, Tschüss, Biene.",
+  "mos": 3.28,
+  "text": "Die Biene mag die Blume. Papa sagt: Tschüss, Biene!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q1": {
+  "cer": 0.0,
+  "dur": 1.93,
+  "eng": "edge1",
+  "hyp": "Wer sitzt unter dem Baum?",
+  "mos": 2.91,
+  "text": "Wer sitzt unter dem Baum?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q1b": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Wer hat eine Banane?",
+  "mos": 3.18,
+  "text": "Wer hat eine Banane?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q2": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Wer fliegt zur Blume?",
+  "mos": 2.78,
+  "text": "Wer fliegt zur Blume?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q2b": {
+  "cer": 0.0,
+  "dur": 1.68,
+  "eng": "edge1",
+  "hyp": "Wer kommt zur Blume?",
+  "mos": 3.13,
+  "text": "Wer kommt zur Blume?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q3": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Was hat Papa?",
+  "mos": 3.37,
+  "text": "Was hat Papa?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q3b": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Was mag die Biene nicht?",
+  "mos": 3.03,
+  "text": "Was mag die Biene nicht?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q4": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Was mag die Biene?",
+  "mos": 2.9,
+  "text": "Was mag die Biene?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_biene_q4b": {
+  "cer": 0.0,
+  "dur": 1.7,
+  "eng": "edge1",
+  "hyp": "Wohin fliegt die Biene?",
+  "mos": 3.04,
+  "text": "Wohin fliegt die Biene?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_st_frosch_1": {
   "cer": 0.0,
   "dur": 4.48,
@@ -6968,6 +7378,236 @@
   "hyp": "Der Hase liegt auf dem Sofa.  Er hat Hunger.",
   "mos": 3.2,
   "text": "Der Hase liegt auf dem Sofa. Er hat Hunger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_2": {
+  "cer": 0.0,
+  "dur": 5.13,
+  "eng": "edge1",
+  "hyp": "Auf dem Tisch ist Salat.  Der Hase isst den Salat.",
+  "mos": 3.19,
+  "text": "Auf dem Tisch ist Salat. Der Hase isst den Salat.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_3": {
+  "cer": 0.0,
+  "dur": 4.87,
+  "eng": "edge1",
+  "hyp": "Dann trinkt der Hase Saft.  Der Saft ist so lecker.",
+  "mos": 2.99,
+  "text": "Dann trinkt der Hase Saft. Der Saft ist so lecker!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_4": {
+  "cer": 0.0,
+  "dur": 4.84,
+  "eng": "edge1",
+  "hyp": "Jetzt ist der Hase satt.  Er schläft auf dem Sofa.",
+  "mos": 3.02,
+  "text": "Jetzt ist der Hase satt. Er schläft auf dem Sofa.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q1": {
+  "cer": 0.0,
+  "dur": 1.85,
+  "eng": "edge1",
+  "hyp": "Wer liegt auf dem Sofa?",
+  "mos": 2.9,
+  "text": "Wer liegt auf dem Sofa?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q1b": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Wer hat Hunger?",
+  "mos": 3.28,
+  "text": "Wer hat Hunger?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q2": {
+  "cer": 0.0,
+  "dur": 1.66,
+  "eng": "edge1",
+  "hyp": "Was ist der Hase?",
+  "mos": 3.0,
+  "text": "Was isst der Hase?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q2b": {
+  "cer": 0.0,
+  "dur": 1.62,
+  "eng": "edge1",
+  "hyp": "Was ist auf dem Tisch?",
+  "mos": 2.74,
+  "text": "Was ist auf dem Tisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q3": {
+  "cer": 0.0,
+  "dur": 1.62,
+  "eng": "edge1",
+  "hyp": "Was trinkt der Hase?",
+  "mos": 3.15,
+  "text": "Was trinkt der Hase?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q3b": {
+  "cer": 0.0,
+  "dur": 1.87,
+  "eng": "edge1",
+  "hyp": "Was trinkt der Hase dann?",
+  "mos": 3.27,
+  "text": "Was trinkt der Hase dann?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q4": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Wo schläft der Hase?",
+  "mos": 2.89,
+  "text": "Wo schläft der Hase?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_hase_q4b": {
+  "cer": 0.0,
+  "dur": 2.24,
+  "eng": "edge1",
+  "hyp": "Wo ist der Hase am Ende?",
+  "mos": 2.72,
+  "text": "Wo ist der Hase am Ende?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_1": {
+  "cer": 0.0,
+  "dur": 4.64,
+  "eng": "edge1",
+  "hyp": "Die Katze packt den Koffer.  Sie besucht die Gans.",
+  "mos": 3.13,
+  "text": "Die Katze packt den Koffer. Sie besucht die Gans.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_2": {
+  "cer": 0.0,
+  "dur": 4.33,
+  "eng": "edge1",
+  "hyp": "In den Koffer kommt ein Kamm und ein Keks.",
+  "mos": 3.22,
+  "text": "In den Koffer kommt ein Kamm. Und ein Keks.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_3": {
+  "cer": 0.0,
+  "dur": 5.23,
+  "eng": "edge1",
+  "hyp": "Und eine Gurke.  Die Gurke ist ein Geschenk für die Gans.",
+  "mos": 3.38,
+  "text": "Und eine Gurke! Die Gurke ist ein Geschenk für die Gans.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_4": {
+  "cer": 0.0,
+  "dur": 5.91,
+  "eng": "edge1",
+  "hyp": "Die Gans freut sich. Danke, Katze.  Die Gurke ist lecker.",
+  "mos": 3.21,
+  "text": "Die Gans freut sich: Danke, Katze! Die Gurke ist lecker!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q1": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Wer packt den Koffer?",
+  "mos": 3.12,
+  "text": "Wer packt den Koffer?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q1b": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Wer besucht die Gans?",
+  "mos": 3.19,
+  "text": "Wer besucht die Gans?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q2": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Was kommt in den Koffer?",
+  "mos": 3.07,
+  "text": "Was kommt in den Koffer?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q2b": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Was packt die Katze ein?",
+  "mos": 3.03,
+  "text": "Was packt die Katze ein?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q3": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Wer bekommt die Gurke?",
+  "mos": 3.19,
+  "text": "Wer bekommt die Gurke?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q3b": {
+  "cer": 0.0,
+  "dur": 1.83,
+  "eng": "edge1",
+  "hyp": "Für wen ist die Gurke?",
+  "mos": 2.88,
+  "text": "Für wen ist die Gurke?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q4": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Was packt die Katze?",
+  "mos": 3.13,
+  "text": "Was packt die Katze?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_koffer_q4b": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Was hat die Katze dabei?",
+  "mos": 3.33,
+  "text": "Was hat die Katze dabei?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
