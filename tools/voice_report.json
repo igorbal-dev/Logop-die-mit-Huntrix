@@ -2149,6 +2149,146 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_gross2": {
+  "cer": 0.0,
+  "dur": 1.94,
+  "eng": "edge1",
+  "hyp": "Tipp auf das große Bild.",
+  "mos": 3.33,
+  "text": "Tipp auf das große Bild!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_apfel": {
+  "cer": 0.0,
+  "dur": 1.9,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Apfel?",
+  "mos": 3.05,
+  "text": "Wo ist der große Apfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_auto": {
+  "cer": 0.0,
+  "dur": 1.89,
+  "eng": "edge1",
+  "hyp": "Wo ist das große Auto?",
+  "mos": 3.15,
+  "text": "Wo ist das große Auto?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_ball": {
+  "cer": 0.0,
+  "dur": 1.81,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Ball?",
+  "mos": 3.25,
+  "text": "Wo ist der große Ball?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_baum": {
+  "cer": 0.0,
+  "dur": 1.91,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Baum?",
+  "mos": 3.12,
+  "text": "Wo ist der große Baum?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_elefant": {
+  "cer": 0.0,
+  "dur": 2.24,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Elefant?",
+  "mos": 3.11,
+  "text": "Wo ist der große Elefant?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_fisch": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Fisch?",
+  "mos": 3.16,
+  "text": "Wo ist der große Fisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_haus": {
+  "cer": 0.0,
+  "dur": 1.88,
+  "eng": "edge1",
+  "hyp": "Wo ist das große Haus?",
+  "mos": 3.23,
+  "text": "Wo ist das große Haus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_hund": {
+  "cer": 0.0,
+  "dur": 1.92,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Hund?",
+  "mos": 3.03,
+  "text": "Wo ist der große Hund?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_intro": {
+  "cer": 0.0,
+  "dur": 5.98,
+  "eng": "edge1",
+  "hyp": "Groß oder klein?  Hör gut zu und tipp auf das richtige Bild.",
+  "mos": 3.1,
+  "text": "Groß oder klein? Hör gut zu und tipp auf das richtige Bild.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_katze": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Wo ist die große Katze?",
+  "mos": 2.94,
+  "text": "Wo ist die große Katze?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_maus": {
+  "cer": 0.0,
+  "dur": 1.91,
+  "eng": "edge1",
+  "hyp": "Wo ist die große Maus?",
+  "mos": 3.22,
+  "text": "Wo ist die große Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_stern": {
+  "cer": 0.0,
+  "dur": 2.04,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Stern?",
+  "mos": 3.1,
+  "text": "Wo ist der große Stern?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_gross_teddy": {
+  "cer": 0.0,
+  "dur": 1.95,
+  "eng": "edge1",
+  "hyp": "Wo ist der große Teddy?",
+  "mos": 3.14,
+  "text": "Wo ist der große Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_hallo": {
   "cer": 0.0,
   "dur": 3.94,
@@ -2436,6 +2576,136 @@
   "hyp": "Wenn du hörst, klatsch auf die Hand.",
   "mos": 2.51,
   "text": "Wenn du Schhh hörst, klatsch auf die Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein2": {
+  "cer": 0.0,
+  "dur": 1.88,
+  "eng": "edge1",
+  "hyp": "Tipp auf das kleine Bild.",
+  "mos": 3.32,
+  "text": "Tipp auf das kleine Bild!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_apfel": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Apfel?",
+  "mos": 3.34,
+  "text": "Wo ist der kleine Apfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_auto": {
+  "cer": 0.0,
+  "dur": 1.88,
+  "eng": "edge1",
+  "hyp": "Wo ist das kleine Auto?",
+  "mos": 3.33,
+  "text": "Wo ist das kleine Auto?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_ball": {
+  "cer": 0.0,
+  "dur": 1.75,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Ball?",
+  "mos": 3.24,
+  "text": "Wo ist der kleine Ball?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_baum": {
+  "cer": 0.0,
+  "dur": 1.87,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Baum?",
+  "mos": 3.17,
+  "text": "Wo ist der kleine Baum?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_elefant": {
+  "cer": 0.0,
+  "dur": 2.19,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Elefant?",
+  "mos": 3.17,
+  "text": "Wo ist der kleine Elefant?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_fisch": {
+  "cer": 0.0,
+  "dur": 1.84,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Fisch?",
+  "mos": 3.18,
+  "text": "Wo ist der kleine Fisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_haus": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Wo ist das kleine Haus?",
+  "mos": 3.16,
+  "text": "Wo ist das kleine Haus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_hund": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Hund?",
+  "mos": 3.18,
+  "text": "Wo ist der kleine Hund?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_katze": {
+  "cer": 0.0,
+  "dur": 1.77,
+  "eng": "edge1",
+  "hyp": "Wo ist die kleine Katze?",
+  "mos": 3.11,
+  "text": "Wo ist die kleine Katze?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_maus": {
+  "cer": 0.0,
+  "dur": 1.74,
+  "eng": "edge1",
+  "hyp": "Wo ist die kleine Maus?",
+  "mos": 3.37,
+  "text": "Wo ist die kleine Maus?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_stern": {
+  "cer": 0.0,
+  "dur": 2.05,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Stern?",
+  "mos": 3.13,
+  "text": "Wo ist der kleine Stern?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_klein_teddy": {
+  "cer": 0.0,
+  "dur": 1.9,
+  "eng": "edge1",
+  "hyp": "Wo ist der kleine Teddy?",
+  "mos": 3.25,
+  "text": "Wo ist der kleine Teddy?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5599,6 +5869,16 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_gross": {
+  "cer": 0.0,
+  "dur": 1.87,
+  "eng": "edge1",
+  "hyp": "Покажи большую картинку.",
+  "mos": 3.25,
+  "text": "Покажи большую картинку.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_hoer_ch": {
   "cer": 0.05,
   "dur": 9.11,
@@ -5736,6 +6016,16 @@
   "hyp": "Услышишь?  Хлопни по ладошке.",
   "mos": 2.64,
   "text": "Услышишь «шшш» — хлопни по ладошке!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_klein": {
+  "cer": 0.0,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Покажи маленькую картинку.",
+  "mos": 3.1,
+  "text": "Покажи маленькую картинку.",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -6386,6 +6676,116 @@
   "hyp": "Кто сидел в поезде спицей?",
   "mos": 2.97,
   "text": "Кто сидел в поезде с пиццей?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_biene": {
+  "cer": 0.0,
+  "dur": 3.59,
+  "eng": "edge1",
+  "hyp": "Кто говорит жужу?  Покажи.",
+  "mos": 3.08,
+  "text": "Кто говорит «жу-жу»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_esel": {
+  "cer": 0.1,
+  "dur": 3.64,
+  "eng": "edge1",
+  "hyp": "Кто говорит «иа-я»?  Покажи.",
+  "mos": 3.11,
+  "text": "Кто говорит «иа-иа»? Покажи.",
+  "tries": 3,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_frosch": {
+  "cer": 0.0,
+  "dur": 3.79,
+  "eng": "edge1",
+  "hyp": "Кто говорит «ква-ква»?  Покажи.",
+  "mos": 3.1,
+  "text": "Кто говорит «ква-ква»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_gans": {
+  "cer": 0.0,
+  "dur": 3.68,
+  "eng": "edge1",
+  "hyp": "Кто говорит га-га-га?  Покажи.",
+  "mos": 3.01,
+  "text": "Кто говорит «га-га-га»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_hahn": {
+  "cer": 0.0,
+  "dur": 3.78,
+  "eng": "edge1",
+  "hyp": "Кто говорит кукареку?  Покажи.",
+  "mos": 3.08,
+  "text": "Кто говорит «кукареку»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_hund": {
+  "cer": 0.0,
+  "dur": 3.84,
+  "eng": "edge1",
+  "hyp": "Кто говорит гав-гав?  Покажи.",
+  "mos": 2.96,
+  "text": "Кто говорит «гав-гав»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_katze": {
+  "cer": 0.0,
+  "dur": 3.66,
+  "eng": "edge1",
+  "hyp": "Кто говорит мяу?  Покажи.",
+  "mos": 3.04,
+  "text": "Кто говорит «мяу»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_kuh": {
+  "cer": 0.0,
+  "dur": 3.6,
+  "eng": "edge1",
+  "hyp": "Кто говорит «му»?  Покажи.",
+  "mos": 2.9,
+  "text": "Кто говорит «му-у»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_schaf": {
+  "cer": 0.06,
+  "dur": 3.48,
+  "eng": "edge1",
+  "hyp": "Кто говорит Бея?  Покажи.",
+  "mos": 2.99,
+  "text": "Кто говорит «бе-е»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_schwein": {
+  "cer": 0.0,
+  "dur": 3.8,
+  "eng": "edge1",
+  "hyp": "Кто говорит хрю-хрю?  Покажи.",
+  "mos": 2.93,
+  "text": "Кто говорит «хрю-хрю»? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_tier_vogel": {
+  "cer": 0.0,
+  "dur": 3.9,
+  "eng": "edge1",
+  "hyp": "Кто говорит Чик-Чирик?  Покажи.",
+  "mos": 3.05,
+  "text": "Кто говорит «чик-чирик»? Покажи.",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -8876,6 +9276,340 @@
   "hyp": "Noch eine Geschichte für dich. Hör zu!",
   "mos": 3.06,
   "text": "Noch eine Geschichte für dich. Hör zu!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_biene": {
+  "cer": 0.09,
+  "dur": 4.04,
+  "eng": "edge1",
+  "hyp": "Zum, zum. Welches Tier ist das?",
+  "mos": 3.08,
+  "text": "Summ, summ! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_esel": {
+  "cer": 0.0,
+  "dur": 4.23,
+  "eng": "edge1",
+  "hyp": "Ia, ia. Welches Tier ist das?",
+  "mos": 3.02,
+  "text": "I-a, i-a! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_frosch": {
+  "cer": 0.08,
+  "dur": 4.18,
+  "eng": "edge1",
+  "hyp": "Quark, Quark. Welches Tier ist das?",
+  "mos": 3.14,
+  "text": "Quak, quak! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_gans": {
+  "cer": 0.0,
+  "dur": 4.47,
+  "eng": "edge1",
+  "hyp": "Schnatter, Schnatter. Welches Tier ist das?",
+  "mos": 3.25,
+  "text": "Schnatter, schnatter! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_hahn": {
+  "cer": 0.04,
+  "dur": 3.71,
+  "eng": "edge1",
+  "hyp": "Kikariki  Welches Tier ist das?",
+  "mos": 3.24,
+  "text": "Kikeriki! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_hund": {
+  "cer": 0.0,
+  "dur": 4.49,
+  "hyp": "Wow, wow. Welches Tier ist das?",
+  "mos": 3.26,
+  "text": "Wau, wau! Welches Tier ist das?",
+  "tries": 2
+ },
+ "t2_tier2_katze": {
+  "cer": 0.0,
+  "dur": 3.36,
+  "eng": "edge1",
+  "hyp": "Miau. Welches Tier ist das?",
+  "mos": 3.11,
+  "text": "Miau! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_kuh": {
+  "cer": 0.05,
+  "dur": 3.2,
+  "eng": "edge1",
+  "hyp": "U. Welches Tier ist das?",
+  "mos": 3.16,
+  "text": "Muh! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_schaf": {
+  "cer": 0.11,
+  "dur": 3.2,
+  "eng": "edge1",
+  "hyp": "Mei. Welches Tier ist das?",
+  "mos": 3.01,
+  "text": "Mäh! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_schwein": {
+  "cer": 0.08,
+  "dur": 3.93,
+  "eng": "edge1",
+  "hyp": "Boink, Boink. Welches Tier ist das?",
+  "mos": 2.95,
+  "text": "Oink, oink! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier2_vogel": {
+  "cer": 0.0,
+  "dur": 3.94,
+  "eng": "edge1",
+  "hyp": "Piep, piep. Welches Tier ist das?",
+  "mos": 3.07,
+  "text": "Piep, piep! Welches Tier ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_biene": {
+  "cer": 0.0,
+  "dur": 1.89,
+  "eng": "edge1",
+  "hyp": "Wer macht Summ-Summ?",
+  "mos": 3.08,
+  "text": "Wer macht Summ, summ?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_esel": {
+  "cer": 0.0,
+  "dur": 2.14,
+  "eng": "edge1",
+  "hyp": "Wer macht IA, IA?",
+  "mos": 2.93,
+  "text": "Wer macht I-a, i-a?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_frosch": {
+  "cer": 0.12,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Wer macht Quark, Quark?",
+  "mos": 3.0,
+  "text": "Wer macht Quak, quak?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_gans": {
+  "cer": 0.0,
+  "dur": 2.42,
+  "eng": "edge1",
+  "hyp": "Wer macht Schnatter, Schnatter?",
+  "mos": 3.3,
+  "text": "Wer macht Schnatter, schnatter?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_hahn": {
+  "cer": 0.06,
+  "dur": 1.72,
+  "eng": "edge1",
+  "hyp": "Wer macht Kikariki?",
+  "mos": 3.22,
+  "text": "Wer macht Kikeriki?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_hund": {
+  "cer": 0.0,
+  "dur": 2.02,
+  "hyp": "Wer macht wow, wow?",
+  "mos": 3.12,
+  "text": "Wer macht Wau, wau?",
+  "tries": 2
+ },
+ "t2_tier_intro": {
+  "cer": 0.0,
+  "dur": 6.16,
+  "eng": "edge1",
+  "hyp": "Hör gut zu.  Welches Tier macht das?  Tipp auf das Tier.",
+  "mos": 3.04,
+  "text": "Hör gut zu! Welches Tier macht das? Tipp auf das Tier.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_katze": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Wer macht Miau?",
+  "mos": 3.34,
+  "text": "Wer macht Miau?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_kuh": {
+  "cer": 0.1,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Wer macht Mo?",
+  "mos": 3.0,
+  "text": "Wer macht Muh?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_schaf": {
+  "cer": 0.2,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Wie er macht mee?",
+  "mos": 3.19,
+  "text": "Wer macht Mäh?",
+  "tries": 2,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_schwein": {
+  "cer": 0.0,
+  "dur": 2.01,
+  "eng": "edge1",
+  "hyp": "Wer macht Oink, Oink?",
+  "mos": 2.94,
+  "text": "Wer macht Oink, oink?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tier_vogel": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Wer macht Piep, Piep?",
+  "mos": 3.11,
+  "text": "Wer macht Piep, piep?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_biene": {
+  "cer": 0.0,
+  "dur": 3.76,
+  "eng": "edge1",
+  "hyp": "Ja, die Biene macht summ, summ.",
+  "mos": 2.94,
+  "text": "Ja! Die Biene macht Summ, summ!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_esel": {
+  "cer": 0.0,
+  "dur": 4.18,
+  "eng": "edge1",
+  "hyp": "Ja, der Esel macht IA, IA.",
+  "mos": 3.14,
+  "text": "Ja! Der Esel macht I-a, i-a!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_frosch": {
+  "cer": 0.08,
+  "dur": 4.08,
+  "eng": "edge1",
+  "hyp": "Ja, der Frosch macht Quark, Quark.",
+  "mos": 2.78,
+  "text": "Ja! Der Frosch macht Quak, quak!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_gans": {
+  "cer": 0.0,
+  "dur": 4.16,
+  "eng": "edge1",
+  "hyp": "Ja, die Gans macht Schnatter, Schnatter.",
+  "mos": 3.18,
+  "text": "Ja! Die Gans macht Schnatter, schnatter!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_hahn": {
+  "cer": 0.1,
+  "dur": 3.48,
+  "eng": "edge1",
+  "hyp": "Ja, der Hahn macht Kikareki.",
+  "mos": 3.44,
+  "text": "Ja! Der Hahn macht Kikeriki!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_hund": {
+  "cer": 0.0,
+  "dur": 3.68,
+  "hyp": "Ja, der Hund macht wow, wow.",
+  "mos": 3.01,
+  "text": "Ja! Der Hund macht Wau, wau!",
+  "tries": 1
+ },
+ "t2_tiern_katze": {
+  "cer": 0.0,
+  "dur": 3.19,
+  "eng": "edge1",
+  "hyp": "Ja, die Katze macht miau.",
+  "mos": 3.2,
+  "text": "Ja! Die Katze macht Miau!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_kuh": {
+  "cer": 0.14,
+  "dur": 2.84,
+  "eng": "edge1",
+  "hyp": "Ja, die Co macht muh.",
+  "mos": 2.97,
+  "text": "Ja! Die Kuh macht Muh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_schaf": {
+  "cer": 0.0,
+  "dur": 3.01,
+  "eng": "edge1",
+  "hyp": "Ja, das Schaf macht Mäh.",
+  "mos": 3.25,
+  "text": "Ja! Das Schaf macht Mäh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_schwein": {
+  "cer": 0.0,
+  "dur": 3.97,
+  "eng": "edge1",
+  "hyp": "Ja, das Schwein macht oink, oink.",
+  "mos": 3.08,
+  "text": "Ja! Das Schwein macht Oink, oink!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_tiern_vogel": {
+  "cer": 0.0,
+  "dur": 3.83,
+  "eng": "edge1",
+  "hyp": "Ja, der Vogel macht Piep, Piep.",
+  "mos": 3.3,
+  "text": "Ja! Der Vogel macht Piep, piep!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },

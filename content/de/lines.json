@@ -8285,12 +8285,14 @@
   "t2_tier_hund": {
    "t": 2,
    "lang": "de",
-   "text": "Wer macht Wau, wau?"
+   "text": "Wer macht Wau, wau?",
+   "expect": "Wer macht Wow, wow?"
   },
   "t2_tier2_hund": {
    "t": 2,
    "lang": "de",
-   "text": "Wau, wau! Welches Tier ist das?"
+   "text": "Wau, wau! Welches Tier ist das?",
+   "expect": "Wow, wow! Welches Tier ist das?"
   },
   "t2_ru_tier_hund": {
    "t": 2,
@@ -8300,7 +8302,8 @@
   "t2_tiern_hund": {
    "t": 2,
    "lang": "de",
-   "text": "Ja! Der Hund macht Wau, wau!"
+   "text": "Ja! Der Hund macht Wau, wau!",
+   "expect": "Ja! Der Hund macht Wow, wow!"
   },
   "t2_tier_katze": {
    "t": 2,
@@ -8415,7 +8418,11 @@
   "t2_ru_tier_esel": {
    "t": 2,
    "lang": "ru",
-   "text": "Кто говорит «иа-иа»? Покажи."
+   "text": "Кто говорит «иа-иа»? Покажи.",
+   "alts": [
+    "Кто говорит «и-а, и-а»? Покажи.",
+    "Кто говорит: «И-и-а! И-и-а!»? Покажи."
+   ]
   },
   "t2_tiern_esel": {
    "t": 2,
