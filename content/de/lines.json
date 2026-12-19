@@ -1345,7 +1345,7 @@
   "t2_trommel_intro": {
    "t": 2,
    "lang": "de",
-   "text": "Wir trommeln Silben. Hör mal: Bah, nah, neh. Drei Mal!"
+   "text": "Wir trommeln Silben. Hör mal: Bah, nah, neh. Dreimal!"
   },
   "t2_trommel2": {
    "t": 2,
@@ -2893,7 +2893,9 @@
   "t2_ru_hoer_ch": {
    "t": 2,
    "lang": "ru",
-   "text": "Слышишь мягкое шипение, как в слове ich? Нажми на кошку. Если нет — на пустой кружок."
+   "text": "Слышишь мягкое шипение, как у кошки: хь? Нажми на кошку. Если нет — на пустой кружок.",
+   "say": "Слышишь мягкое шипение, как у кошки? {ch} Нажми на кошку. Если нет — на пустой кружок.",
+   "expect": "Слышишь мягкое шипение, как у кошки? Нажми на кошку. Если нет — на пустой кружок."
   },
   "t3_laut_intro_ch": {
    "t": 3,
@@ -6139,7 +6141,7 @@
   "t2_wo_auf": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball auf der Kiste?"
+   "text": "Such das Bild: Der Ball ist auf der Kiste."
   },
   "t2_wo2_auf": {
    "t": 2,
@@ -6159,7 +6161,7 @@
   "t2_wo_unter": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball unter dem Tisch?"
+   "text": "Such das Bild: Der Ball ist unter dem Tisch."
   },
   "t2_wo2_unter": {
    "t": 2,
@@ -6179,7 +6181,7 @@
   "t2_wo_in": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball in der Kiste?"
+   "text": "Such das Bild: Der Ball ist in der Kiste."
   },
   "t2_wo2_in": {
    "t": 2,
@@ -6199,7 +6201,7 @@
   "t2_wo_neben": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball neben der Kiste?"
+   "text": "Such das Bild: Der Ball ist neben der Kiste."
   },
   "t2_wo2_neben": {
    "t": 2,
@@ -6219,7 +6221,7 @@
   "t2_wo_hinter": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball hinter der Kiste?"
+   "text": "Such das Bild: Der Ball ist hinter der Kiste."
   },
   "t2_wo2_hinter": {
    "t": 2,
@@ -6239,7 +6241,7 @@
   "t2_wo_vor": {
    "t": 2,
    "lang": "de",
-   "text": "Wo ist der Ball vor der Kiste?"
+   "text": "Such das Bild: Der Ball ist vor der Kiste."
   },
   "t2_wo2_vor": {
    "t": 2,

@@ -140,7 +140,9 @@ async def splice(text, voice, rate, pitch, out):
     for j, chunk in enumerate(re.split(r'(\{\w+\})', text)):
         m = re.fullmatch(r'\{(\w+)\}', chunk)
         if m:
-            f = os.path.join(tmp, f'{j}.mp3'); fx.write(await fx.sound(m.group(1), synth, voice, dur=0.8), f, m.group(1)); parts.append(fx.wav_of(f))
+            # звук немецкий — и в русской подсказке вырезается из немецкого голоса (русский голос читает «ich» как «ич»)
+            src = 'de-DE-KatjaNeural' if voice.startswith('ru-') else voice
+            f = os.path.join(tmp, f'{j}.mp3'); fx.write(await fx.sound(m.group(1), synth, src, dur=0.8), f, m.group(1)); parts.append(fx.wav_of(f))
         else:
             chunk = chunk.strip(' ,;')
             if not re.search(r'\w', chunk): continue
