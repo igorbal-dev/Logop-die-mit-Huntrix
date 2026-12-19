@@ -127,6 +127,11 @@ ${soundsHtml(d)}
     transferUI();
     SA.$('#sKeep').onchange = e => { P.setSetting('keepRec', e.target.checked); if (!e.target.checked) SA.Rec.clear(); };
     const sv = SA.$('#sSndSave'); if (sv) sv.onclick = () => { P.setSounds([...box.querySelectorAll('[data-snd]:checked')].map(c => c.dataset.snd)); render(); };
+    const gs = SA.$('#gSum'); if (gs) gs.onclick = () => { const t = summaryText(P.load());
+      SA.$('#gSumOut').innerHTML = `<textarea readonly rows="16" style="width:100%;font:13px/1.4 system-ui">${esc(t)}</textarea>
+        <button class="btn light" id="gSumCopy">скопировать</button> <button class="btn light" id="gSumPrint">распечатать</button>`;
+      SA.$('#gSumCopy').onclick = () => { const ta = SA.$('#gSumOut textarea'); ta.select(); try { navigator.clipboard.writeText(t); } catch(e){ document.execCommand('copy'); } SA.$('#gSumCopy').textContent = 'скопировано ✓'; };
+      SA.$('#gSumPrint').onclick = () => { const w = window.open('', '_blank'); if (!w) return; w.document.write(`<pre style="font:14px/1.5 system-ui;white-space:pre-wrap">${esc(t)}</pre>`); w.document.close(); w.focus(); w.print(); }; };
     box.querySelectorAll('[data-stage]').forEach(b => b.onclick = () => { const [c, dir] = b.dataset.stage.split(':'), S = SA.SOUNDS[c], i = S.stages.indexOf(P.sndStage(c)) + (+dir);
       if (i >= 0 && i < S.stages.length){ P.setStage(c, S.stages[i]); render(); } });
     box.querySelectorAll('[data-model]').forEach(b => b.onclick = async () => { if (!SA.A.ctx) SA.A.unlock(); await SA.A.loadSounds([b.dataset.model]); SA.A.say(b.dataset.model, {always: true}).catch(() => {}); });
@@ -188,6 +193,31 @@ ${soundsHtml(d)}
     SA.$('#xLoad').onclick = () => { const t = SA.$('#xText').value; if (!t.trim()){ msg('Сначала вставьте текст в поле выше.', false); return; } load(t); };
   }
   /* ---------- советы логопеда: как заниматься самим (с 19.12 — без Claude) ---------- */
+  /* сводка для живого логопеда — по-немецки (логопед в Берлине), только факты из приложения */
+  function summaryText(d){
+    const STG = {hoeren: 'Hören / Lautunterscheidung', allein: 'Laut isoliert', silben: 'in Silben', anfang: 'im Wortanlaut', ende: 'im Wortinlaut/-auslaut', satz: 'im Satz', mastered: 'abgeschlossen'};
+    const day = x => new Date(x).toLocaleDateString('de-DE');
+    const S = d.sessions.filter(s => s && s.date), done = S.filter(s => s.completed);
+    const lines = ['Zusammenfassung aus der Übungs-App „Speech Academy“ (zu Hause, mit den Eltern)', '',
+      'Kind: Emily, 5 Jahre. Familiensprache Russisch, Deutsch in der Kita. Keine Diagnose bekannt.',
+      'Die App übt: Mundmotorik und Atmung, Lautunterscheidung (Antwort durch Tippen), Nachsprechen von Lauten, Silben, Wörtern und Sätzen.',
+      'Ob ein Laut richtig gesprochen wurde, markieren die Eltern (✓ richtig / ~ noch schwierig) — die App bewertet die Aussprache nicht automatisch.', ''];
+    if (S.length) lines.push(`Zeitraum: ${day(S[0].date)} – ${day(S[S.length - 1].date)}; abgeschlossene Übungsblöcke: ${done.length} (je ca. ${Math.round((+d.settings.minutes || 15)/5)} Min.).`);
+    const taps = S.flatMap(s => s.items || []).filter(it => it.kind === 'tap'), tapOk = taps.filter(it => it.result === 'ok').length;
+    const sumT = S.reduce((a, s) => s.sum ? [a[0] + s.sum.taps, a[1] + s.sum.tapOk] : a, [0, 0]);
+    const nT = taps.length + sumT[0], nOk = tapOk + sumT[1];
+    if (nT) lines.push(`Hörverstehen/Lautunterscheidung (Tippen): beim ersten Versuch richtig ${Math.round(100*nOk/nT)} % von ${nT} Aufgaben.`);
+    const codes = [...new Set([...(d.snd.list || []), ...(d.snd.done || []), ...Object.keys(d.snd.st || {})])].filter(c => SA.SOUNDS[c]);
+    if (codes.length){ lines.push('', 'Geübte Laute (von den Eltern als schwierig markiert):');
+      for (const c of codes){ const st = P.sndStage(c), m = (d.snd.done || []).includes(c), ls = P.sndLessons(c).slice(-3);
+        lines.push(`• ${SA.SOUNDS[c].name}: ${m ? 'alle Stufen bis Satzebene geschafft' : 'aktuelle Stufe: ' + STG[st]}` + (ls.length ? `; letzte Übungen: ${ls.map(r => r.stage === 'hoeren' ? `${r.tapOk}/${r.taps} richtig gehört` : `${r.ok}× ✓, ${r.hard}× ~`).join(' | ')}` : '')); } }
+    const cnt = {};
+    for (const s of S) for (const it of s.items || []) if (it.mark && /^(wort|spiel):/.test(it.id || '')){ const w = it.id.split(':')[1]; cnt[w] = (cnt[w] || 0) + (it.mark === 'hard' ? 1 : -1); }
+    const hard = Object.keys(cnt).filter(w => cnt[w] > 0).sort((a, b) => cnt[b] - cnt[a]).slice(0, 12).map(w => (SA.WORDS && SA.WORDS[w] && SA.WORDS[w].w) || w);
+    if (hard.length) lines.push('', 'Wörter, die noch schwierig sind: ' + hard.join(', ') + '.');
+    lines.push('', `Erstellt am ${day(Date.now())}.`);
+    return lines.join('\n');
+  }
   function guideHtml(){
     return `<h2>Советы логопеда</h2>
       <details class="box"><summary><b>Как заниматься дальше самим — прочитать один раз</b></summary>
@@ -218,7 +248,8 @@ ${soundsHtml(d)}
         <li>Эмили стала избегать разговоров, стесняется, злится, что её не понимают;</li>
         <li>заикание (повторяет начало слова, «застревает») дольше 3 месяцев;</li>
         <li>часто переспрашивает, не слышит тихую речь — сначала проверить слух у ЛОР-врача (HNO).</li></ul>
-      <p class="muted">Перед школой: на осмотре U9 (5 лет) спросите педиатра о речи; на школьном осмотре (Einschulungsuntersuchung) речь тоже проверяют — расскажите, что дома русский, а немецкий учит в саду. Возьмите с собой этот раздел: паспорт звука и история занятий помогут логопеду.</p>
+      <p class="muted">Перед школой: на осмотре U9 (5 лет) спросите педиатра о речи; на школьном осмотре (Einschulungsuntersuchung) речь тоже проверяют — расскажите, что дома русский, а немецкий учит в саду. Покажите логопеду сводку — она по-немецки:</p>
+      <p><button class="btn" id="gSum">Сводка для логопеда (Deutsch)</button></p><div id="gSumOut"></div>
       <h3>Если что-то сломалось</h3><ul>
         <li>Раз в месяц сохраняйте прогресс в файл (раздел «Перенос на другое устройство» внизу) — это резервная копия.</li>
         <li>Не ловится выдох или щёки — «Проверка микрофона и камеры» ниже, чувствительность. Звук не играет — проверьте беззвучный режим телефона.</li>
