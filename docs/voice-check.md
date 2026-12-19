@@ -3,7 +3,7 @@
 Создаётся `tools/tts.py`. Распознавание речи сравнивает запись с текстом; DNSMOS — оценка чистоты звука (1–5).
 Распознавание не гарантирует естественность — сомнительное надо послушать (родительский раздел → Озвучка).
 
-Всего реплик: 1688. Не совпало с текстом: 10. Низкая чистота звука: 91.
+Всего реплик: 1725. Не совпало с текстом: 10. Низкая чистота звука: 93.
 
 ## Не совпало с текстом — послушать
 
@@ -33,6 +33,8 @@
 | t2_hoer2_s | Ist da ein Sss drin? | 2.1 |
 | t2_klatsch_s | Wenn du die Schlange hörst, Sss, klatsch auf die Hand! | 2.37 |
 | t2_klatsch_sch | Wenn du Schhh hörst, klatsch auf die Hand! | 2.51 |
+| t2_kp2_auge | Tipp auf die Augen! | 2.58 |
+| t2_kp_fuss | Wo sind die Füße? | 2.52 |
 | t2_maeh | Mäh! | 2.58 |
 | t2_n_flasche | Das ist eine Flasche. | 2.39 |
 | t2_n_oma | Das ist die Oma. | 2.53 |
