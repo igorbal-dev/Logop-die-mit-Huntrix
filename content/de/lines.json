@@ -3087,7 +3087,7 @@
   "t3_p_s1": {
    "t": 3,
    "lang": "de",
-   "text": "Die Sonne scheint."
+   "text": "Die Sonne ist heiß."
   },
   "t3_p_s2": {
    "t": 3,
@@ -3112,12 +3112,12 @@
   "t3_p_z2": {
    "t": 3,
    "lang": "de",
-   "text": "Die Katze schläft."
+   "text": "Die Katze tanzt."
   },
   "t3_p_z3": {
    "t": 3,
    "lang": "de",
-   "text": "Das Zebra hat Streifen."
+   "text": "Das Zebra ist im Zoo."
   },
   "t3_p_z4": {
    "t": 3,
@@ -3212,7 +3212,7 @@
   "t3_p_fw3": {
    "t": 3,
    "lang": "de",
-   "text": "Ich esse einen Apfel."
+   "text": "Die Feder fliegt weit."
   },
   "t3_p_fw4": {
    "t": 3,

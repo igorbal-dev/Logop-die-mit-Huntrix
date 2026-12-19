@@ -110,7 +110,7 @@
   const gm = (...ks) => { const ok = ks.filter(k => X.GAMES[k]); return [...ok, 'kiste', 'ballons'].slice(0, 2); };
   const fc = f => T.img['3_face_' + f] ? f : 'talk_open';
   const storyPick = () => { const ids = X.STORY_IDS || Object.keys(X.STORIES || {}); return X.pickFresh('sa-story-last', ids, [ids[0]], 1)[0]; };      /* каждый раз другая история */
-  const W6 = set(['fisch', 'feder', 'fahne', 'fuss', 'wal', 'wolke'], ['vase', 'hase', 'hose', 'hut', 'hahn', 'frosch', 'apfel', 'sofa']);
+  const W6 = set(['fisch', 'feder', 'fahne', 'fuss', 'wal', 'wolke'], ['vase', 'hase', 'hose', 'hut', 'hahn', 'frosch', 'telefon', 'sofa']);
   const W7 = set(['loewe', 'lampe', 'leiter', 'lolli', 'rose', 'roller'], ['rad', 'ring', 'rakete', 'blume', 'ballon', 'igel', 'teller', 'esel']);
   const W8 = set(['sonne', 'socke', 'salat', 'sofa', 'seife', 'saft'], ['eis', 'bus', 'maus', 'nase', 'hase', 'hose', 'glas', 'nuss']);
   const W9 = set(['schaf', 'schuh', 'schal', 'schaukel', 'schirm', 'schneemann'], ['fisch', 'tisch', 'tasche', 'flasche', 'schwein', 'schere']);
