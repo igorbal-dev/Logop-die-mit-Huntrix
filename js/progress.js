@@ -80,12 +80,24 @@
       return Object.values(by).sort((a, b) => a.lid - b.lid);
     },
     /* переход на следующий этап: два урока подряд (с данными) ≥ 80 % (≥ 4 отметок / ≥ 5 ответов на слух) */
+    _pass: r => r.stage === 'hoeren' ? r.taps >= 5 && r.tapOk/r.taps >= 0.8 : r.ok + r.hard >= 4 && r.ok/(r.ok + r.hard) >= 0.8,
+    _has: r => r.stage === 'hoeren' ? r.taps >= 5 : r.ok + r.hard >= 4,
+    /* уроки текущего этапа (с данными, после начала этапа) — для перехода и для паспорта */
+    _stageLessons(d, code, cur){
+      const since = (d.snd.st[code] && d.snd.st[code].log || []).filter(x => x.stage === cur).slice(-1)[0];
+      return P.sndLessons(code).filter(r => r.stage === cur && (!since || r.date >= since.date));
+    },
+    /* для паспорта: этап i из n, доли ✓ по урокам этапа, сколько хороших уроков подряд ещё нужно */
+    sndStatus(code){
+      const d = P.load(), S = SA.SOUNDS[code], cur = P.sndStage(code), all = P._stageLessons(d, code, cur), rs = all.filter(P._has);
+      const pct = r => r.stage === 'hoeren' ? (r.taps ? r.tapOk/r.taps : null) : (r.ok + r.hard ? r.ok/(r.ok + r.hard) : null);
+      const last = rs.slice(-1)[0], need = last && P._pass(last) ? 1 : 2;
+      return {cur, i: S.stages.indexOf(cur), n: S.stages.length, lessons: all.slice(-8).map(r => Object.assign({}, r, {pct: pct(r), enough: P._has(r)})), need,
+        lastThin: all.length && !P._has(all[all.length - 1]) ? all[all.length - 1] : null, mastered: (d.snd.done || []).includes(code)};
+    },
     sndEval(code){
       const d = P.load(), S = SA.SOUNDS[code], cur = P.sndStage(code);
-      const pass = r => r.stage === 'hoeren' ? r.taps >= 5 && r.tapOk/r.taps >= 0.8 : r.ok + r.hard >= 4 && r.ok/(r.ok + r.hard) >= 0.8;
-      const has = r => r.stage === 'hoeren' ? r.taps >= 5 : r.ok + r.hard >= 4;
-      const since = (d.snd.st[code] && d.snd.st[code].log || []).filter(x => x.stage === cur).slice(-1)[0];
-      const rs = P.sndLessons(code).filter(r => r.stage === cur && has(r) && (!since || r.date >= since.date));
+      const rs = P._stageLessons(d, code, cur).filter(P._has), pass = P._pass;
       const last2 = rs.slice(-2);
       if (last2.length === 2 && last2.every(pass)){
         const i = S.stages.indexOf(cur);

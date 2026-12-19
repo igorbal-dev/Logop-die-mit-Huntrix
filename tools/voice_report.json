@@ -6109,6 +6109,16 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_st_zug_q1": {
+  "cer": 0.0,
+  "dur": 3.79,
+  "eng": "edge1",
+  "hyp": "Кто хотел поехать на поезде?  Покажи.",
+  "mos": 3.3,
+  "text": "Кто хотел поехать на поезде? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_trommel": {
   "cer": 0.0,
   "dur": 2.25,
@@ -7686,6 +7696,86 @@
   "hyp": "Was hat Oma für Teddy?",
   "mos": 3.03,
   "text": "Was hat Oma für Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_1": {
+  "cer": 0.0,
+  "dur": 4.21,
+  "eng": "edge1",
+  "hyp": "Hier kommt der Zug.  Der Zug fährt zum Zoo.",
+  "mos": 3.12,
+  "text": "Hier kommt der Zug. Der Zug fährt zum Zoo.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_2": {
+  "cer": 0.0,
+  "dur": 4.79,
+  "eng": "edge1",
+  "hyp": "Da steht ein Zebra.  Das Zebra will mitfahren.",
+  "mos": 2.84,
+  "text": "Da steht ein Zebra. Das Zebra will mitfahren!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_3": {
+  "cer": 0.0,
+  "dur": 7.64,
+  "eng": "edge1",
+  "hyp": "Das Zebra steigt in den Zug.  Im Zug sitzt die Katze.  Sie hat eine Pizza.",
+  "mos": 3.24,
+  "text": "Das Zebra steigt in den Zug. Im Zug sitzt die Katze. Sie hat eine Pizza.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_4": {
+  "cer": 0.0,
+  "dur": 7.33,
+  "eng": "edge1",
+  "hyp": "Die Katze gibt dem Zebra ein Stück Pizza.  Das Zebra sagt, danke, Katze.",
+  "mos": 2.94,
+  "text": "Die Katze gibt dem Zebra ein Stück Pizza. Das Zebra sagt: Danke, Katze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q1": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Wer will mitfahren?",
+  "mos": 3.18,
+  "text": "Wer will mitfahren?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q1b": {
+  "cer": 0.0,
+  "dur": 1.76,
+  "eng": "edge1",
+  "hyp": "Wer steigt in den Zug?",
+  "mos": 2.84,
+  "text": "Wer steigt in den Zug?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q2": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Was hat die Katze?",
+  "mos": 3.14,
+  "text": "Was hat die Katze?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_zug_q2b": {
+  "cer": 0.0,
+  "dur": 2.8,
+  "eng": "edge1",
+  "hyp": "Was essen die Katze und das Zebra?",
+  "mos": 3.02,
+  "text": "Was essen die Katze und das Zebra?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -10500,6 +10590,16 @@
   "hyp": "(звук)",
   "mos": null,
   "text": "ffff (звук)"
+ },
+ "t3_laut_geschafft": {
+  "cer": 0.0,
+  "dur": 4.31,
+  "eng": "edge1",
+  "hyp": "Super! Diesen Laut kannst du jetzt richtig gut.",
+  "mos": 3.31,
+  "text": "Super! Diesen Laut kannst du jetzt richtig gut!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
  },
  "t3_laut_intro_ch": {
   "cer": 0.0,

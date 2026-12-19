@@ -7716,6 +7716,566 @@
    "t": 3,
    "lang": "de",
    "text": "Super! Diesen Laut kannst du jetzt richtig gut!"
+  },
+  "t2_st_zug_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hier kommt der Zug. Der Zug fährt zum Zoo."
+  },
+  "t2_st_zug_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da steht ein Zebra. Das Zebra will mitfahren!"
+  },
+  "t2_st_zug_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Zebra steigt in den Zug. Im Zug sitzt die Katze. Sie hat eine Pizza."
+  },
+  "t2_st_zug_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Katze gibt dem Zebra ein Stück Pizza. Das Zebra sagt: Danke, Katze!"
+  },
+  "t2_st_zug_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer will mitfahren?"
+  },
+  "t2_st_zug_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer steigt in den Zug?"
+  },
+  "t2_ru_st_zug_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто хотел поехать на поезде? Покажи."
+  },
+  "t2_st_zug_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat die Katze?"
+  },
+  "t2_st_zug_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was essen die Katze und das Zebra?"
+  },
+  "t2_ru_st_zug_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что было у кошки?"
+  },
+  "t2_st_zug_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Womit fahren die Tiere zum Zoo?"
+  },
+  "t2_st_zug_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was fährt zum Zoo?"
+  },
+  "t2_ru_st_zug_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "На чём звери едут в зоопарк?"
+  },
+  "t2_st_zug_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sitzt im Zug?"
+  },
+  "t2_st_zug_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer gibt dem Zebra die Pizza?"
+  },
+  "t2_ru_st_zug_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто сидел в поезде с пиццей?"
+  },
+  "t2_st_licht_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Es ist Abend. Emily trinkt Milch aus dem Becher."
+  },
+  "t2_st_licht_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da kommt der Teddy. Der Teddy sagt: Ich möchte auch Milch!"
+  },
+  "t2_st_licht_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt geht Emily ins Bett. Sie macht das Licht aus."
+  },
+  "t2_st_licht_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Emily sagt: Ich hab dich lieb, Teddy. Schlaf gut!"
+  },
+  "t2_st_licht_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was trinkt Emily?"
+  },
+  "t2_st_licht_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was ist im Becher?"
+  },
+  "t2_ru_st_licht_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что пьёт Эмили? Покажи."
+  },
+  "t2_st_licht_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer möchte auch Milch?"
+  },
+  "t2_st_licht_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sagt: Ich möchte auch Milch?"
+  },
+  "t2_ru_st_licht_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто тоже хочет молока?"
+  },
+  "t2_st_licht_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was macht Emily aus?"
+  },
+  "t2_st_licht_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was macht Emily am Abend aus?"
+  },
+  "t2_ru_st_licht_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что Эмили выключает?"
+  },
+  "t2_st_licht_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo schlafen Emily und Teddy?"
+  },
+  "t2_st_licht_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist Emily am Ende?"
+  },
+  "t2_ru_st_licht_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где спят Эмили и мишка?"
+  },
+  "t2_st_schnecke_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Schnecke kriecht ganz langsam über die Wiese."
+  },
+  "t2_st_schnecke_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schau, eine Schaukel! Die Schnecke möchte schaukeln."
+  },
+  "t2_st_schnecke_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da kommt das Schaf. Das Schaf schubst die Schaukel."
+  },
+  "t2_st_schnecke_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Schnecke schaukelt hoch und runter. Juhu, ist das schön!"
+  },
+  "t2_st_schnecke_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer möchte schaukeln?"
+  },
+  "t2_st_schnecke_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer kriecht über die Wiese?"
+  },
+  "t2_ru_st_schnecke_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто хотел покачаться на качелях? Покажи."
+  },
+  "t2_st_schnecke_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was sieht die Schnecke?"
+  },
+  "t2_st_schnecke_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Worauf schaukelt die Schnecke?"
+  },
+  "t2_ru_st_schnecke_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что увидела улитка?"
+  },
+  "t2_st_schnecke_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer schubst die Schaukel?"
+  },
+  "t2_st_schnecke_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer hilft der Schnecke?"
+  },
+  "t2_ru_st_schnecke_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто раскачал качели?"
+  },
+  "t2_st_schnecke_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer kriecht ganz langsam?"
+  },
+  "t2_st_schnecke_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer schaukelt hoch und runter?"
+  },
+  "t2_ru_st_schnecke_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто ползёт очень медленно?"
+  },
+  "t2_st_hase_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Hase liegt auf dem Sofa. Er hat Hunger."
+  },
+  "t2_st_hase_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Auf dem Tisch ist Salat. Der Hase isst den Salat."
+  },
+  "t2_st_hase_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Dann trinkt der Hase Saft. Der Saft ist so lecker!"
+  },
+  "t2_st_hase_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt ist der Hase satt. Er schläft auf dem Sofa."
+  },
+  "t2_st_hase_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer liegt auf dem Sofa?"
+  },
+  "t2_st_hase_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer hat Hunger?"
+  },
+  "t2_ru_st_hase_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто лежал на диване? Покажи."
+  },
+  "t2_st_hase_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was isst der Hase?"
+  },
+  "t2_st_hase_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was ist auf dem Tisch?"
+  },
+  "t2_ru_st_hase_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что ест зайчик?"
+  },
+  "t2_st_hase_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was trinkt der Hase?"
+  },
+  "t2_st_hase_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was trinkt der Hase dann?"
+  },
+  "t2_ru_st_hase_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что пьёт зайчик?"
+  },
+  "t2_st_hase_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo schläft der Hase?"
+  },
+  "t2_st_hase_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Hase am Ende?"
+  },
+  "t2_ru_st_hase_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Где спит зайчик?"
+  },
+  "t2_st_ballon_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist Lili. Lili isst einen Lolli. Und sie hat einen Ballon."
+  },
+  "t2_st_ballon_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Oh nein! Der Ballon fliegt weg. Er fliegt hoch in den Baum."
+  },
+  "t2_st_ballon_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Lili holt die Leiter. Sie klettert langsam hoch."
+  },
+  "t2_st_ballon_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Lili hat den Ballon wieder! Toll, Lili!"
+  },
+  "t2_st_ballon_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was fliegt weg?"
+  },
+  "t2_st_ballon_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was fliegt in den Baum?"
+  },
+  "t2_ru_st_ballon_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что улетело? Покажи."
+  },
+  "t2_st_ballon_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wohin fliegt der Ballon?"
+  },
+  "t2_st_ballon_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo bleibt der Ballon hängen?"
+  },
+  "t2_ru_st_ballon_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Куда улетел шарик?"
+  },
+  "t2_st_ballon_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was holt Lili?"
+  },
+  "t2_st_ballon_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Womit klettert Lili hoch?"
+  },
+  "t2_ru_st_ballon_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что принесла Лили?"
+  },
+  "t2_st_ballon_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was isst Lili?"
+  },
+  "t2_st_ballon_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was isst Lili am Anfang?"
+  },
+  "t2_ru_st_ballon_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что ела Лили?"
+  },
+  "t2_st_koffer_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Katze packt den Koffer. Sie besucht die Gans."
+  },
+  "t2_st_koffer_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "In den Koffer kommt ein Kamm. Und ein Keks."
+  },
+  "t2_st_koffer_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Und eine Gurke! Die Gurke ist ein Geschenk für die Gans."
+  },
+  "t2_st_koffer_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Gans freut sich: Danke, Katze! Die Gurke ist lecker!"
+  },
+  "t2_st_koffer_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer packt den Koffer?"
+  },
+  "t2_st_koffer_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer besucht die Gans?"
+  },
+  "t2_ru_st_koffer_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто собирал чемодан? Покажи."
+  },
+  "t2_st_koffer_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was kommt in den Koffer?"
+  },
+  "t2_st_koffer_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was packt die Katze ein?"
+  },
+  "t2_ru_st_koffer_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что кошка положила в чемодан?"
+  },
+  "t2_st_koffer_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer bekommt die Gurke?"
+  },
+  "t2_st_koffer_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Für wen ist die Gurke?"
+  },
+  "t2_ru_st_koffer_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кому подарили огурец?"
+  },
+  "t2_st_koffer_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was packt die Katze?"
+  },
+  "t2_st_koffer_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat die Katze dabei?"
+  },
+  "t2_ru_st_koffer_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что собирала кошка?"
+  },
+  "t2_st_biene_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Papa sitzt unter dem Baum. Da ist eine Blume."
+  },
+  "t2_st_biene_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da kommt eine Biene. Die Biene fliegt zur Blume."
+  },
+  "t2_st_biene_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Papa hat eine Banane. Aber die Biene mag keine Banane."
+  },
+  "t2_st_biene_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Biene mag die Blume. Papa sagt: Tschüss, Biene!"
+  },
+  "t2_st_biene_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sitzt unter dem Baum?"
+  },
+  "t2_st_biene_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer hat eine Banane?"
+  },
+  "t2_ru_st_biene_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто сидел под деревом? Покажи."
+  },
+  "t2_st_biene_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer fliegt zur Blume?"
+  },
+  "t2_st_biene_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer kommt zur Blume?"
+  },
+  "t2_ru_st_biene_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто прилетел к цветку?"
+  },
+  "t2_st_biene_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat Papa?"
+  },
+  "t2_st_biene_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was mag die Biene nicht?"
+  },
+  "t2_ru_st_biene_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что было у папы?"
+  },
+  "t2_st_biene_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was mag die Biene?"
+  },
+  "t2_st_biene_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wohin fliegt die Biene?"
+  },
+  "t2_ru_st_biene_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что любит пчела?"
   }
  }
 }

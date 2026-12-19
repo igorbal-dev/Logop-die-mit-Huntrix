@@ -236,7 +236,7 @@
       {id: 'warmup', t: 1, icon: 'pusteblume', name: `Гимнастика для ${S.name}`, run: E => warmup(breathFns(), S.mirror, extra)(E)},
       {id: 'listen', t: 2, icon: 'ohr', name: `Слышишь ${S.name}?`, run: E => listen([[null, hoerFns()], ...(S.pairs ? [[null, S.pairs.map(p => () => X.zeig(p))]] : []),
         /* через урок — история с Mira, где много слов с этим звуком (понимание + звук на слух); в другие уроки — «немецкий уголок» */
-        ...(X.storyFor && lid() % 2 ? [[null, [o => X.storyFor(code) ? X.story(X.storyFor(code), o) : X.reimRandom()]]] : [])], lid() % 2 ? false : undefined)(E)},
+        ...(X.storyFor && lid() % 2 ? [[null, [o => { const id = X.storyFor(code); return id ? X.story(id, o) : X.reimRandom(); }]]] : [])], lid() % 2 ? false : undefined)(E)},
       {id: 'sounds', t: 3, icon: S.sym, name: st === 'allein' || st === 'hoeren' ? `${S.name} отдельно` : `Слоги с ${S.name}`, run: async E => {
         T.face(3); await A.sayOne(LOS3);
         if (X.once('laut_intro_' + code)){ const b = X.board(); if (face()) X.bigCard(b, `<img class="pic" style="object-fit:contain" src="${T.src(3, 'face_' + face())}" alt="">`); else X.bigCard(b, SA.pic(S.sym)); T.face(3); await say('t3_laut_intro_' + code); }

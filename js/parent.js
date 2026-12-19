@@ -61,6 +61,7 @@
         <label>Длительность занятия: <input type="range" id="sMin" min="10" max="30" step="5" value="${st.minutes}"> <b id="sMinV">${st.minutes} мин</b></label>
         <p class="muted">Для 5 лет лучше 10–15 минут каждый день, чем одно длинное занятие. Задания подстраиваются под время сами.</p>
       </div>
+${guideHtml()}
 ${soundsHtml(d)}
       ${reviewHtml(d)}
       <h2>Программа</h2>
@@ -79,7 +80,7 @@ ${soundsHtml(d)}
         <label>Чувствительность выдоха: <select id="sBreath"><option value="0" ${st.breathSens == 0 ? 'selected' : ''}>строже (шумная комната)</option><option value="1" ${st.breathSens == 1 ? 'selected' : ''}>обычная</option><option value="2" ${st.breathSens == 2 ? 'selected' : ''}>чувствительнее (тихий выдох, планшет далеко)</option></select></label>
         <button class="btn light" id="tBreath">проверить дыхание</button> <button class="btn light" id="tCam">проверить камеру</button>
         <div id="tOut" class="muted"></div>
-        <p class="muted">Если выдох не ловится: нажмите «проверить дыхание», 5 секунд дуйте, нажмите «остановить» и пришлите Claude скриншот с цифрами. Дыхание: подуйте на экран с разного расстояния и скажите что-нибудь — «выдох» должен загораться только от дуновения, «голос» — от речи. Ловится лучше, если дуть в сторону микрофона (низ телефона) с 10–30 см. Камера: покажите улыбку, трубочку, широко открытый рот и надутые щёки — должны загораться соответствующие значки.</p>
+        <p class="muted">Если выдох не ловится: нажмите «проверить дыхание», 5 секунд дуйте, нажмите «остановить». Если «выдох» почти не загорается — поставьте чувствительность «чувствительнее»; если загорается от речи или шума — «строже». Дыхание: подуйте на экран с разного расстояния и скажите что-нибудь — «выдох» должен загораться только от дуновения, «голос» — от речи. Ловится лучше, если дуть в сторону микрофона (низ телефона) с 10–30 см. Камера: покажите улыбку, трубочку, широко открытый рот и надутые щёки — должны загораться соответствующие значки.</p>
       </div>
       <h2>Награда</h2>
       <div class="box">
@@ -98,7 +99,7 @@ ${soundsHtml(d)}
       ${sprites}
       <h2>Озвучка</h2>
       <details class="box"><summary>Все реплики занятия (${Object.keys(SA.A.LINES).length}) — прослушать</summary>
-        <p class="muted">Если какая-то реплика звучит неправильно (обрывается, лишние звуки, неверное слово) — напишите мне её номер или текст, я переозвучу.</p>
+        <p class="muted">Если какая-то реплика звучит неправильно (обрывается, лишние звуки, неверное слово) — запишите её номер или текст (переозвучить можно в следующей сессии с Claude: <code>python3 tools/tts.py --keys …</code>). Пропуск одной реплики занятию не мешает.</p>
         <table>${Object.entries(SA.A.LINES).map(([k, v], i) => `<tr><td>${i + 1}</td><td><button class="btn light" data-line="${k}">▶</button></td><td>${esc(T.name(v.t))}</td><td>${esc(v.text)}</td></tr>`).join('')}</table></details>
       <h2>Перенос на другое устройство</h2>
       <div class="box">
@@ -182,15 +183,63 @@ ${soundsHtml(d)}
     SA.$('#xFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => load(r.result); r.onerror = () => msg('Файл не читается.', false); r.readAsText(f); e.target.value = ''; };
     SA.$('#xLoad').onclick = () => { const t = SA.$('#xText').value; if (!t.trim()){ msg('Сначала вставьте текст в поле выше.', false); return; } load(t); };
   }
+  /* ---------- советы логопеда: как заниматься самим (с 19.12 — без Claude) ---------- */
+  function guideHtml(){
+    return `<h2>Советы логопеда</h2>
+      <details class="box"><summary><b>Как заниматься дальше самим — прочитать один раз</b></summary>
+      <h3>Каждый день</h3><ul>
+        <li>Один урок в день, 10–15 минут, лучше в одно и то же время, пока Эмили не устала. 4–5 раз в неделю достаточно; пропуск — не страшно.</li>
+        <li>Сидите рядом хотя бы в «зеркале» и «говорим», делайте упражнения вместе. Не успели — отметьте потом в «Послушать и отметить».</li>
+        <li>Хвалите за старание, а не за правильность. Не говорите «скажи правильно» и «нет, не так» — просто повторите слово сами, чётко и с улыбкой: «Ja, ein <b>Sch</b>af!».</li>
+        <li>Плачет, отказывается — закончите (■ удерживать 2 с) и похвалите за то, что успели. Завтра продолжится с той же станции.</li></ul>
+      <h3>Как ставить ✓ / ~</h3><ul>
+        <li>✓ — нужный звук в слове сказан правильно (даже если слово тихое или остальное смазано).</li>
+        <li>~ — звук заменён другим (<i>Tuh</i> вместо <i>Schuh</i>) или пропущен.</li>
+        <li>Не знает слово, молчит, говорит по-русски — ничего не нажимайте: это не ошибка произношения.</li>
+        <li>Когда на двух уроках звука подряд ≈ 4 из 5 ✓, звук сам переходит на следующий этап (паспорт ниже).</li></ul>
+      <h3>Трудные звуки</h3><ul>
+        <li>Отмечайте 1–2 звука, не больше. Удобный порядок: K/G, T/D, F/W → L, S, Sch, Ch → R последним (R у многих детей встаёт только к 6 годам).</li>
+        <li>Звук месяц стоит на одном этапе — нажмите «← этап назад» в паспорте: там легче, Эмили снова почувствует успех; через неделю — «этап вперёд».</li>
+        <li>Звук прошёл все этапы — он «освоен ✅» и уходит из уроков звуков сам. Тогда отметьте следующий трудный звук.</li>
+        <li>После 10 уроков программа идёт по кругу, задания сложнее и слова другие — так и задумано.</li></ul>
+      <h3>В обычной жизни — это важнее приложения</h3><ul>
+        <li>Дома спокойно говорите по-русски: хороший родной язык помогает немецкому, а не мешает. Не смешивайте языки в одной фразе.</li>
+        <li>Немецкий — каждый день понемногу: детский сад, немецкие книжки с картинками (читать и спрашивать «Was ist das?»), песенки, детские передачи (KiKA, «Die Sendung mit der Maus»).</li>
+        <li>Слово сказано неправильно — повторите его правильно в ответе («Ja, der <b>Sch</b>uh ist rot!»), без замечаний.</li></ul>
+      <h3>Когда нужен живой логопед (Logopäde)</h3>
+      <p>Приложение — тренировка, а не лечение. Попросите у педиатра (Kinderarzt) направление на логопеда — <i>Heilmittelverordnung Logopädie</i>; для детей по обычной страховке (gesetzliche Krankenkasse) это бесплатно. Особенно, если:</p><ul>
+        <li>за 2–3 месяца регулярных занятий звук не продвинулся ни на один этап;</li>
+        <li>при «С» язык высовывается между зубами или воздух идёт вбок (звук «хлюпающий») — это не проходит само, логопед исправляет быстро;</li>
+        <li>речь трудно понять чужим людям — и по-немецки, и <b>по-русски</b>;</li>
+        <li>Эмили стала избегать разговоров, стесняется, злится, что её не понимают;</li>
+        <li>заикание (повторяет начало слова, «застревает») дольше 3 месяцев;</li>
+        <li>часто переспрашивает, не слышит тихую речь — сначала проверить слух у ЛОР-врача (HNO).</li></ul>
+      <p class="muted">Перед школой: на осмотре U9 (5 лет) спросите педиатра о речи; на школьном осмотре (Einschulungsuntersuchung) речь тоже проверяют — расскажите, что дома русский, а немецкий учит в саду. Возьмите с собой этот раздел: паспорт звука и история занятий помогут логопеду.</p>
+      <h3>Если что-то сломалось</h3><ul>
+        <li>Раз в месяц сохраняйте прогресс в файл (раздел «Перенос на другое устройство» внизу) — это резервная копия.</li>
+        <li>Не ловится выдох или щёки — «Проверка микрофона и камеры» ниже, чувствительность. Звук не играет — проверьте беззвучный режим телефона.</li>
+        <li>Камеру можно не давать: тогда упражнения в зеркале засчитываются по таймеру и вашим ✓.</li></ul>
+      </details>`;
+  }
   /* ---------- трудные звуки и паспорт звука ---------- */
   function soundsHtml(d){
     const SS = SA.SOUNDS, list = d.snd.list, done = d.snd.done || [];
     const ex = {sch: 'Schaf, Fisch', s: 'Sonne, Maus', z: 'Zug, Katze', kg: 'Kuh, Gabel', l: 'Löffel, Ball', r: 'Rose, Rad', ch: 'ich, Milch', fw: 'Fisch, Wolke', td: 'Tisch, Dose'};
-    const pass = c => { const S = SS[c], cur = P.sndStage(c), ci = S.stages.indexOf(cur), ls = P.sndLessons(c).slice(-4).reverse();
+    const pass = c => { const S = SS[c], cur = P.sndStage(c), ci = S.stages.indexOf(cur), ls = P.sndLessons(c).slice(-4).reverse(), s = P.sndStatus(c);
       const steps = S.stages.map((st, i) => `<span class="stp ${i < ci ? 'ok' : i === ci ? 'cur' : ''}">${i < ci ? '✅' : i === ci ? '▶' : '⬜'} ${esc(SA.STAGE_RU[st])}</span>`).join(' → ');
-      const hist = ls.length ? ls.map(r => `<li>${new Date(r.date).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short'})} · ${esc(SA.STAGE_RU[r.stage] || '')}: ${r.stage === 'hoeren' ? `на слух верно ${r.tapOk} из ${r.taps}` : `✓ ${r.ok} / ~ ${r.hard}${r.ok + r.hard < 4 ? ' (мало отметок — послушайте записи ниже)' : ''}`}</li>`).join('') : '<li class="muted">уроков с этим звуком ещё не было</li>';
-      const need = cur === 'hoeren' ? 'этап засчитывается сам: ≥ 80 % верных ответов на слух на двух уроках подряд' : 'дальше — когда на двух уроках подряд ≥ 80 % ваших ✓ (из 4+ отметок, например 4 из 5)';
-      return `<div class="box"><b>Паспорт звука ${esc(S.name)}</b> (${esc(S.ru)})<p>${steps}</p><p class="muted">${need}.</p><ul>${hist}</ul>
+      const hist = ls.length ? ls.map(r => `<li>${new Date(r.date).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short'})} · ${esc(SA.STAGE_RU[r.stage] || '')}: ${r.stage === 'hoeren' ? `на слух верно ${r.tapOk} из ${r.taps}` : `✓ ${r.ok} / ~ ${r.hard}${r.ok + r.hard < 4 ? ' (мало отметок — послушайте записи ниже)' : ''}`}</li>`).join('') : '<li>уроков с этим звуком ещё не было</li>';
+      /* наглядно: полоска этапов, столбики «доля ✓» по урокам этапа (линия — 80 %), что нужно дальше */
+      const chart = s.lessons.length ? `<div class="sp-chart">${s.lessons.map(r => { const p = r.pct;
+          return `<div class="sp-col"><i class="${!r.enough ? 'thin' : p >= 0.8 ? 'ok' : ''}" style="height:${p == null ? 4 : Math.max(4, Math.round(p*100))}%"></i><span>${p == null ? '—' : Math.round(p*100) + '%'}</span></div>`; }).join('')}<b class="sp-80" title="80 %"></b></div>
+        <p class="muted">Столбики — уроки этого этапа: доля ✓ (на «слушаем» — верных ответов). Зелёный — 80 % и больше, пунктир — 80 %. Бледный — мало отметок, урок не считается.</p>`
+        : '<p class="muted">На этом этапе уроков ещё не было.</p>';
+      const last = s.i === s.n - 1, goal = last ? 'звук освоен ✅' : 'следующий этап';
+      const next = s.need === 1 ? `Ещё один хороший урок (≥ 80 %) — и ${goal}` : `Нужно два хороших урока подряд (≥ 80 %) — и ${goal}`;
+      const thin = s.lastThin && cur !== 'hoeren' ? ' В последнем уроке мало отметок — послушайте записи ниже и отметьте ✓ / ~.' : '';
+      return `<div class="box"><b>Паспорт звука ${esc(S.name)}</b> (${esc(S.ru)})
+        <div class="sp-bar"><i style="width:${Math.round(100*(s.i + 0.5)/s.n)}%"></i></div><p><b>Этап ${s.i + 1} из ${s.n}: ${esc(SA.STAGE_RU[cur])}</b></p>
+        ${chart}<p>➡ ${next}.${thin}</p>
+        <details><summary class="muted">все этапы и последние уроки</summary><p>${steps}</p><ul>${hist}</ul></details>
         <p class="muted">Совет: ${esc(S.tip)}</p>
         <button class="btn light" data-stage="${c}:-1">← этап назад</button> <button class="btn light" data-stage="${c}:1">этап вперёд →</button></div>`; };
     return `<h2>Трудные звуки</h2>
@@ -230,7 +279,7 @@ ${soundsHtml(d)}
     if (!SA.A.ctx) SA.A.unlock();
     if (!(await SA.M.breathOpen())){ out.textContent = 'Микрофон не открылся — разрешите доступ к микрофону.'; return; }
     let air = 0, voice = 0, loudMs = 0, on = true, last = SA.now(); const sum = {n: 0, per: 0, hi: 0, low: 0, lift: 0};
-    testOn = () => { on = false; testOn = null; SA.M.breathClose(); out.innerHTML = `Итог: выдох ${(air/1000).toFixed(1)} с, голос ${(voice/1000).toFixed(1)} с, громко ${(loudMs/1000).toFixed(1)} с.` + (sum.n ? `<br><span class="muted">для Claude: тон ${(sum.per/sum.n).toFixed(2)}, верх ${(sum.hi/sum.n).toFixed(2)}, низ ${(sum.low/sum.n).toFixed(2)}, над фоном ${(sum.lift/sum.n).toFixed(0)} дБ</span>` : ''); SA.$('#tBreath').textContent = 'проверить дыхание'; };
+    testOn = () => { on = false; testOn = null; SA.M.breathClose(); out.innerHTML = `Итог: выдох ${(air/1000).toFixed(1)} с, голос ${(voice/1000).toFixed(1)} с, громко ${(loudMs/1000).toFixed(1)} с.` + (sum.n ? `<br><span class="muted">для настройки: тон ${(sum.per/sum.n).toFixed(2)}, верх ${(sum.hi/sum.n).toFixed(2)}, низ ${(sum.low/sum.n).toFixed(2)}, над фоном ${(sum.lift/sum.n).toFixed(0)} дБ</span>` : ''); SA.$('#tBreath').textContent = 'проверить дыхание'; };
     SA.$('#tBreath').textContent = 'остановить';
     const loop = () => { if (!on) return; requestAnimationFrame(loop); const now = SA.now(), dt = now - last; last = now; const f = SA.M.breathFrame();
       if (f.air) air += dt; if (f.voice) voice += dt;

@@ -1,6 +1,6 @@
 /* ИСТОРИИ С MIRA — понимание немецкой речи на слух (у Эмили немецкий слабый: слушать короткий связный рассказ с картинкой —
    прямая польза для словаря и понимания). X.story(id, o):
-   4 сцены-«страницы» (картинка собрана из готовых SA.pic на нарисованном фоне, простая анимация), Mira читает 1–2 коротких предложения;
+   15 историй (8 от 18.12, 7 от 19.12). 4 сцены-«страницы» (картинка собрана из готовых SA.pic на нарисованном фоне, простая анимация), Mira читает 1–2 коротких предложения;
    потом 2 вопроса на понимание — ответ нажатием на картинку (объективно, как всё «слушаем»). На втором прохождении (o.level > 0) —
    другие 2 вопроса. Быстрый режим — история целиком и 1 вопрос. Нажатие по сцене чтение НЕ пропускает.
    В каждой истории — слова на звук программы (поле snd), чтобы историю можно было подобрать под урок: X.storyFor(код).
@@ -15,6 +15,7 @@
   const BG = {
     wiese: `<div class="st-sky"></div><div class="st-hill"></div><div class="st-ground" style="background:#8fd67a;border-color:#4a8f3e"></div>`,
     zimmer: `<div class="st-sky" style="background:#ffe9c9"></div><div class="st-window"><i></i></div><div class="st-ground" style="height:24%;background:#c9945a;border-color:#8a5a3b"></div>`,
+    abend: `<div class="st-sky" style="background:#c7b8e6"></div><div class="st-window" style="background:linear-gradient(#232a5c,#4a4f96)"><i></i></div><div class="st-ground" style="height:24%;background:#9c7a5a;border-color:#6b4f3a"></div>`,
     nacht: `<div class="st-sky" style="background:linear-gradient(#232a5c,#4a4f96)"></div>${stars}<div class="st-ground" style="background:#3f7a52;border-color:#27523a"></div>`,
     all: `<div class="st-sky" style="background:linear-gradient(#171a44,#3a2f7a)"></div>${stars}`,
     mond: `<div class="st-sky" style="background:linear-gradient(#171a44,#3a2f7a)"></div>${stars}<div class="st-ground" style="height:34%;background:#e9e3c8;border-color:#b8b08e;border-radius:60% 60% 0 0/40% 40% 0 0"></div>`,
@@ -103,11 +104,67 @@
       {bg: 'strasse', it: [I('bus', 18, 4, 60, {a: 'l'}), I('teddy', 40, 40, 13, {a: 'l', z: 3})]},
       {bg: 'wiese', it: [I('haus', 40, 10, 54), I('teddy', 6, 6, 30, {a: 'l', hop: 3}), I('tasche', 30, 6, 14, {a: 'l', z: 3})]},
       {bg: 'zimmer', it: [I('tuer', 0, 16, 26), I('oma', 20, 6, 30, {a: 'p'}), I('tisch', 50, 2, 46), I('kuchen', 62, 36, 20, {a: 'p', d: 1800, hop: 2, z: 3}), I('teddy', 36, 4, 22, {a: 'l', d: 600, z: 3})]}],
-      q: [Q(['oma', 'papa', 'mama']), Q(['bus', 'zug', 'auto']), Q(['tasche', 'ball', 'lampe']), Q(['kuchen', 'pizza', 'eis'])]}
+      q: [Q(['oma', 'papa', 'mama']), Q(['bus', 'zug', 'auto']), Q(['tasche', 'ball', 'lampe']), Q(['kuchen', 'pizza', 'eis'])]},
+    /* ---------- 19.12: ещё 7 историй — для Z и Ch (их не было) и вторые для Sch, S, L, K/G, плюс B/P для общих уроков ---------- */
+    /* Z: Zug, Zoo, Zebra, Katze, Pizza */
+    zug: {snd: 'z', name: 'Поезд едет в зоопарк', sc: [
+      {bg: 'strasse', it: [I('sonne', 76, 62, 18, {a: 'p'}), I('zug', 20, 4, 60, {a: 'l'})]},
+      {bg: 'wiese', it: [I('baum', 70, 20, 30), I('zebra', 30, 6, 40, {a: 'r', hop: 2})]},
+      {bg: 'strasse', it: [I('zug', 6, 4, 62), I('zebra', 14, 34, 24, {a: 't', z: 3}), I('katze', 44, 34, 18, {a: 'p', d: 600, z: 3}), I('pizza', 64, 60, 16, {a: 'p', d: 1800, bob: true, z: 3})]},
+      {bg: 'wiese', it: [I('zebra', 4, 6, 40), I('katze', 50, 6, 26, {hop: 3}), I('pizza', 46, 40, 16, {a: 'p', d: 400, z: 3}), I('herz', 30, 62, 14, {a: 'p', d: 1600, bob: true})]}],
+      q: [Q(['zebra', 'pferd', 'kuh']), Q(['pizza', 'kuchen', 'eis']), Q(['zug', 'bus', 'auto']), Q(['katze', 'hund', 'maus'])]},
+    /* Ch (ich-Laut): ich, Milch, Becher, möchte, Licht, dich */
+    licht: {snd: 'ch', name: 'Спокойной ночи, Тедди', sc: [
+      {bg: 'zimmer', it: [I('kind', 10, 6, 32, {a: 'l'}), I('tisch', 50, 2, 44), I('becher', 62, 36, 14, {a: 'p', d: 700, z: 3}), I('milch', 76, 36, 13, {a: 'p', d: 1300, z: 3})]},
+      {bg: 'zimmer', it: [I('kind', 6, 6, 30), I('teddy', 56, 6, 30, {a: 'r', hop: 3}), I('becher', 40, 6, 14, {z: 3})]},
+      {bg: 'abend', it: [I('bett', 36, 4, 56), I('kind', 6, 6, 28), I('licht', 74, 52, 14, {a: 'p', d: 400}), I('teddy', 54, 22, 18, {z: 3})]},
+      {bg: 'abend', it: [I('bett', 22, 4, 62), I('kind', 32, 22, 22, {z: 3}), I('teddy', 54, 22, 20, {z: 3}), I('herz', 46, 58, 12, {a: 'p', d: 1500, bob: true})]}],
+      q: [Q(['milch', 'saft', 'apfel']), Q(['teddy', 'katze', 'hund']), Q(['licht', 'ball', 'apfel']), Q(['bett', 'sofa', 'tisch'])]},
+    /* Sch: Schnecke, Schaukel, Schaf, schubst, schön */
+    schnecke: {snd: 'sch', name: 'Улитка и качели', sc: [
+      {bg: 'wiese', it: [I('sonne', 74, 62, 18, {a: 'p'}), I('blume', 8, 6, 14), I('schnecke', 36, 6, 30, {a: 'l'})]},
+      {bg: 'wiese', it: [I('schnecke', 6, 6, 28), I('schaukel', 46, 6, 40, {a: 'p', d: 700})]},
+      {bg: 'wiese', it: [I('schaukel', 40, 6, 40), I('schnecke', 50, 24, 16, {a: 'l', z: 3}), I('schaf', 4, 6, 34, {a: 'l', d: 900, hop: 2})]},
+      {bg: 'wiese', it: [I('schaukel', 40, 6, 40, {bob: true}), I('schnecke', 50, 24, 16, {hop: 5, z: 3}), I('schaf', 4, 6, 32), I('star', 74, 62, 12, {a: 'p', d: 1200, bob: true})]}],
+      q: [Q(['schnecke', 'frosch', 'maus']), Q(['schaukel', 'auto', 'haus']), Q(['schaf', 'kuh', 'pferd']), Q(['schnecke', 'hase', 'pferd'])]},
+    /* S: Hase, Sofa, Salat, Saft, satt */
+    hase: {snd: 's', name: 'Зайчик проголодался', sc: [
+      {bg: 'zimmer', it: [I('sofa', 30, 4, 56), I('hase', 44, 26, 24, {a: 'l', z: 3})]},
+      {bg: 'zimmer', it: [I('hase', 4, 6, 28), I('tisch', 40, 2, 50), I('salat', 52, 35, 22, {a: 'p', d: 600, z: 3})]},
+      {bg: 'zimmer', it: [I('hase', 4, 6, 28, {hop: 3}), I('tisch', 40, 2, 50), I('saft', 58, 35, 16, {a: 'p', d: 500, z: 3})]},
+      {bg: 'abend', it: [I('sofa', 30, 4, 56), I('hase', 44, 26, 24, {z: 3}), I('herz', 62, 60, 12, {a: 'p', d: 900, bob: true})]}],
+      q: [Q(['hase', 'katze', 'hund']), Q(['salat', 'pizza', 'kuchen']), Q(['saft', 'milch']), Q(['sofa', 'stuhl', 'tisch'])]},
+    /* L: Lili, Lolli, Ballon, Leiter, langsam, toll */
+    ballon: {snd: 'l', name: 'Улетел шарик', sc: [
+      {bg: 'wiese', it: [I('kind', 20, 6, 30, {a: 'l'}), I('ballon', 42, 34, 16, {a: 'p', d: 600, bob: true}), I('lolli', 12, 10, 11, {a: 'p', d: 1300, z: 3})]},
+      {bg: 'wiese', it: [I('kind', 6, 6, 28), I('baum', 52, 14, 44), I('ballon', 66, 58, 14, {a: 'b', bob: true, z: 3})]},
+      {bg: 'wiese', it: [I('kind', 4, 6, 26), I('baum', 52, 14, 44), I('ballon', 66, 58, 14, {bob: true, z: 3}), I('leiter', 40, 6, 22, {a: 'l', d: 600, z: 3})]},
+      {bg: 'wiese', it: [I('kind', 30, 6, 32, {hop: 4}), I('ballon', 50, 40, 16, {bob: true}), I('herz', 14, 56, 12, {a: 'p', d: 800, bob: true}), I('star', 76, 60, 12, {a: 'p', d: 1300, bob: true})]}],
+      q: [Q(['ballon', 'vogel', 'rakete']), Q(['baum', 'haus', 'auto']), Q(['leiter', 'lampe', 'loeffel']), Q(['lolli', 'eis', 'apfel'])]},
+    /* K/G: Katze, Koffer, Kamm, Keks, Gurke, Gans */
+    koffer: {snd: 'kg', name: 'Кошка собирает чемодан', sc: [
+      {bg: 'zimmer', it: [I('katze', 10, 6, 30, {a: 'l'}), I('koffer', 52, 4, 34, {a: 'p', d: 800})]},
+      {bg: 'zimmer', it: [I('katze', 4, 6, 26), I('koffer', 52, 4, 34), I('kamm', 50, 30, 16, {a: 't', d: 300, z: 3}), I('keks', 70, 32, 12, {a: 't', d: 1500, z: 3})]},
+      {bg: 'zimmer', it: [I('katze', 4, 6, 26), I('koffer', 52, 4, 34), I('gurke', 56, 32, 20, {a: 't', d: 400, z: 3})]},
+      {bg: 'wiese', it: [I('katze', 4, 6, 26), I('koffer', 30, 4, 22), I('gans', 56, 6, 34, {a: 'r', hop: 3}), I('gurke', 50, 42, 16, {a: 'p', d: 1400, z: 3}), I('herz', 76, 62, 12, {a: 'p', d: 2000, bob: true})]}],
+      q: [Q(['katze', 'hund', 'kuh']), Q(['keks', 'pizza', 'banane']), Q(['gans', 'kuh', 'pferd']), Q(['koffer', 'ball', 'auto'])]},
+    /* B/P: Papa, Baum, Blume, Biene, Banane (для общих уроков) */
+    biene: {snd: 'bp', name: 'Папа и пчела', sc: [
+      {bg: 'wiese', it: [I('baum', 4, 14, 40), I('papa', 34, 6, 28, {a: 'l'}), I('blume', 72, 6, 16, {a: 'p', d: 900})]},
+      {bg: 'wiese', it: [I('papa', 10, 6, 28), I('blume', 66, 6, 18), I('biene', 40, 50, 14, {a: 'r', bob: true})]},
+      {bg: 'wiese', it: [I('papa', 10, 6, 28), I('banane', 40, 30, 16, {a: 'p', d: 400, z: 3}), I('biene', 58, 52, 14, {bob: true})]},
+      {bg: 'wiese', it: [I('papa', 6, 6, 28), I('blume', 62, 6, 20), I('biene', 64, 30, 14, {a: 'l', bob: true, z: 3}), I('herz', 40, 58, 12, {a: 'p', d: 1200, bob: true})]}],
+      q: [Q(['papa', 'mama', 'oma']), Q(['biene', 'vogel', 'ballon']), Q(['banane', 'apfel', 'birne']), Q(['blume', 'banane', 'pizza'])]}
   };
   X.STORY_IDS = Object.keys(S);
   /* история под звук урока (или случайная); skip — id, которые сейчас не брать */
-  X.storyFor = (code, skip = []) => { const all = X.STORY_IDS.filter(id => !skip.includes(id)); const hit = all.filter(id => S[id].snd === code); return SA.pick(hit.length ? hit : all.length ? all : X.STORY_IDS); };
+  X.storyFor = (code, skip = []) => {
+    let last = null; try { last = localStorage.getItem('sa-story-' + code); } catch(e){}
+    const all = X.STORY_IDS.filter(id => !skip.includes(id)), hit = all.filter(id => S[id].snd === code), fresh = hit.filter(id => id !== last);   /* не та же, что в прошлый раз */
+    const id = SA.pick(fresh.length ? fresh : hit.length ? hit : all.length ? all : X.STORY_IDS);
+    try { localStorage.setItem('sa-story-' + code, id); } catch(e){}
+    return id;
+  };
 
   X.story = async (id, o = {}) => {
     const st = S[id] || S[X.STORY_IDS[0]]; if (!S[id]) id = X.STORY_IDS[0];
