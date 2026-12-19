@@ -168,7 +168,15 @@
   };
   X.STORY_IDS = Object.keys(S);
   /* история под звук урока (или случайная); skip — id, которые сейчас не брать */
+  /* к празднику: с 1 декабря по 6 января первая история в любом уроке — рождественская (один раз за сезон) */
+  X.seasonStory = () => {
+    const d = new Date(), m = d.getMonth(), season = m === 11 ? d.getFullYear() : m === 0 && d.getDate() <= 6 ? d.getFullYear() - 1 : null;
+    if (season === null || !S.weihnachten) return null;
+    try { if (localStorage.getItem('sa-xmas') === String(season)) return null; localStorage.setItem('sa-xmas', String(season)); } catch(e){ return null; }
+    return 'weihnachten';
+  };
   X.storyFor = (code, skip = []) => {
+    const xmas = X.seasonStory(); if (xmas) return xmas;
     let last = null; try { last = localStorage.getItem('sa-story-' + code); } catch(e){}
     const all = X.STORY_IDS.filter(id => !skip.includes(id)), hit = all.filter(id => S[id].snd === code), fresh = hit.filter(id => id !== last);   /* не та же, что в прошлый раз */
     const id = SA.pick(fresh.length ? fresh : hit.length ? hit : all.length ? all : X.STORY_IDS);
