@@ -1,6 +1,6 @@
 /* ИСТОРИИ С MIRA — понимание немецкой речи на слух (у Эмили немецкий слабый: слушать короткий связный рассказ с картинкой —
    прямая польза для словаря и понимания). X.story(id, o):
-   15 историй (8 от 18.12, 7 от 19.12). 4 сцены-«страницы» (картинка собрана из готовых SA.pic на нарисованном фоне, простая анимация), Mira читает 1–2 коротких предложения;
+   16 историй (8 от 18.12, 8 от 19.12, в т.ч. рождественская). 4 сцены-«страницы» (картинка собрана из готовых SA.pic на нарисованном фоне, простая анимация), Mira читает 1–2 коротких предложения;
    потом 2 вопроса на понимание — ответ нажатием на картинку (объективно, как всё «слушаем»). На втором прохождении (o.level > 0) —
    другие 2 вопроса. Быстрый режим — история целиком и 1 вопрос. Нажатие по сцене чтение НЕ пропускает.
    В каждой истории — слова на звук программы (поле snd), чтобы историю можно было подобрать под урок: X.storyFor(код).
@@ -15,6 +15,8 @@
   const BG = {
     wiese: `<div class="st-sky"></div><div class="st-hill"></div><div class="st-ground" style="background:#8fd67a;border-color:#4a8f3e"></div>`,
     zimmer: `<div class="st-sky" style="background:#ffe9c9"></div><div class="st-window"><i></i></div><div class="st-ground" style="height:24%;background:#c9945a;border-color:#8a5a3b"></div>`,
+    winter: `<div class="st-sky" style="background:linear-gradient(#bcd7f2,#eef6ff)"></div><div class="st-hill" style="background:#f4f8ff"></div><div class="st-ground" style="background:#fbfdff;border-color:#c9d6e6"></div>`,
+    winternacht: `<div class="st-sky" style="background:linear-gradient(#232a5c,#4a4f96)"></div>${stars}<div class="st-ground" style="background:#eef3fb;border-color:#b9c6da"></div>`,
     abend: `<div class="st-sky" style="background:#c7b8e6"></div><div class="st-window" style="background:linear-gradient(#232a5c,#4a4f96)"><i></i></div><div class="st-ground" style="height:24%;background:#9c7a5a;border-color:#6b4f3a"></div>`,
     nacht: `<div class="st-sky" style="background:linear-gradient(#232a5c,#4a4f96)"></div>${stars}<div class="st-ground" style="background:#3f7a52;border-color:#27523a"></div>`,
     all: `<div class="st-sky" style="background:linear-gradient(#171a44,#3a2f7a)"></div>${stars}`,
@@ -29,6 +31,7 @@
   const ENTER = {l: 'translateX(-160%)', r: 'translateX(160%)', t: 'translateY(-220%)', b: 'translateY(160%)', p: 'scale(.1)'};
   function build(host, sc){
     host.innerHTML = BG[sc.bg] || BG.wiese;
+    if (sc.snow){ const r = SA.el('div', 'st-rain st-snow', '<i></i>'.repeat(18)); [...r.children].forEach((d, i) => { d.style.left = (2 + i*5.5) + '%'; d.style.animationDelay = (-(i*0.61 % 4)) + 's'; }); host.appendChild(r); }
     if (sc.rain){ const r = SA.el('div', 'st-rain', '<i></i>'.repeat(14)); [...r.children].forEach((d, i) => { d.style.left = (4 + i*7) + '%'; d.style.animationDelay = (i*0.37 % 1) + 's'; }); host.appendChild(r); }
     for (const it of sc.it){
       const d = SA.el('div', 'st-it', `<div class="st-in${it.bob ? ' st-bob' : ''}"${it.flip ? ' style="transform:scaleX(-1)"' : ''}>${SA.pic(it.p, it.arg)}</div>`);
@@ -148,6 +151,13 @@
       {bg: 'zimmer', it: [I('katze', 4, 6, 26), I('koffer', 52, 4, 34), I('gurke', 56, 32, 20, {a: 't', d: 400, z: 3})]},
       {bg: 'wiese', it: [I('katze', 4, 6, 26), I('koffer', 30, 4, 22), I('gans', 56, 6, 34, {a: 'r', hop: 3}), I('gurke', 50, 42, 16, {a: 'p', d: 1400, z: 3}), I('herz', 76, 62, 12, {a: 'p', d: 2000, bob: true})]}],
       q: [Q(['katze', 'hund', 'kuh']), Q(['keks', 'pizza', 'banane']), Q(['gans', 'kuh', 'pferd']), Q(['koffer', 'ball', 'auto'])]},
+    /* Sch (к Рождеству): Schneemann, schmückt, schön, Geschenk; + Stern, Kerze, Tanne */
+    weihnachten: {snd: 'sch', name: 'Снеговик наряжает ёлку', sc: [
+      {bg: 'winter', snow: true, it: [I('tanne', 8, 6, 34), I('schneemann', 52, 6, 30, {a: 'p', d: 500})]},
+      {bg: 'winter', snow: true, it: [I('tanne', 28, 6, 42), I('schneemann', 72, 6, 24), I('stern', 42, 56, 14, {a: 't', d: 900, z: 3})]},
+      {bg: 'winter', snow: true, it: [I('tanne', 28, 6, 42), I('stern', 42, 56, 14, {z: 3}), I('schneemann', 72, 6, 24, {hop: 2}), I('kerze', 34, 24, 8, {a: 'p', d: 500, z: 3}), I('kerze', 55, 30, 8, {a: 'p', d: 1100, z: 3}), I('kerze', 44, 40, 7, {a: 'p', d: 1700, z: 3})]},
+      {bg: 'winternacht', snow: true, it: [I('tanne', 30, 6, 42), I('stern', 44, 56, 14, {z: 3, bob: true}), I('kerze', 36, 24, 8, {z: 3}), I('kerze', 57, 30, 8, {z: 3}), I('geschenk', 44, 4, 16, {a: 'p', d: 600, z: 4}), I('kind', 2, 6, 26, {a: 'l', d: 1400, hop: 2}), I('herz', 76, 56, 12, {a: 'p', d: 2400, bob: true})]}],
+      q: [Q(['schneemann', 'teddy', 'hund']), Q(['stern', 'mond', 'ball']), Q(['geschenk', 'schuh', 'buch']), Q(['tanne', 'haus', 'auto'])]},
     /* B/P: Papa, Baum, Blume, Biene, Banane (для общих уроков) */
     biene: {snd: 'bp', name: 'Папа и пчела', sc: [
       {bg: 'wiese', it: [I('baum', 4, 14, 40), I('papa', 34, 6, 28, {a: 'l'}), I('blume', 72, 6, 16, {a: 'p', d: 900})]},

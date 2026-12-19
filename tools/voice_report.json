@@ -7009,6 +7009,46 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_st_weihnachten_q1": {
+  "cer": 0.0,
+  "dur": 3.23,
+  "eng": "edge1",
+  "hyp": "Кто стоит на улице?  Покажи.",
+  "mos": 2.85,
+  "text": "Кто стоит на улице? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_weihnachten_q2": {
+  "cer": 0.0,
+  "dur": 2.08,
+  "eng": "edge1",
+  "hyp": "Что повесили на макушку ёлки?",
+  "mos": 3.22,
+  "text": "Что повесили на макушку ёлки?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_weihnachten_q3": {
+  "cer": 0.06,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Что лежит под елкой?",
+  "mos": 2.89,
+  "text": "Что лежит под ёлкой?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_st_weihnachten_q4": {
+  "cer": 0.0,
+  "dur": 1.98,
+  "eng": "edge1",
+  "hyp": "Что украсил снеговик?",
+  "mos": 3.14,
+  "text": "Что украсил снеговик?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_st_zug_q1": {
   "cer": 0.0,
   "dur": 3.79,
@@ -9456,6 +9496,126 @@
   "hyp": "Was hat Oma für Teddy?",
   "mos": 3.03,
   "text": "Was hat Oma für Teddy?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_1": {
+  "cer": 0.0,
+  "dur": 6.11,
+  "eng": "edge1",
+  "hyp": "Es ist Winter. Es schneit. Draußen steht ein Schneemann.",
+  "mos": 3.23,
+  "text": "Es ist Winter. Es schneit. Draußen steht ein Schneemann.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_2": {
+  "cer": 0.0,
+  "dur": 4.97,
+  "eng": "edge1",
+  "hyp": "Der Schneemann schmückt die Tanne.  Oben kommt ein Stern.",
+  "mos": 3.06,
+  "text": "Der Schneemann schmückt die Tanne. Oben kommt ein Stern.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_3": {
+  "cer": 0.0,
+  "dur": 4.66,
+  "eng": "edge1",
+  "hyp": "Jetzt kommen die Kerzen.  Die Tanne ist so schön.",
+  "mos": 3.24,
+  "text": "Jetzt kommen die Kerzen. Die Tanne ist so schön!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_4": {
+  "cer": 0.0,
+  "dur": 6.85,
+  "eng": "edge1",
+  "hyp": "Unter der Tanne liegt ein Geschenk für Emily.  Frohe Weihnachten!",
+  "mos": 3.28,
+  "text": "Unter der Tanne liegt ein Geschenk. Für Emily! Frohe Weihnachten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q1": {
+  "cer": 0.0,
+  "dur": 1.99,
+  "eng": "edge1",
+  "hyp": "Wer steht draußen im Schnee?",
+  "mos": 3.24,
+  "text": "Wer steht draußen im Schnee?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q1b": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Wer schmückt die Tanne?",
+  "mos": 3.04,
+  "text": "Wer schmückt die Tanne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q2": {
+  "cer": 0.0,
+  "dur": 2.01,
+  "eng": "edge1",
+  "hyp": "Was kommt oben auf die Tanne?",
+  "mos": 3.03,
+  "text": "Was kommt oben auf die Tanne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q2b": {
+  "cer": 0.0,
+  "dur": 2.28,
+  "eng": "edge1",
+  "hyp": "Was leuchtet oben auf der Tanne?",
+  "mos": 3.36,
+  "text": "Was leuchtet oben auf der Tanne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q3": {
+  "cer": 0.0,
+  "dur": 1.85,
+  "eng": "edge1",
+  "hyp": "Was liegt unter der Tanne?",
+  "mos": 3.09,
+  "text": "Was liegt unter der Tanne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q3b": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Was bekommt Emily?",
+  "mos": 2.65,
+  "text": "Was bekommt Emily?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q4": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Was schmückt der Schneemann?",
+  "mos": 3.11,
+  "text": "Was schmückt der Schneemann?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_st_weihnachten_q4b": {
+  "cer": 0.0,
+  "dur": 1.34,
+  "eng": "edge1",
+  "hyp": "Was ist so schön?",
+  "mos": 3.12,
+  "text": "Was ist so schön?",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },

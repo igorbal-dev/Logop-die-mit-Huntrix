@@ -24,3 +24,7 @@
 .st-dots{position:absolute;left:50%;top:3.5%;translate:-50% 0;display:flex;gap:8px;z-index:6;background:rgba(255,255,255,.75);padding:5px 9px;border-radius:99px}
 .st-dots i{width:11px;height:11px;border-radius:50%;background:#d9cfe6}
 .st-dots i.on{background:var(--t2)}
+
+/* снег (зимние истории): белые хлопья медленно падают и чуть покачиваются */
+.st-snow i{width:1.8%;height:auto;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(140,160,200,.35);animation:stsnow 4s linear infinite}
+@keyframes stsnow{0%{transform:translate(0,0)}50%{transform:translate(120%,2600%)}100%{transform:translate(0,5200%)}}

@@ -8840,6 +8840,86 @@
    "t": 2,
    "lang": "ru",
    "text": "На что надевают ботинки? Покажи."
+  },
+  "t2_st_weihnachten_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Es ist Winter. Es schneit. Draußen steht ein Schneemann."
+  },
+  "t2_st_weihnachten_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Schneemann schmückt die Tanne. Oben kommt ein Stern."
+  },
+  "t2_st_weihnachten_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt kommen die Kerzen. Die Tanne ist so schön!"
+  },
+  "t2_st_weihnachten_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Unter der Tanne liegt ein Geschenk. Für Emily! Frohe Weihnachten!"
+  },
+  "t2_st_weihnachten_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer steht draußen im Schnee?"
+  },
+  "t2_st_weihnachten_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer schmückt die Tanne?"
+  },
+  "t2_ru_st_weihnachten_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто стоит на улице? Покажи."
+  },
+  "t2_st_weihnachten_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was kommt oben auf die Tanne?"
+  },
+  "t2_st_weihnachten_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was leuchtet oben auf der Tanne?"
+  },
+  "t2_ru_st_weihnachten_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что повесили на макушку ёлки?"
+  },
+  "t2_st_weihnachten_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was liegt unter der Tanne?"
+  },
+  "t2_st_weihnachten_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was bekommt Emily?"
+  },
+  "t2_ru_st_weihnachten_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что лежит под ёлкой?"
+  },
+  "t2_st_weihnachten_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was schmückt der Schneemann?"
+  },
+  "t2_st_weihnachten_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was ist so schön?"
+  },
+  "t2_ru_st_weihnachten_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что украсил снеговик?"
   }
  }
 }
