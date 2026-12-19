@@ -150,7 +150,7 @@ async def main():
     if os.path.exists(CA): os.environ.setdefault('SSL_CERT_FILE', CA); os.environ.setdefault('REQUESTS_CA_BUNDLE', CA)
     V = json.load(open(os.path.join(ROOT, 'config', 'voices.json'), encoding='utf-8'))['teachers']
     L = load_lines()
-    rep_path = os.path.join(ROOT, 'tools', 'voice_report.json')
+    rep_path = os.environ.get('VOICE_REPORT') or os.path.join(ROOT, 'tools', 'voice_report.json')     # для второй параллельной озвучки — свой отчёт
     rep = json.load(open(rep_path, encoding='utf-8')) if os.path.exists(rep_path) else {}
     rep = {k: v for k, v in rep.items() if k in L}
     keys = [k for k in a.keys.split(',') if k] or list(L)

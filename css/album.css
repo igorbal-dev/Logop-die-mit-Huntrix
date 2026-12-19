@@ -1,0 +1,51 @@
+/* Альбом наклеек (js/album.js) */
+.albumBtn{position:absolute;width:56px;height:56px;border-radius:50%;background:#ffd84d;box-shadow:0 5px 0 #e2b23a;display:grid;place-items:center;z-index:6}
+.albumBtn svg{width:36px;height:36px}
+.albumBtn:active{transform:translateY(3px);box-shadow:0 2px 0 #e2b23a}
+.albumBtn i{position:absolute;right:0;top:0;width:16px;height:16px;border-radius:50%;background:#ff4d6d;border:3px solid #fff;display:none}
+.albumBtn.new i{display:block;animation:albpulse 1.2s ease-in-out infinite}
+.albumBtn.new{animation:wobble 1.6s ease-in-out infinite}
+@keyframes albpulse{50%{transform:scale(1.35)}}
+#home .albumBtn{left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top))}
+#map .albumBtn{left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom))}
+
+/* награда после станции */
+.stickerFly{position:absolute;left:50%;top:50%;width:min(44%,60vh);aspect-ratio:1;transform:translate(-50%,-50%);z-index:80;pointer-events:none}
+.stickerFly .stk,.slot .stk{position:absolute;inset:6%;background:#fff;border-radius:22%;padding:7%;box-shadow:0 0 0 5px #fff,0 6px 14px rgba(60,30,80,.28)}
+.stickerFly .stk svg,.slot .stk svg{width:100%;height:100%;display:block}
+.stickerFly .rays{position:absolute;inset:-22%;border-radius:50%;background:repeating-conic-gradient(rgba(255,216,77,.75) 0 12deg,transparent 12deg 30deg);animation:spin 5s linear infinite;-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%)}
+.stickerFly.gold .stk{box-shadow:0 0 0 6px #ffd84d,0 0 0 9px #e2b23a,0 6px 14px rgba(60,30,80,.28)}
+
+/* альбом */
+#album{position:absolute;inset:0;z-index:200;display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:1fr auto;align-items:center;gap:6px 8px;
+  padding:calc(12px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) calc(10px + env(safe-area-inset-left));
+  background:repeating-linear-gradient(45deg,#ffe3ef 0 22px,#ffd6e8 22px 44px);animation:popin .25s ease-out}
+#album .agrid{grid-column:2;grid-row:1;display:grid;gap:min(1.6vw,1.6vh);width:100%;height:100%;min-height:0;min-width:0;background:#fffdf7;border-radius:22px;box-shadow:0 6px 0 #efc3d8;padding:min(2vw,2vh);margin-top:0}
+#album .slot{position:relative;min-width:0;min-height:0;display:grid;place-items:center;container-type:size}
+#album .slot>*{position:relative;inset:auto;width:min(84cqw,84cqh);height:min(84cqw,84cqh)}
+#album .slot .stk{padding:7%;box-shadow:0 0 0 4px #fff,0 3px 8px rgba(60,30,80,.3)}
+#album .slot.gold .stk{box-shadow:0 0 0 4px #ffd84d,0 0 0 6px #e2b23a,0 3px 8px rgba(60,30,80,.3)}
+#album .slot .gs{position:absolute;inset:auto;left:calc(50% + min(22cqw,22cqh));top:calc(50% - min(50cqw,50cqh));width:min(30cqw,30cqh);height:min(30cqw,30cqh)}
+#album .slot .gs svg{width:100%;height:100%;display:block}
+#album .slot.has{cursor:pointer}
+#album .slot.hop>.stk{animation:albhop .45s ease-out}
+#album .slot.fresh>.stk{animation:albfresh 1s ease-out 2}
+@keyframes albhop{30%{translate:0 -16%;scale:1.12}60%{translate:0 0;scale:.96}}
+@keyframes albfresh{0%{scale:.3;opacity:0}60%{scale:1.2;opacity:1}100%{scale:1}}
+#album .hole{border:4px dashed #dccbe6;border-radius:50%;display:grid;place-items:center;color:#dccbe6;font:800 min(30cqw,30cqh)/1 "Trebuchet MS",sans-serif;width:min(70cqw,70cqh)!important;height:min(70cqw,70cqh)!important}
+#album .aprev,#album .anext{width:56px;height:56px;border-radius:50%;background:var(--accent);box-shadow:0 5px 0 var(--accent2);display:grid;place-items:center;grid-row:1}
+#album .aprev svg,#album .anext svg{width:30px;height:30px}
+#album .aprev:disabled,#album .anext:disabled{opacity:.25;box-shadow:none}
+#album .aclose{position:absolute;right:calc(8px + env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));width:52px;height:52px;border-radius:50%;background:#8a6fb8;box-shadow:0 4px 0 #6b4fa0;display:grid;place-items:center;z-index:3}
+#album .aclose svg{width:26px;height:26px}
+#album .adots{grid-column:1/4;grid-row:2;display:flex;justify-content:center;gap:10px;height:16px}
+#album .adots i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px #efc3d8}
+#album .adots i.all{background:#ffd84d;box-shadow:inset 0 0 0 2px #e2b23a}
+#album .adots i.now{background:var(--accent);box-shadow:none;transform:scale(1.25)}
+@media (orientation:portrait){
+  #album{grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto;padding-top:calc(68px + env(safe-area-inset-top))}
+  #album .agrid{grid-column:1/3}
+  #album .aprev{grid-column:1;grid-row:2;justify-self:end;margin-right:14px}
+  #album .anext{grid-column:2;grid-row:2;justify-self:start;margin-left:14px}
+  #album .adots{grid-column:1/3;grid-row:3}
+}

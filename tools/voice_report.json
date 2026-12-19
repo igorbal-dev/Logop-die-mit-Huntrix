@@ -1469,6 +1469,286 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_anlaut2": {
+  "cer": 0.0,
+  "dur": 4.76,
+  "eng": "edge1",
+  "hyp": "Hör auf den Anfang.  Welches Wort fängt so an?",
+  "mos": 3.31,
+  "text": "Hör auf den Anfang! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_b": {
+  "cer": 0.0,
+  "dur": 4.07,
+  "eng": "edge1",
+  "hyp": "Ba, ba. Welches Wort fängt so an?",
+  "mos": 3.29,
+  "text": "Bah, bah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_f": {
+  "cer": 0.0,
+  "dur": 3.94,
+  "eng": "edge1",
+  "hyp": "Hör zu. Welches Wort fängt so an?",
+  "mos": 2.93,
+  "text": "Fff! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_h": {
+  "cer": 0.08,
+  "dur": 4.09,
+  "eng": "edge1",
+  "hyp": "Ha, ha. Welches Wort fängt so an?",
+  "mos": 3.13,
+  "text": "Hah, hah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_intro": {
+  "cer": 0.0,
+  "dur": 9.34,
+  "eng": "edge1",
+  "hyp": "Jetzt hören wir auf den Anfang vom Wort.  Ich sage einen laut, und du zeigst mir das Bild, das so anfängt.",
+  "mos": 3.08,
+  "text": "Jetzt hören wir auf den Anfang vom Wort. Ich sage einen Laut, und du zeigst mir das Bild, das so anfängt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_k": {
+  "cer": 0.12,
+  "dur": 4.09,
+  "eng": "edge1",
+  "hyp": "K, K. Welches Wort fängt so an?",
+  "mos": 3.16,
+  "text": "Kah, kah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_l": {
+  "cer": 0.0,
+  "dur": 4.16,
+  "eng": "edge1",
+  "hyp": "La, la. Welches Wort fängt so an?",
+  "mos": 3.22,
+  "text": "Lah, lah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_m": {
+  "cer": 0.0,
+  "dur": 5.16,
+  "eng": "edge1",
+  "hyp": "M, M, M, M, M. Welches Wort fängt so an?",
+  "mos": 3.07,
+  "text": "Mmm, mmm! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_n": {
+  "cer": 0.0,
+  "dur": 4.19,
+  "eng": "edge1",
+  "hyp": "Na, na, welches Wort fängt so an?",
+  "mos": 3.3,
+  "text": "Nah, nah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_p": {
+  "cer": 0.0,
+  "dur": 3.96,
+  "eng": "edge1",
+  "hyp": "Pa, pa. Welches Wort fängt so an?",
+  "mos": 3.23,
+  "text": "Pah, pah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_r": {
+  "cer": 0.12,
+  "dur": 4.2,
+  "eng": "edge1",
+  "hyp": "Ha, ha. Welches Wort fängt so an?",
+  "mos": 3.27,
+  "text": "Raa, raa! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_s": {
+  "cer": 0.0,
+  "dur": 3.94,
+  "eng": "edge1",
+  "hyp": "Hör zu.  Welches Wort fängt so an?",
+  "mos": 2.56,
+  "text": "Sss! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_sch": {
+  "cer": 0.0,
+  "dur": 3.94,
+  "eng": "edge1",
+  "hyp": "Hör zu.  Welches Wort fängt so an?",
+  "mos": 2.72,
+  "text": "Schhh! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_anlaut_t": {
+  "cer": 0.0,
+  "dur": 4.09,
+  "eng": "edge1",
+  "hyp": "Ta, ta. Welches Wort fängt so an?",
+  "mos": 3.32,
+  "text": "Tah, tah! Welches Wort fängt so an?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_apfel": {
+  "cer": 0.0,
+  "dur": 0.86,
+  "eng": "edge1",
+  "hyp": "Ein Apfel.",
+  "mos": 2.84,
+  "text": "Ein Apfel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_auto": {
+  "cer": 0.0,
+  "dur": 0.95,
+  "eng": "edge1",
+  "hyp": "Ein Auto.",
+  "mos": 3.17,
+  "text": "Ein Auto.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_ball": {
+  "cer": 0.0,
+  "dur": 0.76,
+  "eng": "edge1",
+  "hyp": "Ein Ball.",
+  "mos": 3.13,
+  "text": "Ein Ball.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_banane": {
+  "cer": 0.0,
+  "dur": 1.09,
+  "eng": "edge1",
+  "hyp": "Eine Banane",
+  "mos": 2.88,
+  "text": "Eine Banane.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_blume": {
+  "cer": 0.0,
+  "dur": 0.97,
+  "eng": "edge1",
+  "hyp": "Eine Blume",
+  "mos": 2.76,
+  "text": "Eine Blume.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_ente": {
+  "cer": 0.0,
+  "dur": 0.94,
+  "eng": "edge1",
+  "hyp": "Eine Ente.",
+  "mos": 3.2,
+  "text": "Eine Ente.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_fisch": {
+  "cer": 0.0,
+  "dur": 0.83,
+  "eng": "edge1",
+  "hyp": "Ein Fisch",
+  "mos": 3.06,
+  "text": "Ein Fisch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_hase": {
+  "cer": 0.0,
+  "dur": 0.96,
+  "eng": "edge1",
+  "hyp": "Ein Hase.",
+  "mos": 3.1,
+  "text": "Ein Hase.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_katze": {
+  "cer": 0.0,
+  "dur": 0.99,
+  "eng": "edge1",
+  "hyp": "Eine Katze",
+  "mos": 3.06,
+  "text": "Eine Katze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_keks": {
+  "cer": 0.0,
+  "dur": 0.93,
+  "eng": "edge1",
+  "hyp": "Ein Keks",
+  "mos": 3.4,
+  "text": "Ein Keks.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_kerze": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Eine Kerze.",
+  "mos": 3.26,
+  "text": "Eine Kerze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_maus": {
+  "cer": 0.0,
+  "dur": 0.93,
+  "eng": "edge1",
+  "hyp": "Eine Maus.",
+  "mos": 3.22,
+  "text": "Eine Maus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_schuh": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Ein Schuh",
+  "mos": 2.89,
+  "text": "Ein Schuh.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ein_stern": {
+  "cer": 0.0,
+  "dur": 0.94,
+  "eng": "edge1",
+  "hyp": "Ein Stern.",
+  "mos": 2.86,
+  "text": "Ein Stern.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_ende": {
   "cer": 0.0,
   "dur": 3.19,
@@ -1476,6 +1756,156 @@
   "hyp": "toll zugehört. Bis gleich.",
   "mos": 3.15,
   "text": "Toll zugehört! Bis gleich!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_blau": {
+  "cer": 0.0,
+  "dur": 1.86,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist blau?",
+  "mos": 3.22,
+  "text": "Welcher Ballon ist blau?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_gelb": {
+  "cer": 0.0,
+  "dur": 1.91,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist gelb?",
+  "mos": 3.27,
+  "text": "Welcher Ballon ist gelb?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_gruen": {
+  "cer": 0.0,
+  "dur": 1.92,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist grün?",
+  "mos": 3.17,
+  "text": "Welcher Ballon ist grün?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_lila": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist lila?",
+  "mos": 3.28,
+  "text": "Welcher Ballon ist lila?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_orange": {
+  "cer": 0.0,
+  "dur": 2.12,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist orange?",
+  "mos": 3.39,
+  "text": "Welcher Ballon ist orange?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_rosa": {
+  "cer": 0.0,
+  "dur": 2.08,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist rosa?",
+  "mos": 3.25,
+  "text": "Welcher Ballon ist rosa?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe2_rot": {
+  "cer": 0.0,
+  "dur": 1.84,
+  "eng": "edge1",
+  "hyp": "Welcher Ballon ist rot?",
+  "mos": 3.22,
+  "text": "Welcher Ballon ist rot?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_blau": {
+  "cer": 0.0,
+  "dur": 1.93,
+  "eng": "edge1",
+  "hyp": "Zeig mir den blauen Ballon.",
+  "mos": 3.13,
+  "text": "Zeig mir den blauen Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_gelb": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Zeig mir den gelben Ballon.",
+  "mos": 2.99,
+  "text": "Zeig mir den gelben Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_gruen": {
+  "cer": 0.0,
+  "dur": 2.0,
+  "eng": "edge1",
+  "hyp": "Zeig mir den grünen Ballon.",
+  "mos": 3.22,
+  "text": "Zeig mir den grünen Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_intro": {
+  "cer": 0.0,
+  "dur": 8.01,
+  "eng": "edge1",
+  "hyp": "Schau mal, so viele bunte Ballons.  Ich sage eine Farbe und du tippst auf den Ballon.",
+  "mos": 3.42,
+  "text": "Schau mal, so viele bunte Ballons! Ich sage eine Farbe, und du tippst auf den Ballon.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_lila": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Zeig mir den lila Ballon.",
+  "mos": 3.23,
+  "text": "Zeig mir den lila Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_orange": {
+  "cer": 0.0,
+  "dur": 2.16,
+  "eng": "edge1",
+  "hyp": "Zeig mir den orangen Ballon.",
+  "mos": 3.17,
+  "text": "Zeig mir den orangen Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_rosa": {
+  "cer": 0.0,
+  "dur": 1.95,
+  "eng": "edge1",
+  "hyp": "Zeig mir den rosa Ballon.",
+  "mos": 2.93,
+  "text": "Zeig mir den rosa Ballon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_farbe_rot": {
+  "cer": 0.0,
+  "dur": 1.88,
+  "eng": "edge1",
+  "hyp": "Zeig mir den roten Ballon.",
+  "mos": 3.3,
+  "text": "Zeig mir den roten Ballon!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -1999,6 +2429,336 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_mz2": {
+  "cer": 0.0,
+  "dur": 3.58,
+  "eng": "edge1",
+  "hyp": "Eins oder viele.  Hör nochmal.",
+  "mos": 3.04,
+  "text": "Eins oder viele? Hör noch mal.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_mz_intro": {
+  "cer": 0.0,
+  "dur": 6.47,
+  "eng": "edge1",
+  "hyp": "Hier ist eins und hier sind viele.  Hör gut zu, was sage ich?",
+  "mos": 3.24,
+  "text": "Hier ist eins, und hier sind viele. Hör gut zu: Was sage ich?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_affe": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist ein Affe.",
+  "mos": 2.77,
+  "text": "Das ist ein Affe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_apfel": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Das ist ein Apfel.",
+  "mos": 3.02,
+  "text": "Das ist ein Apfel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_auto": {
+  "cer": 0.0,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Das ist ein Auto.",
+  "mos": 3.18,
+  "text": "Das ist ein Auto.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_baer": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bär.",
+  "mos": 2.86,
+  "text": "Das ist ein Bär.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_bagger": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bagger.",
+  "mos": 3.07,
+  "text": "Das ist ein Bagger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_ball": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Das ist ein Ball.",
+  "mos": 3.01,
+  "text": "Das ist ein Ball.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_ballon": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Das ist ein Ballon.",
+  "mos": 3.12,
+  "text": "Das ist ein Ballon.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_banane": {
+  "cer": 0.0,
+  "dur": 1.75,
+  "eng": "edge1",
+  "hyp": "Das ist eine Banane.",
+  "mos": 3.06,
+  "text": "Das ist eine Banane.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_baum": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist ein Baum.",
+  "mos": 3.09,
+  "text": "Das ist ein Baum.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_becher": {
+  "cer": 0.0,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Das ist ein Becher.",
+  "mos": 2.93,
+  "text": "Das ist ein Becher.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_bett": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bett.",
+  "mos": 2.79,
+  "text": "Das ist ein Bett.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_biene": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Das ist eine Biene.",
+  "mos": 2.86,
+  "text": "Das ist eine Biene.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_birne": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Das ist eine Birne.",
+  "mos": 2.85,
+  "text": "Das ist eine Birne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_blume": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist eine Blume.",
+  "mos": 3.1,
+  "text": "Das ist eine Blume.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_brille": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist eine Brille.",
+  "mos": 2.86,
+  "text": "Das ist eine Brille.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_broetchen": {
+  "cer": 0.0,
+  "dur": 1.7,
+  "eng": "edge1",
+  "hyp": "Das ist ein Brötchen.",
+  "mos": 2.89,
+  "text": "Das ist ein Brötchen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_brot": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Das ist ein Brot.",
+  "mos": 2.85,
+  "text": "Das ist ein Brot.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_buch": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Das ist ein Buch.",
+  "mos": 3.37,
+  "text": "Das ist ein Buch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_bus": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bus.",
+  "mos": 3.09,
+  "text": "Das ist ein Bus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_dach": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Das ist ein Dach.",
+  "mos": 2.96,
+  "text": "Das ist ein Dach.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_dino": {
+  "cer": 0.0,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Das ist ein Dino.",
+  "mos": 3.01,
+  "text": "Das ist ein Dino.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_dose": {
+  "cer": 0.0,
+  "dur": 1.57,
+  "eng": "edge1",
+  "hyp": "Das ist eine Dose.",
+  "mos": 3.02,
+  "text": "Das ist eine Dose.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_ei": {
+  "cer": 0.0,
+  "dur": 1.35,
+  "eng": "edge1",
+  "hyp": "Das ist ein Ei.",
+  "mos": 2.84,
+  "text": "Das ist ein Ei.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_eis": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Das ist ein Eis.",
+  "mos": 2.99,
+  "text": "Das ist ein Eis.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_elefant": {
+  "cer": 0.0,
+  "dur": 1.75,
+  "eng": "edge1",
+  "hyp": "Das ist ein Elefant.",
+  "mos": 2.95,
+  "text": "Das ist ein Elefant.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_ente": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Das ist eine Ente.",
+  "mos": 3.23,
+  "text": "Das ist eine Ente.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_esel": {
+  "cer": 0.0,
+  "dur": 1.58,
+  "eng": "edge1",
+  "hyp": "Das ist ein Esel.",
+  "mos": 2.77,
+  "text": "Das ist ein Esel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_fahne": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Fahne.",
+  "mos": 2.85,
+  "text": "Das ist eine Fahne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_feder": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Feder.",
+  "mos": 3.05,
+  "text": "Das ist eine Feder.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_fee": {
+  "cer": 0.17,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist eine Vieh.",
+  "mos": 2.85,
+  "text": "Das ist eine Fee.",
+  "tries": 3,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_fenster": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Das ist ein Fenster.",
+  "mos": 3.06,
+  "text": "Das ist ein Fenster.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_n_fisch": {
   "cer": 0.0,
   "dur": 1.26,
@@ -2006,6 +2766,206 @@
   "hyp": "Das ist ein Fisch.",
   "mos": 3.29,
   "text": "Das ist ein Fisch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_flasche": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Flasche.",
+  "mos": 2.39,
+  "text": "Das ist eine Flasche.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_frosch": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist ein Frosch.",
+  "mos": 2.68,
+  "text": "Das ist ein Frosch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_fuss": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist ein Fuß.",
+  "mos": 3.37,
+  "text": "Das ist ein Fuß.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_gabel": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist eine Gabel.",
+  "mos": 3.07,
+  "text": "Das ist eine Gabel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_gans": {
+  "cer": 0.0,
+  "dur": 1.57,
+  "eng": "edge1",
+  "hyp": "Das ist eine Gans.",
+  "mos": 2.86,
+  "text": "Das ist eine Gans.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_geschenk": {
+  "cer": 0.0,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Das ist ein Geschenk.",
+  "mos": 3.09,
+  "text": "Das ist ein Geschenk.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_glas": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist ein Glas.",
+  "mos": 3.07,
+  "text": "Das ist ein Glas.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_gurke": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Gurke.",
+  "mos": 3.26,
+  "text": "Das ist eine Gurke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hahn": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hahn.",
+  "mos": 2.74,
+  "text": "Das ist ein Hahn.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hand": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist eine Hand.",
+  "mos": 3.07,
+  "text": "Das ist eine Hand.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hase": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hase.",
+  "mos": 2.93,
+  "text": "Das ist ein Hase.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_haus": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Haus.",
+  "mos": 2.85,
+  "text": "Das ist ein Haus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_herz": {
+  "cer": 0.0,
+  "dur": 1.57,
+  "eng": "edge1",
+  "hyp": "Das ist ein Herz.",
+  "mos": 3.0,
+  "text": "Das ist ein Herz.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hose": {
+  "cer": 0.0,
+  "dur": 1.63,
+  "eng": "edge1",
+  "hyp": "Das ist eine Hose.",
+  "mos": 3.25,
+  "text": "Das ist eine Hose.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hund": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hund.",
+  "mos": 2.86,
+  "text": "Das ist ein Hund.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_hut": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hut.",
+  "mos": 2.98,
+  "text": "Das ist ein Hut.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_igel": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist ein Igel.",
+  "mos": 2.89,
+  "text": "Das ist ein Igel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_jacke": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist eine Jacke.",
+  "mos": 3.13,
+  "text": "Das ist eine Jacke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kaese": {
+  "cer": 0.0,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Das ist Käse.",
+  "mos": 2.98,
+  "text": "Das ist Käse.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kamm": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Kamm.",
+  "mos": 2.88,
+  "text": "Das ist ein Kamm.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2019,6 +2979,76 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_n_katze": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist eine Katze.",
+  "mos": 3.09,
+  "text": "Das ist eine Katze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_keks": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Keks.",
+  "mos": 3.34,
+  "text": "Das ist ein Keks.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kerze": {
+  "cer": 0.0,
+  "dur": 1.69,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kerze.",
+  "mos": 3.15,
+  "text": "Das ist eine Kerze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kirsche": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kirsche.",
+  "mos": 2.98,
+  "text": "Das ist eine Kirsche.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kiste": {
+  "cer": 0.0,
+  "dur": 1.68,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kiste.",
+  "mos": 2.64,
+  "text": "Das ist eine Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_koch": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Das ist ein Koch.",
+  "mos": 3.09,
+  "text": "Das ist ein Koch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_koffer": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist ein Koffer.",
+  "mos": 3.15,
+  "text": "Das ist ein Koffer.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_n_kopf": {
   "cer": 0.0,
   "dur": 1.25,
@@ -2029,6 +3059,396 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_n_kuchen": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Das ist ein Kuchen.",
+  "mos": 2.94,
+  "text": "Das ist ein Kuchen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_kuh": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kuh.",
+  "mos": 3.21,
+  "text": "Das ist eine Kuh.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_lampe": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist eine Lampe.",
+  "mos": 3.17,
+  "text": "Das ist eine Lampe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_leiter": {
+  "cer": 0.0,
+  "dur": 1.58,
+  "eng": "edge1",
+  "hyp": "Das ist eine Leiter.",
+  "mos": 3.16,
+  "text": "Das ist eine Leiter.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_licht": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist ein Licht.",
+  "mos": 2.8,
+  "text": "Das ist ein Licht.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_loeffel": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist ein Löffel.",
+  "mos": 3.02,
+  "text": "Das ist ein Löffel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_loewe": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Löwe.",
+  "mos": 3.06,
+  "text": "Das ist ein Löwe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_lolli": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist ein Lolli.",
+  "mos": 2.71,
+  "text": "Das ist ein Lolli.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_mama": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Das ist die Mama.",
+  "mos": 2.86,
+  "text": "Das ist die Mama.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_maus": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist eine Maus.",
+  "mos": 2.9,
+  "text": "Das ist eine Maus.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_milch": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Das ist Milch.",
+  "mos": 2.89,
+  "text": "Das ist Milch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_moehre": {
+  "cer": 0.0,
+  "dur": 1.62,
+  "eng": "edge1",
+  "hyp": "Das ist eine Möhre.",
+  "mos": 2.93,
+  "text": "Das ist eine Möhre.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_mond": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Das ist der Mond.",
+  "mos": 2.87,
+  "text": "Das ist der Mond.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_muetze": {
+  "cer": 0.0,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Das ist eine Mütze.",
+  "mos": 2.95,
+  "text": "Das ist eine Mütze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_nase": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Das ist eine Nase.",
+  "mos": 2.91,
+  "text": "Das ist eine Nase.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_nest": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist ein Nest.",
+  "mos": 2.81,
+  "text": "Das ist ein Nest.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_nudel": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Das ist eine Nudel.",
+  "mos": 3.2,
+  "text": "Das ist eine Nudel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_nuss": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Das ist eine Nuss.",
+  "mos": 3.04,
+  "text": "Das ist eine Nuss.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_oma": {
+  "cer": 0.0,
+  "dur": 1.37,
+  "eng": "edge1",
+  "hyp": "Das ist die Oma.",
+  "mos": 2.53,
+  "text": "Das ist die Oma.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_papa": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist der Papa.",
+  "mos": 3.31,
+  "text": "Das ist der Papa.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_pferd": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pferd.",
+  "mos": 3.0,
+  "text": "Das ist ein Pferd.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_pfirsich": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pfirsich.",
+  "mos": 3.08,
+  "text": "Das ist ein Pfirsich.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_pilz": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pilz.",
+  "mos": 3.28,
+  "text": "Das ist ein Pilz.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_pinguin": {
+  "cer": 0.0,
+  "dur": 1.72,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pinguin.",
+  "mos": 2.69,
+  "text": "Das ist ein Pinguin.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_pizza": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist eine Pizza.",
+  "mos": 2.85,
+  "text": "Das ist eine Pizza.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_puppe": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist eine Puppe.",
+  "mos": 3.11,
+  "text": "Das ist eine Puppe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_rad": {
+  "cer": 0.08,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist ein Rat.",
+  "mos": 2.96,
+  "text": "Das ist ein Rad.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_rakete": {
+  "cer": 0.0,
+  "dur": 1.74,
+  "eng": "edge1",
+  "hyp": "Das ist eine Rakete.",
+  "mos": 3.29,
+  "text": "Das ist eine Rakete.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_ring": {
+  "cer": 0.0,
+  "dur": 1.29,
+  "eng": "edge1",
+  "hyp": "Das ist ein Ring.",
+  "mos": 2.73,
+  "text": "Das ist ein Ring.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_roller": {
+  "cer": 0.0,
+  "dur": 1.39,
+  "eng": "edge1",
+  "hyp": "Das ist ein Roller.",
+  "mos": 3.01,
+  "text": "Das ist ein Roller.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_rose": {
+  "cer": 0.0,
+  "dur": 1.58,
+  "eng": "edge1",
+  "hyp": "Das ist eine Rose.",
+  "mos": 3.06,
+  "text": "Das ist eine Rose.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_saft": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Das ist Saft.",
+  "mos": 2.67,
+  "text": "Das ist Saft.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_salat": {
+  "cer": 0.0,
+  "dur": 1.62,
+  "eng": "edge1",
+  "hyp": "Das ist ein Salat.",
+  "mos": 3.09,
+  "text": "Das ist ein Salat.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schaf": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schaf.",
+  "mos": 2.92,
+  "text": "Das ist ein Schaf.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schal": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schal.",
+  "mos": 3.26,
+  "text": "Das ist ein Schal.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schaukel": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist eine Schaukel.",
+  "mos": 3.17,
+  "text": "Das ist eine Schaukel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schere": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Das ist eine Schere.",
+  "mos": 2.68,
+  "text": "Das ist eine Schere.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schiff": {
+  "cer": 0.0,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schiff.",
+  "mos": 2.87,
+  "text": "Das ist ein Schiff.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schirm": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schirm.",
+  "mos": 2.86,
+  "text": "Das ist ein Schirm.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_n_schlange": {
   "cer": 0.0,
   "dur": 1.28,
@@ -2036,6 +3456,106 @@
   "hyp": "Die Schlange macht so.",
   "mos": 2.96,
   "text": "Die Schlange macht so:",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schnecke": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Das ist eine Schnecke.",
+  "mos": 2.99,
+  "text": "Das ist eine Schnecke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schneemann": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schneemann.",
+  "mos": 2.71,
+  "text": "Das ist ein Schneemann.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schuh": {
+  "cer": 0.0,
+  "dur": 1.31,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schuh.",
+  "mos": 2.92,
+  "text": "Das ist ein Schuh.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_schwein": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schwein.",
+  "mos": 2.75,
+  "text": "Das ist ein Schwein.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_seife": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Das ist Seife.",
+  "mos": 3.25,
+  "text": "Das ist Seife.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_socke": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Das ist eine Socke.",
+  "mos": 2.93,
+  "text": "Das ist eine Socke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_sofa": {
+  "cer": 0.0,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Das ist ein Sofa.",
+  "mos": 3.03,
+  "text": "Das ist ein Sofa.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_sonne": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist die Sonne.",
+  "mos": 2.95,
+  "text": "Das ist die Sonne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_stern": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist ein Stern.",
+  "mos": 2.65,
+  "text": "Das ist ein Stern.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_stuhl": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Das ist ein Stuhl.",
+  "mos": 3.01,
+  "text": "Das ist ein Stuhl.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2069,6 +3589,46 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_n_teddy": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Das ist ein Teddy.",
+  "mos": 2.93,
+  "text": "Das ist ein Teddy.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_telefon": {
+  "cer": 0.0,
+  "dur": 1.79,
+  "eng": "edge1",
+  "hyp": "Das ist ein Telefon.",
+  "mos": 3.13,
+  "text": "Das ist ein Telefon.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_teller": {
+  "cer": 0.0,
+  "dur": 1.39,
+  "eng": "edge1",
+  "hyp": "Das ist ein Teller.",
+  "mos": 2.98,
+  "text": "Das ist ein Teller.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_tiger": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist ein Tiger.",
+  "mos": 2.92,
+  "text": "Das ist ein Tiger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_n_tisch": {
   "cer": 0.0,
   "dur": 1.22,
@@ -2079,6 +3639,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_n_tomate": {
+  "cer": 0.0,
+  "dur": 1.75,
+  "eng": "edge1",
+  "hyp": "Das ist eine Tomate.",
+  "mos": 3.23,
+  "text": "Das ist eine Tomate.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_tonne": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist eine Tonne.",
+  "mos": 2.96,
+  "text": "Das ist eine Tonne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_n_topf": {
   "cer": 0.0,
   "dur": 1.19,
@@ -2086,6 +3666,126 @@
   "hyp": "Das ist ein Topf.",
   "mos": 3.29,
   "text": "Das ist ein Topf.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_trommel": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist eine Trommel.",
+  "mos": 3.0,
+  "text": "Das ist eine Trommel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_tuer": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist eine Tür.",
+  "mos": 3.04,
+  "text": "Das ist eine Tür.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_vase": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Das ist eine Vase.",
+  "mos": 2.84,
+  "text": "Das ist eine Vase.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_vogel": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Vogel.",
+  "mos": 3.05,
+  "text": "Das ist ein Vogel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_wal": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Wal.",
+  "mos": 2.88,
+  "text": "Das ist ein Wal.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_wolke": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Wolke.",
+  "mos": 2.97,
+  "text": "Das ist eine Wolke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_wurm": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Wurm.",
+  "mos": 2.78,
+  "text": "Das ist ein Wurm.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_wurst": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist eine Wurst.",
+  "mos": 2.88,
+  "text": "Das ist eine Wurst.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_zahn": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist ein Zahn.",
+  "mos": 2.93,
+  "text": "Das ist ein Zahn.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_zebra": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist ein Zebra.",
+  "mos": 2.8,
+  "text": "Das ist ein Zebra.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_zelt": {
+  "cer": 0.0,
+  "dur": 1.54,
+  "eng": "edge1",
+  "hyp": "Das ist ein Zelt.",
+  "mos": 3.01,
+  "text": "Das ist ein Zelt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_n_zitrone": {
+  "cer": 0.0,
+  "dur": 1.77,
+  "eng": "edge1",
+  "hyp": "Das ist eine Zitrone.",
+  "mos": 2.9,
+  "text": "Das ist eine Zitrone.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2109,6 +3809,1306 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_passt2": {
+  "cer": 0.0,
+  "dur": 4.08,
+  "eng": "edge1",
+  "hyp": "Schau genau, welches Bild ist anders als die anderen.",
+  "mos": 3.11,
+  "text": "Schau genau: Welches Bild ist anders als die anderen?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_passt_essen": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Das kann man alles essen.",
+  "mos": 3.24,
+  "text": "Das kann man alles essen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_passt_intro": {
+  "cer": 0.0,
+  "dur": 8.41,
+  "eng": "edge1",
+  "hyp": "Vier Bilder.  Drei gehören zusammen, eins passt nicht dazu.  Welches passt nicht?",
+  "mos": 3.21,
+  "text": "Vier Bilder. Drei gehören zusammen, eins passt nicht dazu. Welches passt nicht?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_passt_kleidung": {
+  "cer": 0.0,
+  "dur": 1.93,
+  "eng": "edge1",
+  "hyp": "Das kann man alles anziehen.",
+  "mos": 3.11,
+  "text": "Das kann man alles anziehen.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_passt_sachen": {
+  "cer": 0.0,
+  "dur": 1.83,
+  "eng": "edge1",
+  "hyp": "Damit kann man fahren.",
+  "mos": 3.31,
+  "text": "Damit kann man fahren.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_passt_tiere": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Das sind alles Tiere.",
+  "mos": 2.92,
+  "text": "Das sind alles Tiere.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_affe": {
+  "cer": 0.0,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Affen",
+  "mos": 2.91,
+  "text": "Viele Affen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_apfel": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Äpfel.",
+  "mos": 2.81,
+  "text": "Viele Äpfel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_auto": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Viele Autos",
+  "mos": 3.13,
+  "text": "Viele Autos!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_baer": {
+  "cer": 0.0,
+  "dur": 1.17,
+  "eng": "edge1",
+  "hyp": "Viele Bären",
+  "mos": 2.69,
+  "text": "Viele Bären!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_bagger": {
+  "cer": 0.0,
+  "dur": 1.05,
+  "eng": "edge1",
+  "hyp": "Viele Bagger.",
+  "mos": 3.09,
+  "text": "Viele Bagger!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_ball": {
+  "cer": 0.0,
+  "dur": 1.02,
+  "eng": "edge1",
+  "hyp": "Viele Bälle.",
+  "mos": 2.57,
+  "text": "Viele Bälle!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_ballon": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Ballons",
+  "mos": 3.26,
+  "text": "Viele Ballons!",
+  "tries": 3,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_banane": {
+  "cer": 0.0,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Viele Bananen",
+  "mos": 3.03,
+  "text": "Viele Bananen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_baum": {
+  "cer": 0.0,
+  "dur": 1.07,
+  "eng": "edge1",
+  "hyp": "Viele Bäume",
+  "mos": 2.71,
+  "text": "Viele Bäume!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_becher": {
+  "cer": 0.45,
+  "dur": 1.06,
+  "eng": "edge1",
+  "hyp": "Fühle besser.",
+  "mos": 2.97,
+  "text": "Viele Becher!",
+  "tries": 3,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_bett": {
+  "cer": 0.0,
+  "dur": 1.09,
+  "eng": "edge1",
+  "hyp": "Viele Betten",
+  "mos": 3.08,
+  "text": "Viele Betten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_biene": {
+  "cer": 0.0,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Viele Bienen",
+  "mos": 2.71,
+  "text": "Viele Bienen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_birne": {
+  "cer": 0.0,
+  "dur": 1.17,
+  "eng": "edge1",
+  "hyp": "Viele Birnen",
+  "mos": 2.83,
+  "text": "Viele Birnen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_blume": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Viele Blumen",
+  "mos": 2.64,
+  "text": "Viele Blumen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_brille": {
+  "cer": 0.0,
+  "dur": 1.15,
+  "eng": "edge1",
+  "hyp": "Viele Brillen.",
+  "mos": 2.63,
+  "text": "Viele Brillen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_broetchen": {
+  "cer": 0.0,
+  "dur": 1.26,
+  "eng": "edge1",
+  "hyp": "Viele Brötchen.",
+  "mos": 2.75,
+  "text": "Viele Brötchen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_brot": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Viele Brote",
+  "mos": 2.9,
+  "text": "Viele Brote!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_buch": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Bücher",
+  "mos": 2.79,
+  "text": "Viele Bücher!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_bus": {
+  "cer": 0.0,
+  "dur": 1.06,
+  "eng": "edge1",
+  "hyp": "Viele Busse.",
+  "mos": 2.81,
+  "text": "Viele Busse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_dach": {
+  "cer": 0.0,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Viele Dächer.",
+  "mos": 2.75,
+  "text": "Viele Dächer!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_dino": {
+  "cer": 0.0,
+  "dur": 1.29,
+  "eng": "edge1",
+  "hyp": "Viele Dinos.",
+  "mos": 2.94,
+  "text": "Viele Dinos!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_dose": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Dosen",
+  "mos": 2.73,
+  "text": "Viele Dosen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_ei": {
+  "cer": 0.0,
+  "dur": 1.02,
+  "eng": "edge1",
+  "hyp": "Viele Eier",
+  "mos": 2.93,
+  "text": "Viele Eier!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_elefant": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Viele Elefanten.",
+  "mos": 3.14,
+  "text": "Viele Elefanten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_ente": {
+  "cer": 0.11,
+  "dur": 1.15,
+  "eng": "edge1",
+  "hyp": "Viele enden.",
+  "mos": 2.78,
+  "text": "Viele Enten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_esel": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Viele Esel.",
+  "mos": 2.24,
+  "text": "Viele Esel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_fahne": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Viele Fahnen.",
+  "mos": 2.62,
+  "text": "Viele Fahnen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_feder": {
+  "cer": 0.09,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Fiedern.",
+  "mos": 3.06,
+  "text": "Viele Federn!",
+  "tries": 3,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_fee": {
+  "cer": 0.12,
+  "dur": 1.05,
+  "eng": "edge1",
+  "hyp": "Viele Fien.",
+  "mos": 2.46,
+  "text": "Viele Feen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_fenster": {
+  "cer": 0.0,
+  "dur": 1.26,
+  "eng": "edge1",
+  "hyp": "Viele Fenster.",
+  "mos": 2.98,
+  "text": "Viele Fenster!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_fisch": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Fische",
+  "mos": 2.45,
+  "text": "Viele Fische!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_flasche": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Viele Flaschen",
+  "mos": 2.49,
+  "text": "Viele Flaschen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_frosch": {
+  "cer": 0.08,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Fröscher.",
+  "mos": 2.66,
+  "text": "Viele Frösche!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_fuss": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Viele Füße.",
+  "mos": 2.62,
+  "text": "Viele Füße!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_gabel": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Gabeln",
+  "mos": 3.01,
+  "text": "Viele Gabeln!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_gans": {
+  "cer": 0.0,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Gänse.",
+  "mos": 2.73,
+  "text": "Viele Gänse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_geschenk": {
+  "cer": 0.0,
+  "dur": 1.35,
+  "eng": "edge1",
+  "hyp": "Viele Geschenke",
+  "mos": 3.01,
+  "text": "Viele Geschenke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_glas": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Viele Gläser.",
+  "mos": 2.87,
+  "text": "Viele Gläser!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_gurke": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Viele Gurken.",
+  "mos": 3.01,
+  "text": "Viele Gurken!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hahn": {
+  "cer": 0.12,
+  "dur": 1.06,
+  "eng": "edge1",
+  "hyp": "Viele Henne",
+  "mos": 2.6,
+  "text": "Viele Hähne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hand": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Hände",
+  "mos": 2.73,
+  "text": "Viele Hände!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hase": {
+  "cer": 0.0,
+  "dur": 1.14,
+  "eng": "edge1",
+  "hyp": "Viele Hasen",
+  "mos": 2.74,
+  "text": "Viele Hasen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_haus": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Häuser",
+  "mos": 2.73,
+  "text": "Viele Häuser!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_herz": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Herzen.",
+  "mos": 2.99,
+  "text": "Viele Herzen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hose": {
+  "cer": 0.0,
+  "dur": 1.18,
+  "eng": "edge1",
+  "hyp": "Viele Hosen",
+  "mos": 2.43,
+  "text": "Viele Hosen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hund": {
+  "cer": 0.0,
+  "dur": 1.14,
+  "eng": "edge1",
+  "hyp": "Viele Hunde",
+  "mos": 2.75,
+  "text": "Viele Hunde!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_hut": {
+  "cer": 0.12,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Hüter.",
+  "mos": 3.24,
+  "text": "Viele Hüte!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_igel": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Igel",
+  "mos": 2.75,
+  "text": "Viele Igel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_jacke": {
+  "cer": 0.0,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Jacken",
+  "mos": 3.01,
+  "text": "Viele Jacken!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kamm": {
+  "cer": 0.0,
+  "dur": 1.0,
+  "eng": "edge1",
+  "hyp": "Viele Kämme.",
+  "mos": 2.82,
+  "text": "Viele Kämme!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kanne": {
+  "cer": 0.1,
+  "dur": 1.08,
+  "eng": "edge1",
+  "hyp": "Viele können.",
+  "mos": 2.81,
+  "text": "Viele Kannen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_katze": {
+  "cer": 0.0,
+  "dur": 1.13,
+  "eng": "edge1",
+  "hyp": "Viele Katzen.",
+  "mos": 3.2,
+  "text": "Viele Katzen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_keks": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Viele Kekse.",
+  "mos": 3.19,
+  "text": "Viele Kekse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kerze": {
+  "cer": 0.0,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Viele Kerzen.",
+  "mos": 3.21,
+  "text": "Viele Kerzen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kirsche": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Kirschen.",
+  "mos": 2.88,
+  "text": "Viele Kirschen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kiste": {
+  "cer": 0.0,
+  "dur": 1.17,
+  "eng": "edge1",
+  "hyp": "Viele Kisten",
+  "mos": 2.8,
+  "text": "Viele Kisten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_koch": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Köche",
+  "mos": 2.76,
+  "text": "Viele Köche!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_koffer": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Koffer.",
+  "mos": 2.74,
+  "text": "Viele Koffer!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kopf": {
+  "cer": 0.0,
+  "dur": 1.14,
+  "eng": "edge1",
+  "hyp": "Viele Köpfe",
+  "mos": 2.84,
+  "text": "Viele Köpfe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kuchen": {
+  "cer": 0.0,
+  "dur": 1.15,
+  "eng": "edge1",
+  "hyp": "Viele Kuchen",
+  "mos": 2.4,
+  "text": "Viele Kuchen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_kuh": {
+  "cer": 0.0,
+  "dur": 1.07,
+  "eng": "edge1",
+  "hyp": "Viele Kühe.",
+  "mos": 2.87,
+  "text": "Viele Kühe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_lampe": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Lampen",
+  "mos": 2.92,
+  "text": "Viele Lampen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_leiter": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Viele Leitern.",
+  "mos": 2.97,
+  "text": "Viele Leitern!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_licht": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Lichter",
+  "mos": 2.64,
+  "text": "Viele Lichter!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_loeffel": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Löffel",
+  "mos": 2.46,
+  "text": "Viele Löffel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_loewe": {
+  "cer": 0.0,
+  "dur": 1.17,
+  "eng": "edge1",
+  "hyp": "Viele Löwen",
+  "mos": 2.72,
+  "text": "Viele Löwen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_lolli": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Viele Lollis.",
+  "mos": 2.66,
+  "text": "Viele Lollis!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_maus": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Viele Mäuse.",
+  "mos": 2.88,
+  "text": "Viele Mäuse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_moehre": {
+  "cer": 0.0,
+  "dur": 1.24,
+  "eng": "edge1",
+  "hyp": "Viele Möhren",
+  "mos": 2.3,
+  "text": "Viele Möhren!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_muetze": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Mützen.",
+  "mos": 2.91,
+  "text": "Viele Mützen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_nase": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Viele Nasen.",
+  "mos": 2.88,
+  "text": "Viele Nasen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_nest": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Viele Nester.",
+  "mos": 2.76,
+  "text": "Viele Nester!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_nudel": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Viele Nudeln.",
+  "mos": 2.25,
+  "text": "Viele Nudeln!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_nuss": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Nüsse.",
+  "mos": 2.45,
+  "text": "Viele Nüsse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_pferd": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Pferde.",
+  "mos": 3.0,
+  "text": "Viele Pferde!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_pfirsich": {
+  "cer": 0.0,
+  "dur": 1.44,
+  "eng": "edge1",
+  "hyp": "Viele Pfirsiche",
+  "mos": 2.44,
+  "text": "Viele Pfirsiche!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_pilz": {
+  "cer": 0.0,
+  "dur": 1.14,
+  "eng": "edge1",
+  "hyp": "Viele Pilze.",
+  "mos": 3.34,
+  "text": "Viele Pilze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_pinguin": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Viele Pinguine.",
+  "mos": 2.47,
+  "text": "Viele Pinguine!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_pizza": {
+  "cer": 0.0,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Pizzen",
+  "mos": 2.94,
+  "text": "Viele Pizzen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_puppe": {
+  "cer": 0.0,
+  "dur": 1.11,
+  "eng": "edge1",
+  "hyp": "Viele Puppen",
+  "mos": 3.24,
+  "text": "Viele Puppen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_rad": {
+  "cer": 0.0,
+  "dur": 1.13,
+  "eng": "edge1",
+  "hyp": "Viele Räder.",
+  "mos": 2.73,
+  "text": "Viele Räder!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_rakete": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Viele Raketen.",
+  "mos": 3.26,
+  "text": "Viele Raketen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_ring": {
+  "cer": 0.0,
+  "dur": 1.08,
+  "eng": "edge1",
+  "hyp": "Viele Ringe",
+  "mos": 2.92,
+  "text": "Viele Ringe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_roller": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Viele Roller.",
+  "mos": 2.83,
+  "text": "Viele Roller!",
+  "tries": 2,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_rose": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Viele Rosen.",
+  "mos": 2.5,
+  "text": "Viele Rosen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schaf": {
+  "cer": 0.0,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Viele Schafe.",
+  "mos": 2.64,
+  "text": "Viele Schafe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schal": {
+  "cer": 0.18,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Viele Schaltz.",
+  "mos": 2.94,
+  "text": "Viele Schals!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schaukel": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Viele Schaukeln.",
+  "mos": 3.12,
+  "text": "Viele Schaukeln!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schere": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Scheren",
+  "mos": 2.69,
+  "text": "Viele Scheren!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schiff": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Schiffe.",
+  "mos": 2.38,
+  "text": "Viele Schiffe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schirm": {
+  "cer": 0.42,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Fie la chame.",
+  "mos": 2.38,
+  "text": "Viele Schirme!",
+  "tries": 2,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schlange": {
+  "cer": 0.0,
+  "dur": 1.18,
+  "eng": "edge1",
+  "hyp": "Viele Schlangen",
+  "mos": 2.62,
+  "text": "Viele Schlangen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schnecke": {
+  "cer": 0.0,
+  "dur": 1.23,
+  "eng": "edge1",
+  "hyp": "Viele Schnecken",
+  "mos": 2.91,
+  "text": "Viele Schnecken!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schneemann": {
+  "cer": 0.0,
+  "dur": 1.37,
+  "eng": "edge1",
+  "hyp": "Viele Schneemänner",
+  "mos": 2.64,
+  "text": "Viele Schneemänner!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schuh": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Schuhe.",
+  "mos": 2.58,
+  "text": "Viele Schuhe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_schwein": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Viele Schweine.",
+  "mos": 2.43,
+  "text": "Viele Schweine!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_socke": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Socken.",
+  "mos": 3.1,
+  "text": "Viele Socken!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_sofa": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Viele Sofas.",
+  "mos": 2.63,
+  "text": "Viele Sofas!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_stern": {
+  "cer": 0.0,
+  "dur": 1.18,
+  "eng": "edge1",
+  "hyp": "Viele Sterne.",
+  "mos": 3.06,
+  "text": "Viele Sterne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_stuhl": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Stühle",
+  "mos": 3.15,
+  "text": "Viele Stühle!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tanne": {
+  "cer": 0.0,
+  "dur": 1.09,
+  "eng": "edge1",
+  "hyp": "Viele Tannen.",
+  "mos": 2.85,
+  "text": "Viele Tannen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tasche": {
+  "cer": 0.0,
+  "dur": 1.13,
+  "eng": "edge1",
+  "hyp": "Viele Taschen.",
+  "mos": 3.05,
+  "text": "Viele Taschen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tasse": {
+  "cer": 0.0,
+  "dur": 1.07,
+  "eng": "edge1",
+  "hyp": "Viele Tassen.",
+  "mos": 3.02,
+  "text": "Viele Tassen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_teddy": {
+  "cer": 0.1,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Teddes.",
+  "mos": 3.07,
+  "text": "Viele Teddys!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_telefon": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Viele Telefone.",
+  "mos": 2.99,
+  "text": "Viele Telefone!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_teller": {
+  "cer": 0.0,
+  "dur": 1.05,
+  "eng": "edge1",
+  "hyp": "Viele Teller.",
+  "mos": 3.06,
+  "text": "Viele Teller!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tiger": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Tiger.",
+  "mos": 3.08,
+  "text": "Viele Tiger!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tisch": {
+  "cer": 0.0,
+  "dur": 1.04,
+  "eng": "edge1",
+  "hyp": "Viele Tische.",
+  "mos": 2.6,
+  "text": "Viele Tische!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tomate": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Viele Tomaten",
+  "mos": 3.26,
+  "text": "Viele Tomaten!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tonne": {
+  "cer": 0.0,
+  "dur": 1.1,
+  "eng": "edge1",
+  "hyp": "Viele Tonnen.",
+  "mos": 2.75,
+  "text": "Viele Tonnen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_topf": {
+  "cer": 0.0,
+  "dur": 1.12,
+  "eng": "edge1",
+  "hyp": "Viele Töpfe.",
+  "mos": 2.99,
+  "text": "Viele Töpfe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_trommel": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Viele Trommeln.",
+  "mos": 2.83,
+  "text": "Viele Trommeln!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_tuer": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Türen",
+  "mos": 3.26,
+  "text": "Viele Türen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_vase": {
+  "cer": 0.0,
+  "dur": 1.17,
+  "eng": "edge1",
+  "hyp": "Viele Vasen",
+  "mos": 2.54,
+  "text": "Viele Vasen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_vogel": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Viele Vögel",
+  "mos": 2.89,
+  "text": "Viele Vögel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_wal": {
+  "cer": 0.0,
+  "dur": 1.08,
+  "eng": "edge1",
+  "hyp": "Viele Wale",
+  "mos": 2.75,
+  "text": "Viele Wale!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_wolke": {
+  "cer": 0.0,
+  "dur": 1.21,
+  "eng": "edge1",
+  "hyp": "Viele Wolken.",
+  "mos": 2.83,
+  "text": "Viele Wolken!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_wurm": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Viele Würmer.",
+  "mos": 2.7,
+  "text": "Viele Würmer!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_wurst": {
+  "cer": 0.0,
+  "dur": 1.22,
+  "eng": "edge1",
+  "hyp": "Viele Würste.",
+  "mos": 2.96,
+  "text": "Viele Würste!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_zahn": {
+  "cer": 0.0,
+  "dur": 1.13,
+  "eng": "edge1",
+  "hyp": "Viele Zähne.",
+  "mos": 2.91,
+  "text": "Viele Zähne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_zebra": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Viele Zebras.",
+  "mos": 2.97,
+  "text": "Viele Zebras!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_zelt": {
+  "cer": 0.0,
+  "dur": 1.19,
+  "eng": "edge1",
+  "hyp": "Viele Zelte.",
+  "mos": 2.84,
+  "text": "Viele Zelte!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_zitrone": {
+  "cer": 0.0,
+  "dur": 1.47,
+  "eng": "edge1",
+  "hyp": "Viele Zitronen.",
+  "mos": 3.05,
+  "text": "Viele Zitronen!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_pl_zug": {
+  "cer": 0.0,
+  "dur": 1.16,
+  "eng": "edge1",
+  "hyp": "Viele Züge.",
+  "mos": 3.05,
+  "text": "Viele Züge!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_quak": {
   "cer": 0.0,
   "dur": 0.56,
@@ -2116,6 +5116,56 @@
   "hyp": "Quak!",
   "mos": 2.78,
   "text": "Quak!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_quatsch2": {
+  "cer": 0.0,
+  "dur": 3.49,
+  "eng": "edge1",
+  "hyp": "Stimmt das? Oder ist das Quatsch?",
+  "mos": 3.17,
+  "text": "Stimmt das? Oder ist das Quatsch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_quatsch_intro": {
+  "cer": 0.0,
+  "dur": 13.9,
+  "eng": "edge1",
+  "hyp": "Ich sage dir, was auf dem Bild ist.  Stimmt das?  Dann tipp auf das grüne Gesicht.  Ist es Quatsch?  Dann tipp auf das lustige Gesicht.",
+  "mos": 3.08,
+  "text": "Ich sage dir, was auf dem Bild ist. Stimmt das? Dann tipp auf das grüne Gesicht. Ist es Quatsch? Dann tipp auf das lustige Gesicht.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_quatsch_lach": {
+  "cer": 0.0,
+  "dur": 2.09,
+  "eng": "edge1",
+  "hyp": "Hihi, das war Quatsch.",
+  "mos": 3.34,
+  "text": "Hihi, das war Quatsch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_quatsch_lach2": {
+  "cer": 0.0,
+  "dur": 1.96,
+  "eng": "edge1",
+  "hyp": "Haha, so ein Quatsch.",
+  "mos": 2.91,
+  "text": "Haha, so ein Quatsch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_quatsch_stimmt": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Ja, das stimmt.",
+  "mos": 3.22,
+  "text": "Ja, das stimmt!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2208,6 +5258,116 @@
   "text": "Za, zo, zu, zi.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
+ },
+ "t2_reim2": {
+  "cer": 0.0,
+  "dur": 3.83,
+  "eng": "edge1",
+  "hyp": "Hör genau hin, welches Wort klingt fast gleich.",
+  "mos": 3.2,
+  "text": "Hör genau hin: Welches Wort klingt fast gleich?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_reim_intro": {
+  "cer": 0.0,
+  "dur": 8.64,
+  "eng": "edge1",
+  "hyp": "Jetzt reimen wir Haus und Maus, das klingt am Ende gleich.  Welches Bild reimt sich?",
+  "mos": 3.07,
+  "text": "Jetzt reimen wir! Haus und Maus, das klingt am Ende gleich. Welches Bild reimt sich?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_reim_ja": {
+  "cer": 0.0,
+  "dur": 1.83,
+  "eng": "edge1",
+  "hyp": "Ja, das reimt sich.",
+  "mos": 3.26,
+  "text": "Ja, das reimt sich!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_ru_anlaut": {
+  "cer": 0.0,
+  "dur": 6.37,
+  "eng": "edge1",
+  "hyp": "Послушай, как начинается слово.  Какая картинка начинается на этот звук?",
+  "mos": 3.27,
+  "text": "Послушай, как начинается слово. Какая картинка начинается на этот звук?",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_blau": {
+  "cer": 0.0,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Покажи синий шарик.",
+  "mos": 3.16,
+  "text": "Покажи синий шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_gelb": {
+  "cer": 0.06,
+  "dur": 1.65,
+  "eng": "edge1",
+  "hyp": "Покажи желтый шарик.",
+  "mos": 3.22,
+  "text": "Покажи жёлтый шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_gruen": {
+  "cer": 0.06,
+  "dur": 1.71,
+  "eng": "edge1",
+  "hyp": "Покажи зеленый шарик.",
+  "mos": 3.23,
+  "text": "Покажи зелёный шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_lila": {
+  "cer": 0.0,
+  "dur": 1.94,
+  "eng": "edge1",
+  "hyp": "Покажи фиолетовый шарик.",
+  "mos": 3.19,
+  "text": "Покажи фиолетовый шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_orange": {
+  "cer": 0.0,
+  "dur": 1.94,
+  "eng": "edge1",
+  "hyp": "Покажи оранжевый шарик.",
+  "mos": 3.2,
+  "text": "Покажи оранжевый шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_rosa": {
+  "cer": 0.0,
+  "dur": 1.76,
+  "eng": "edge1",
+  "hyp": "Покажи розовый шарик.",
+  "mos": 3.26,
+  "text": "Покажи розовый шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_farbe_rot": {
+  "cer": 0.0,
+  "dur": 1.67,
+  "eng": "edge1",
+  "hyp": "Покажи красный шарик.",
+  "mos": 3.05,
+  "text": "Покажи красный шарик.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
  },
  "t2_ru_gleich": {
   "cer": 0.0,
@@ -2329,6 +5489,46 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_mz": {
+  "cer": 0.0,
+  "dur": 4.53,
+  "eng": "edge1",
+  "hyp": "Один или много?  Послушай и нажми на картинку.",
+  "mos": 3.04,
+  "text": "Один или много? Послушай и нажми на картинку.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_passt": {
+  "cer": 0.0,
+  "dur": 6.08,
+  "eng": "edge1",
+  "hyp": "Три картинки подходят друг к другу, а одна лишняя.  Нажми на лишнюю.",
+  "mos": 3.2,
+  "text": "Три картинки подходят друг к другу, а одна лишняя. Нажми на лишнюю.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_quatsch": {
+  "cer": 0.01,
+  "dur": 7.21,
+  "eng": "edge1",
+  "hyp": "Если я сказала правильно, нажми зеленое лицо.  Если это ерунда, нажми смешную рожицу.",
+  "mos": 3.14,
+  "text": "Если я сказала правильно — нажми зелёное лицо. Если это ерунда — нажми смешную рожицу.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_reim": {
+  "cer": 0.0,
+  "dur": 5.07,
+  "eng": "edge1",
+  "hyp": "Какое слово звучит похоже на первое?  Нажми на картинку.",
+  "mos": 3.44,
+  "text": "Какое слово звучит похоже на первое? Нажми на картинку.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_schlange_zug": {
   "cer": 0.0,
   "dur": 3.41,
@@ -2349,6 +5549,106 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t2_ru_verb_essen": {
+  "cer": 0.0,
+  "dur": 2.6,
+  "eng": "edge1",
+  "hyp": "Кто ест?  Покажи.",
+  "mos": 3.11,
+  "text": "Кто ест? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_lachen": {
+  "cer": 0.06,
+  "dur": 2.93,
+  "eng": "edge1",
+  "hyp": "Кто смеется?  Покажи.",
+  "mos": 3.33,
+  "text": "Кто смеётся? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_laufen": {
+  "cer": 0.0,
+  "dur": 2.63,
+  "eng": "edge1",
+  "hyp": "Кто бежит?  Покажи.",
+  "mos": 3.18,
+  "text": "Кто бежит? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_malen": {
+  "cer": 0.0,
+  "dur": 2.72,
+  "eng": "edge1",
+  "hyp": "Кто рисует?  Покажи.",
+  "mos": 2.93,
+  "text": "Кто рисует? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_schlafen": {
+  "cer": 0.0,
+  "dur": 2.63,
+  "eng": "edge1",
+  "hyp": "Кто спит, покажи.",
+  "mos": 3.19,
+  "text": "Кто спит? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_singen": {
+  "cer": 0.08,
+  "dur": 2.61,
+  "eng": "edge1",
+  "hyp": "Кто поет?  Покажи.",
+  "mos": 3.25,
+  "text": "Кто поёт? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_springen": {
+  "cer": 0.0,
+  "dur": 2.75,
+  "eng": "edge1",
+  "hyp": "Кто прыгает?  Покажи.",
+  "mos": 3.15,
+  "text": "Кто прыгает? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_trinken": {
+  "cer": 0.08,
+  "dur": 2.59,
+  "eng": "edge1",
+  "hyp": "Кто пьет?  Покажи.",
+  "mos": 3.43,
+  "text": "Кто пьёт? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_weinen": {
+  "cer": 0.0,
+  "dur": 2.66,
+  "eng": "edge1",
+  "hyp": "Кто плачет?  Покажи.",
+  "mos": 3.34,
+  "text": "Кто плачет? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_verb_winken": {
+  "cer": 0.0,
+  "dur": 2.92,
+  "eng": "edge1",
+  "hyp": "Кто машет рукой?  Покажи.",
+  "mos": 3.18,
+  "text": "Кто машет рукой? Покажи.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
  "t2_ru_wer": {
   "cer": 0.0,
   "dur": 2.96,
@@ -2356,6 +5656,116 @@
   "hyp": "Кто так говорит?  Покажи.",
   "mos": 3.3,
   "text": "Кто так говорит? Покажи!",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_auf": {
+  "cer": 0.0,
+  "dur": 2.36,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч на ящике.",
+  "mos": 2.77,
+  "text": "Покажи, где мяч на ящике.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_hinter": {
+  "cer": 0.0,
+  "dur": 2.46,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч за ящиком.",
+  "mos": 2.94,
+  "text": "Покажи, где мяч за ящиком.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_in": {
+  "cer": 0.0,
+  "dur": 2.3,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч в ящике.",
+  "mos": 2.93,
+  "text": "Покажи, где мяч в ящике.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_neben": {
+  "cer": 0.0,
+  "dur": 2.63,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч рядом с ящиком.",
+  "mos": 3.06,
+  "text": "Покажи, где мяч рядом с ящиком.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_unter": {
+  "cer": 0.0,
+  "dur": 2.2,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч под столом.",
+  "mos": 2.89,
+  "text": "Покажи, где мяч под столом.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_wo_vor": {
+  "cer": 0.0,
+  "dur": 2.52,
+  "eng": "edge1",
+  "hyp": "Покажи, где мяч перед ящиком.",
+  "mos": 3.16,
+  "text": "Покажи, где мяч перед ящиком.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_zahl_1": {
+  "cer": 0.0,
+  "dur": 3.01,
+  "eng": "edge1",
+  "hyp": "Покажи картинку, где только одна штучка.",
+  "mos": 3.2,
+  "text": "Покажи картинку, где только одна штучка.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_zahl_2": {
+  "cer": 0.0,
+  "dur": 3.96,
+  "eng": "edge1",
+  "hyp": "Посчитай пальчиком.  Покажи, где две.",
+  "mos": 3.19,
+  "text": "Посчитай пальчиком. Покажи, где две.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_zahl_3": {
+  "cer": 0.0,
+  "dur": 4.0,
+  "eng": "edge1",
+  "hyp": "Посчитай пальчиком.  Покажи, где три.",
+  "mos": 3.2,
+  "text": "Посчитай пальчиком. Покажи, где три.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_zahl_4": {
+  "cer": 0.0,
+  "dur": 4.22,
+  "eng": "edge1",
+  "hyp": "Посчитай пальчиком.  Покажи, где четыре.",
+  "mos": 3.07,
+  "text": "Посчитай пальчиком. Покажи, где четыре.",
+  "tries": 1,
+  "voice": "ru-RU-SvetlanaNeural"
+ },
+ "t2_ru_zahl_5": {
+  "cer": 0.0,
+  "dur": 4.14,
+  "eng": "edge1",
+  "hyp": "Посчитай пальчиком.  Покажи, где пять.",
+  "mos": 3.19,
+  "text": "Посчитай пальчиком. Покажи, где пять.",
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
@@ -2386,6 +5796,36 @@
   "hyp": "Da!",
   "mos": 2.92,
   "text": "Dah!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_s_fa": {
+  "cer": 0.0,
+  "dur": 0.49,
+  "eng": "edge1",
+  "hyp": "Fa",
+  "mos": 2.98,
+  "text": "Fah!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_s_fo": {
+  "cer": 0.0,
+  "dur": 0.52,
+  "eng": "edge1",
+  "hyp": "Fo",
+  "mos": 2.64,
+  "text": "Foh!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_s_fu": {
+  "cer": 0.0,
+  "dur": 0.5,
+  "eng": "edge1",
+  "hyp": "Fu",
+  "mos": 2.83,
+  "text": "Fuh!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2713,6 +6153,326 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_verb2_essen": {
+  "cer": 0.0,
+  "dur": 3.1,
+  "eng": "edge1",
+  "hyp": "Das Kind ist.  Wo ist das?",
+  "mos": 2.68,
+  "text": "Das Kind isst. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_lachen": {
+  "cer": 0.0,
+  "dur": 3.25,
+  "eng": "edge1",
+  "hyp": "Das Kind lacht.  Wo ist das?",
+  "mos": 2.73,
+  "text": "Das Kind lacht. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_laufen": {
+  "cer": 0.0,
+  "dur": 3.32,
+  "eng": "edge1",
+  "hyp": "Das Kind läuft.  Wo ist das?",
+  "mos": 3.16,
+  "text": "Das Kind läuft. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_malen": {
+  "cer": 0.0,
+  "dur": 3.19,
+  "eng": "edge1",
+  "hyp": "Das Kind malt.  Wo ist das?",
+  "mos": 2.84,
+  "text": "Das Kind malt. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_schlafen": {
+  "cer": 0.0,
+  "dur": 3.29,
+  "eng": "edge1",
+  "hyp": "Das Kind schläft.  Wo ist das?",
+  "mos": 2.9,
+  "text": "Das Kind schläft. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_singen": {
+  "cer": 0.0,
+  "dur": 3.19,
+  "eng": "edge1",
+  "hyp": "Das Kind singt.  Wo ist das?",
+  "mos": 2.88,
+  "text": "Das Kind singt. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_springen": {
+  "cer": 0.0,
+  "dur": 3.34,
+  "eng": "edge1",
+  "hyp": "Das Kind springt.  Wo ist das?",
+  "mos": 3.07,
+  "text": "Das Kind springt. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_trinken": {
+  "cer": 0.0,
+  "dur": 3.42,
+  "eng": "edge1",
+  "hyp": "Das Kind trinkt.  Wo ist das?",
+  "mos": 2.98,
+  "text": "Das Kind trinkt. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_weinen": {
+  "cer": 0.0,
+  "dur": 3.25,
+  "eng": "edge1",
+  "hyp": "Das Kind weint. Wo ist das?",
+  "mos": 2.91,
+  "text": "Das Kind weint. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb2_winken": {
+  "cer": 0.0,
+  "dur": 3.19,
+  "eng": "edge1",
+  "hyp": "Das Kind winkt.  Wo ist das?",
+  "mos": 2.82,
+  "text": "Das Kind winkt. Wo ist das?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_essen": {
+  "cer": 0.0,
+  "dur": 0.73,
+  "eng": "edge1",
+  "hyp": "Wer isst?",
+  "mos": 2.72,
+  "text": "Wer isst?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_intro": {
+  "cer": 0.0,
+  "dur": 6.17,
+  "eng": "edge1",
+  "hyp": "Schau, was machen die Kinder?  Ich frage und du zeigst mir das Bild.",
+  "mos": 3.09,
+  "text": "Schau, was machen die Kinder? Ich frage, und du zeigst mir das Bild.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_lachen": {
+  "cer": 0.0,
+  "dur": 0.94,
+  "eng": "edge1",
+  "hyp": "Wer lacht?",
+  "mos": 3.25,
+  "text": "Wer lacht?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_laufen": {
+  "cer": 0.0,
+  "dur": 0.99,
+  "eng": "edge1",
+  "hyp": "Wer läuft?",
+  "mos": 3.23,
+  "text": "Wer läuft?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_malen": {
+  "cer": 0.0,
+  "dur": 0.91,
+  "eng": "edge1",
+  "hyp": "Wer malt?",
+  "mos": 3.1,
+  "text": "Wer malt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_schlafen": {
+  "cer": 0.0,
+  "dur": 1.02,
+  "eng": "edge1",
+  "hyp": "Wer schläft?",
+  "mos": 2.96,
+  "text": "Wer schläft?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_singen": {
+  "cer": 0.0,
+  "dur": 0.89,
+  "eng": "edge1",
+  "hyp": "Wer singt?",
+  "mos": 2.98,
+  "text": "Wer singt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_springen": {
+  "cer": 0.0,
+  "dur": 1.07,
+  "eng": "edge1",
+  "hyp": "Wer springt?",
+  "mos": 2.88,
+  "text": "Wer springt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_trinken": {
+  "cer": 0.0,
+  "dur": 1.0,
+  "eng": "edge1",
+  "hyp": "Wer trinkt?",
+  "mos": 2.65,
+  "text": "Wer trinkt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_weinen": {
+  "cer": 0.0,
+  "dur": 0.95,
+  "eng": "edge1",
+  "hyp": "Wer weint?",
+  "mos": 3.08,
+  "text": "Wer weint?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verb_winken": {
+  "cer": 0.0,
+  "dur": 0.94,
+  "eng": "edge1",
+  "hyp": "Wer winkt?",
+  "mos": 2.3,
+  "text": "Wer winkt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_essen": {
+  "cer": 0.0,
+  "dur": 2.62,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind ist.",
+  "mos": 3.17,
+  "text": "Ja! Das Kind isst.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_lachen": {
+  "cer": 0.0,
+  "dur": 2.77,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind lacht.",
+  "mos": 3.26,
+  "text": "Ja! Das Kind lacht.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_laufen": {
+  "cer": 0.0,
+  "dur": 2.84,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind läuft.",
+  "mos": 3.37,
+  "text": "Ja! Das Kind läuft.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_malen": {
+  "cer": 0.0,
+  "dur": 2.72,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind malt.",
+  "mos": 2.96,
+  "text": "Ja! Das Kind malt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_schlafen": {
+  "cer": 0.0,
+  "dur": 2.82,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind schläft.",
+  "mos": 3.37,
+  "text": "Ja! Das Kind schläft.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_singen": {
+  "cer": 0.0,
+  "dur": 2.71,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind singt.",
+  "mos": 3.17,
+  "text": "Ja! Das Kind singt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_springen": {
+  "cer": 0.0,
+  "dur": 2.88,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind springt.",
+  "mos": 3.28,
+  "text": "Ja! Das Kind springt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_trinken": {
+  "cer": 0.0,
+  "dur": 2.96,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind trinkt.",
+  "mos": 3.26,
+  "text": "Ja! Das Kind trinkt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_weinen": {
+  "cer": 0.0,
+  "dur": 2.76,
+  "eng": "edge1",
+  "hyp": "Ja, das Kind weint.",
+  "mos": 3.15,
+  "text": "Ja! Das Kind weint.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_verbn_winken": {
+  "cer": 0.0,
+  "dur": 2.72,
+  "eng": "edge1",
+  "hyp": "Ja. Das Kind winkt.",
+  "mos": 3.22,
+  "text": "Ja! Das Kind winkt.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_affe": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Affe!",
+  "mos": 2.95,
+  "text": "Affe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_apfel": {
   "cer": 0.0,
   "dur": 0.57,
@@ -2733,6 +6493,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_baer": {
+  "cer": 0.0,
+  "dur": 0.63,
+  "eng": "edge1",
+  "hyp": "Bär!",
+  "mos": 2.86,
+  "text": "Bär!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_bagger": {
+  "cer": 0.0,
+  "dur": 0.62,
+  "eng": "edge1",
+  "hyp": "Bagger!",
+  "mos": 3.25,
+  "text": "Bagger!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_ball": {
   "cer": 0.0,
   "dur": 0.46,
@@ -2740,6 +6520,16 @@
   "hyp": "Ball!",
   "mos": 2.93,
   "text": "Ball!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_ballon": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Ballon!",
+  "mos": 3.21,
+  "text": "Ballon!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2763,6 +6553,36 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_becher": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Becher!",
+  "mos": 3.08,
+  "text": "Becher!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_bett": {
+  "cer": 0.0,
+  "dur": 0.55,
+  "eng": "edge1",
+  "hyp": "Bett!",
+  "mos": 2.8,
+  "text": "Bett!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_biene": {
+  "cer": 0.0,
+  "dur": 0.62,
+  "eng": "edge1",
+  "hyp": "Biene!",
+  "mos": 2.73,
+  "text": "Biene!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_birne": {
   "cer": 0.0,
   "dur": 0.64,
@@ -2770,6 +6590,26 @@
   "hyp": "Birne!",
   "mos": 2.96,
   "text": "Birne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_blume": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Blume!",
+  "mos": 2.53,
+  "text": "Blume!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_brille": {
+  "cer": 0.0,
+  "dur": 0.64,
+  "eng": "edge1",
+  "hyp": "Brille!",
+  "mos": 2.94,
+  "text": "Brille!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2793,6 +6633,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_buch": {
+  "cer": 0.0,
+  "dur": 0.52,
+  "eng": "edge1",
+  "hyp": "Buch!",
+  "mos": 3.07,
+  "text": "Buch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_bus": {
   "cer": 0.0,
   "dur": 0.52,
@@ -2810,6 +6660,16 @@
   "hyp": "Dach!",
   "mos": 2.76,
   "text": "Dach!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_dino": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Dino!",
+  "mos": 2.69,
+  "text": "Dino!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2843,6 +6703,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_elefant": {
+  "cer": 0.0,
+  "dur": 0.85,
+  "eng": "edge1",
+  "hyp": "Elefant",
+  "mos": 3.08,
+  "text": "Elefant!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_ente": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Ente!",
+  "mos": 2.91,
+  "text": "Ente!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_esel": {
   "cer": 0.0,
   "dur": 0.56,
@@ -2850,6 +6730,46 @@
   "hyp": "Esel!",
   "mos": 2.73,
   "text": "Esel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_fahne": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Fahne!",
+  "mos": 2.8,
+  "text": "Fahne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_feder": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Feder!",
+  "mos": 2.39,
+  "text": "Feder!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_fee": {
+  "cer": 0.0,
+  "dur": 0.54,
+  "eng": "edge1",
+  "hyp": "Fee!",
+  "mos": 2.53,
+  "text": "Fee!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_fenster": {
+  "cer": 0.0,
+  "dur": 0.81,
+  "eng": "edge1",
+  "hyp": "Fenster",
+  "mos": 2.51,
+  "text": "Fenster!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2913,6 +6833,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_geschenk": {
+  "cer": 0.0,
+  "dur": 0.85,
+  "eng": "edge1",
+  "hyp": "Geschenk",
+  "mos": 3.0,
+  "text": "Geschenk!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_glas": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Glas!",
+  "mos": 3.19,
+  "text": "Glas!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_gurke": {
   "cer": 0.0,
   "dur": 0.79,
@@ -2920,6 +6860,36 @@
   "hyp": "Gurke!",
   "mos": 3.06,
   "text": "Gurke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hahn": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Hahn!",
+  "mos": 2.37,
+  "text": "Hahn!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hand": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Hand!",
+  "mos": 2.84,
+  "text": "Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hase": {
+  "cer": 0.0,
+  "dur": 0.73,
+  "eng": "edge1",
+  "hyp": "Hase!",
+  "mos": 2.93,
+  "text": "Hase!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2940,6 +6910,76 @@
   "hyp": "Herz!",
   "mos": 3.26,
   "text": "Herz!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hose": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Hose!",
+  "mos": 2.58,
+  "text": "Hose!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hund": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Hund!",
+  "mos": 2.87,
+  "text": "Hund!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_hut": {
+  "cer": 0.33,
+  "dur": 0.63,
+  "eng": "edge1",
+  "hyp": "Gut!",
+  "mos": 3.11,
+  "text": "Hut!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_igel": {
+  "cer": 0.0,
+  "dur": 0.61,
+  "eng": "edge1",
+  "hyp": "Igel!",
+  "mos": 2.54,
+  "text": "Igel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_jacke": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Jacke!",
+  "mos": 3.03,
+  "text": "Jacke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_kaese": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Käse!",
+  "mos": 3.04,
+  "text": "Käse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_kamm": {
+  "cer": 0.0,
+  "dur": 0.53,
+  "eng": "edge1",
+  "hyp": "Kamm!",
+  "mos": 2.99,
+  "text": "Kamm!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -2970,6 +7010,56 @@
   "hyp": "Keks!",
   "mos": 3.03,
   "text": "Keks!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_kerze": {
+  "cer": 0.0,
+  "dur": 0.74,
+  "eng": "edge1",
+  "hyp": "Kerze!",
+  "mos": 2.83,
+  "text": "Kerze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_kirsche": {
+  "cer": 0.14,
+  "dur": 0.74,
+  "eng": "edge1",
+  "hyp": "Kirche",
+  "mos": 2.55,
+  "text": "Kirsche!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_kiste": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Kiste!",
+  "mos": 2.76,
+  "text": "Kiste!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_koch": {
+  "cer": 0.0,
+  "dur": 0.48,
+  "eng": "edge1",
+  "hyp": "Koch!",
+  "mos": 3.08,
+  "text": "Koch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_koffer": {
+  "cer": 0.0,
+  "dur": 0.66,
+  "eng": "edge1",
+  "hyp": "Koffer!",
+  "mos": 2.95,
+  "text": "Koffer!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3013,6 +7103,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_leiter": {
+  "cer": 0.0,
+  "dur": 0.77,
+  "eng": "edge1",
+  "hyp": "Leiter!",
+  "mos": 3.13,
+  "text": "Leiter!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_licht": {
   "cer": 0.0,
   "dur": 0.54,
@@ -3040,6 +7140,16 @@
   "hyp": "Löwe!",
   "mos": 2.99,
   "text": "Löwe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_lolli": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Lolli!",
+  "mos": 2.74,
+  "text": "Lolli!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3093,6 +7203,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_muetze": {
+  "cer": 0.0,
+  "dur": 0.68,
+  "eng": "edge1",
+  "hyp": "Mütze!",
+  "mos": 2.83,
+  "text": "Mütze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_nase": {
   "cer": 0.0,
   "dur": 0.75,
@@ -3103,6 +7223,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_nest": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Nest!",
+  "mos": 2.66,
+  "text": "Nest!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_nudel": {
   "cer": 0.0,
   "dur": 0.58,
@@ -3110,6 +7240,16 @@
   "hyp": "Nudel!",
   "mos": 2.73,
   "text": "Nudel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_nuss": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Nuss!",
+  "mos": 2.76,
+  "text": "Nuss!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3133,6 +7273,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_pferd": {
+  "cer": 0.0,
+  "dur": 0.74,
+  "eng": "edge1",
+  "hyp": "Pferd!",
+  "mos": 3.11,
+  "text": "Pferd!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_pfirsich": {
   "cer": 0.0,
   "dur": 0.78,
@@ -3150,6 +7300,16 @@
   "hyp": "Pilz!",
   "mos": 3.04,
   "text": "Pilz!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_pinguin": {
+  "cer": 0.0,
+  "dur": 0.94,
+  "eng": "edge1",
+  "hyp": "Pinguin",
+  "mos": 2.61,
+  "text": "Pinguin!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3203,6 +7363,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_roller": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Roller!",
+  "mos": 2.89,
+  "text": "Roller!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_rose": {
   "cer": 0.0,
   "dur": 0.69,
@@ -3223,6 +7393,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_salat": {
+  "cer": 0.0,
+  "dur": 0.9,
+  "eng": "edge1",
+  "hyp": "Salat!",
+  "mos": 3.28,
+  "text": "Salat!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_schaf": {
   "cer": 0.0,
   "dur": 0.66,
@@ -3230,6 +7410,26 @@
   "hyp": "Schaf!",
   "mos": 2.98,
   "text": "Schaf!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_schal": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Schal!",
+  "mos": 2.63,
+  "text": "Schal!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_schaukel": {
+  "cer": 0.0,
+  "dur": 0.85,
+  "eng": "edge1",
+  "hyp": "Schaukel",
+  "mos": 2.75,
+  "text": "Schaukel!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3253,6 +7453,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_schirm": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Schirm!",
+  "mos": 2.86,
+  "text": "Schirm!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_schlange": {
   "cer": 0.0,
   "dur": 0.76,
@@ -3270,6 +7480,16 @@
   "hyp": "Schnecke.",
   "mos": 2.97,
   "text": "Schnecke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_schneemann": {
+  "cer": 0.0,
+  "dur": 0.92,
+  "eng": "edge1",
+  "hyp": "Schneemann",
+  "mos": 2.92,
+  "text": "Schneemann!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3313,6 +7533,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_sofa": {
+  "cer": 0.0,
+  "dur": 0.74,
+  "eng": "edge1",
+  "hyp": "Sofa!",
+  "mos": 3.25,
+  "text": "Sofa!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_sonne": {
   "cer": 0.0,
   "dur": 0.65,
@@ -3320,6 +7550,26 @@
   "hyp": "Sonne!",
   "mos": 3.03,
   "text": "Sonne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_stern": {
+  "cer": 0.0,
+  "dur": 0.75,
+  "eng": "edge1",
+  "hyp": "Stern!",
+  "mos": 3.08,
+  "text": "Stern!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_stuhl": {
+  "cer": 0.0,
+  "dur": 0.75,
+  "eng": "edge1",
+  "hyp": "Stuhl!",
+  "mos": 2.79,
+  "text": "Stuhl!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3363,6 +7613,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_telefon": {
+  "cer": 0.0,
+  "dur": 0.96,
+  "eng": "edge1",
+  "hyp": "Telefon",
+  "mos": 2.88,
+  "text": "Telefon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_teller": {
   "cer": 0.0,
   "dur": 0.59,
@@ -3370,6 +7630,16 @@
   "hyp": "Teller!",
   "mos": 2.95,
   "text": "Teller!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_tiger": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Tiger!",
+  "mos": 2.65,
+  "text": "Tiger!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3393,6 +7663,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_tonne": {
+  "cer": 0.0,
+  "dur": 0.61,
+  "eng": "edge1",
+  "hyp": "Tonne!",
+  "mos": 3.07,
+  "text": "Tonne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_topf": {
   "cer": 0.0,
   "dur": 0.6,
@@ -3403,6 +7683,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_w_trommel": {
+  "cer": 0.0,
+  "dur": 0.72,
+  "eng": "edge1",
+  "hyp": "Trommel!",
+  "mos": 2.68,
+  "text": "Trommel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_w_tuer": {
   "cer": 0.0,
   "dur": 0.59,
@@ -3410,6 +7700,16 @@
   "hyp": "Tür!",
   "mos": 2.8,
   "text": "Tür!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_vase": {
+  "cer": 0.0,
+  "dur": 0.75,
+  "eng": "edge1",
+  "hyp": "Vase!",
+  "mos": 3.1,
+  "text": "Vase!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3450,6 +7750,16 @@
   "hyp": "Wurm!",
   "mos": 2.79,
   "text": "Wurm!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_w_wurst": {
+  "cer": 0.0,
+  "dur": 0.74,
+  "eng": "edge1",
+  "hyp": "Wurst!",
+  "mos": 2.6,
+  "text": "Wurst!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -3533,6 +7843,366 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t2_wo2_auf": {
+  "cer": 0.0,
+  "dur": 3.13,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist auf der Kiste.",
+  "mos": 3.25,
+  "text": "Zeig mir: Der Ball ist auf der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo2_hinter": {
+  "cer": 0.0,
+  "dur": 3.41,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist hinter der Kiste.",
+  "mos": 3.35,
+  "text": "Zeig mir: Der Ball ist hinter der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo2_in": {
+  "cer": 0.0,
+  "dur": 3.13,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist in der Kiste.",
+  "mos": 3.21,
+  "text": "Zeig mir: Der Ball ist in der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo2_neben": {
+  "cer": 0.0,
+  "dur": 3.35,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist neben der Kiste.",
+  "mos": 3.17,
+  "text": "Zeig mir: Der Ball ist neben der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo2_unter": {
+  "cer": 0.0,
+  "dur": 3.2,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist unter dem Tisch.",
+  "mos": 3.3,
+  "text": "Zeig mir: Der Ball ist unter dem Tisch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo2_vor": {
+  "cer": 0.0,
+  "dur": 3.14,
+  "eng": "edge1",
+  "hyp": "Zeig mir, der Ball ist vor der Kiste.",
+  "mos": 3.29,
+  "text": "Zeig mir: Der Ball ist vor der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_auf": {
+  "cer": 0.0,
+  "dur": 2.24,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball auf der Kiste?",
+  "mos": 3.23,
+  "text": "Wo ist der Ball auf der Kiste?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_hinter": {
+  "cer": 0.0,
+  "dur": 2.51,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball hinter der Kiste?",
+  "mos": 3.23,
+  "text": "Wo ist der Ball hinter der Kiste?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_in": {
+  "cer": 0.0,
+  "dur": 2.17,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball in der Kiste?",
+  "mos": 3.15,
+  "text": "Wo ist der Ball in der Kiste?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_intro": {
+  "cer": 0.0,
+  "dur": 5.67,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball?  Schau genau hin und tipp auf das richtige Bild.",
+  "mos": 3.28,
+  "text": "Wo ist der Ball? Schau genau hin und tipp auf das richtige Bild.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_neben": {
+  "cer": 0.0,
+  "dur": 2.39,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball neben der Kiste?",
+  "mos": 3.14,
+  "text": "Wo ist der Ball neben der Kiste?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_unter": {
+  "cer": 0.0,
+  "dur": 2.38,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball unter dem Tisch?",
+  "mos": 3.3,
+  "text": "Wo ist der Ball unter dem Tisch?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_wo_vor": {
+  "cer": 0.0,
+  "dur": 2.25,
+  "eng": "edge1",
+  "hyp": "Wo ist der Ball vor der Kiste?",
+  "mos": 3.17,
+  "text": "Wo ist der Ball vor der Kiste?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_auf": {
+  "cer": 0.0,
+  "dur": 3.66,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist auf der Kiste.",
+  "mos": 3.13,
+  "text": "Genau! Der Ball ist auf der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_hinter": {
+  "cer": 0.0,
+  "dur": 4.02,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist hinter der Kiste.",
+  "mos": 3.07,
+  "text": "Genau! Der Ball ist hinter der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_in": {
+  "cer": 0.0,
+  "dur": 3.71,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist in der Kiste.",
+  "mos": 3.12,
+  "text": "Genau! Der Ball ist in der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_neben": {
+  "cer": 0.0,
+  "dur": 4.05,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist neben der Kiste.",
+  "mos": 3.18,
+  "text": "Genau! Der Ball ist neben der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_unter": {
+  "cer": 0.0,
+  "dur": 3.78,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist unter dem Tisch.",
+  "mos": 3.28,
+  "text": "Genau! Der Ball ist unter dem Tisch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_won_vor": {
+  "cer": 0.0,
+  "dur": 3.71,
+  "eng": "edge1",
+  "hyp": "Genau. Der Ball ist vor der Kiste.",
+  "mos": 3.21,
+  "text": "Genau! Der Ball ist vor der Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl2": {
+  "cer": 0.0,
+  "dur": 4.05,
+  "eng": "edge1",
+  "hyp": "Zähl mit dem Finger, welches Bild passt.",
+  "mos": 3.15,
+  "text": "Zähl mit dem Finger! Welches Bild passt?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_apfel_1": {
+  "cer": 0.0,
+  "dur": 1.34,
+  "eng": "edge1",
+  "hyp": "Wo ist ein Apfel?",
+  "mos": 2.51,
+  "text": "Wo ist ein Apfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_apfel_2": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Wo sind zwei Äpfel?",
+  "mos": 3.29,
+  "text": "Wo sind zwei Äpfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_apfel_3": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Wo sind drei Äpfel?",
+  "mos": 3.13,
+  "text": "Wo sind drei Äpfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_apfel_4": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Wo sind vier Äpfel?",
+  "mos": 3.03,
+  "text": "Wo sind vier Äpfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_apfel_5": {
+  "cer": 0.0,
+  "dur": 1.59,
+  "eng": "edge1",
+  "hyp": "Wo sind fünf Äpfel?",
+  "mos": 2.88,
+  "text": "Wo sind fünf Äpfel?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_ball_1": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Wo ist ein Ball?",
+  "mos": 3.0,
+  "text": "Wo ist ein Ball?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_ball_2": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Wo sind zwei Bälle?",
+  "mos": 2.84,
+  "text": "Wo sind zwei Bälle?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_ball_3": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Wo sind drei Bälle?",
+  "mos": 2.89,
+  "text": "Wo sind drei Bälle?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_ball_4": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Wo sind vier Bälle?",
+  "mos": 2.68,
+  "text": "Wo sind vier Bälle?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_ball_5": {
+  "cer": 0.0,
+  "dur": 1.55,
+  "eng": "edge1",
+  "hyp": "Wo sind fünf Bälle?",
+  "mos": 2.7,
+  "text": "Wo sind fünf Bälle?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_intro": {
+  "cer": 0.0,
+  "dur": 6.88,
+  "eng": "edge1",
+  "hyp": "Jetzt zählen wir.  Ich sage eine Zahl und du zeigst mir das richtige Bild.",
+  "mos": 3.23,
+  "text": "Jetzt zählen wir! Ich sage eine Zahl, und du zeigst mir das richtige Bild.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_stern_1": {
+  "cer": 0.0,
+  "dur": 1.48,
+  "eng": "edge1",
+  "hyp": "Wo ist ein Stern?",
+  "mos": 2.99,
+  "text": "Wo ist ein Stern?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_stern_2": {
+  "cer": 0.0,
+  "dur": 1.81,
+  "eng": "edge1",
+  "hyp": "Wo sind zwei Sterne?",
+  "mos": 2.93,
+  "text": "Wo sind zwei Sterne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_stern_3": {
+  "cer": 0.0,
+  "dur": 1.8,
+  "eng": "edge1",
+  "hyp": "Wo sind drei Sterne?",
+  "mos": 3.15,
+  "text": "Wo sind drei Sterne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_stern_4": {
+  "cer": 0.0,
+  "dur": 1.73,
+  "eng": "edge1",
+  "hyp": "Wo sind vier Sterne?",
+  "mos": 2.86,
+  "text": "Wo sind vier Sterne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t2_zahl_stern_5": {
+  "cer": 0.0,
+  "dur": 1.82,
+  "eng": "edge1",
+  "hyp": "Wo sind fünf Sterne?",
+  "mos": 3.1,
+  "text": "Wo sind fünf Sterne?",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t2_zeig2": {
   "cer": 0.0,
   "dur": 2.83,
@@ -3610,6 +8280,16 @@
   "hyp": "Das war unser Training für heute.  Du hast toll mitgemacht.",
   "mos": 3.38,
   "text": "Das war unser Training für heute. Du hast toll mitgemacht!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_fehlt_intro": {
+  "cer": 0.0,
+  "dur": 4.79,
+  "eng": "edge1",
+  "hyp": "Schau dir die Bilder gut an.  Gleich versteckt sich eins.",
+  "mos": 3.15,
+  "text": "Schau dir die Bilder gut an! Gleich versteckt sich eins.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5141,6 +9821,16 @@
   "tries": 1,
   "voice": "ru-RU-SvetlanaNeural"
  },
+ "t3_s_affe": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Das ist ein Affe.",
+  "mos": 2.79,
+  "text": "Das ist ein Affe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_apfel": {
   "cer": 0.0,
   "dur": 1.19,
@@ -5161,6 +9851,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_baer": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bär.",
+  "mos": 2.63,
+  "text": "Das ist ein Bär.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_bagger": {
+  "cer": 0.0,
+  "dur": 1.35,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bagger.",
+  "mos": 3.29,
+  "text": "Das ist ein Bagger.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_ball": {
   "cer": 0.0,
   "dur": 1.06,
@@ -5168,6 +9878,16 @@
   "hyp": "Das ist ein Ball.",
   "mos": 3.09,
   "text": "Das ist ein Ball.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_ballon": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Das ist ein Ballon.",
+  "mos": 3.18,
+  "text": "Das ist ein Ballon.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5191,6 +9911,36 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_becher": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Das ist ein Becher.",
+  "mos": 2.99,
+  "text": "Das ist ein Becher.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_bett": {
+  "cer": 0.0,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Das ist ein Bett.",
+  "mos": 2.75,
+  "text": "Das ist ein Bett.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_biene": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist eine Biene.",
+  "mos": 2.91,
+  "text": "Das ist eine Biene.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_birne": {
   "cer": 0.0,
   "dur": 1.31,
@@ -5198,6 +9948,26 @@
   "hyp": "Das ist eine Birne.",
   "mos": 3.22,
   "text": "Das ist eine Birne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_blume": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist eine Blume.",
+  "mos": 2.82,
+  "text": "Das ist eine Blume.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_brille": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist eine Brille.",
+  "mos": 2.93,
+  "text": "Das ist eine Brille.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5221,6 +9991,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_buch": {
+  "cer": 0.0,
+  "dur": 1.25,
+  "eng": "edge1",
+  "hyp": "Das ist ein Buch.",
+  "mos": 3.28,
+  "text": "Das ist ein Buch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_bus": {
   "cer": 0.0,
   "dur": 1.12,
@@ -5238,6 +10018,16 @@
   "hyp": "Das ist ein Dach.",
   "mos": 3.42,
   "text": "Das ist ein Dach.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_dino": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Das ist ein Dino.",
+  "mos": 2.88,
+  "text": "Das ist ein Dino.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5271,6 +10061,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_elefant": {
+  "cer": 0.0,
+  "dur": 1.64,
+  "eng": "edge1",
+  "hyp": "Das ist ein Elefant.",
+  "mos": 3.21,
+  "text": "Das ist ein Elefant.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_ente": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Das ist eine Ente.",
+  "mos": 3.02,
+  "text": "Das ist eine Ente.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_esel": {
   "cer": 0.0,
   "dur": 1.23,
@@ -5278,6 +10088,46 @@
   "hyp": "Das ist ein Esel.",
   "mos": 3.29,
   "text": "Das ist ein Esel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_fahne": {
+  "cer": 0.0,
+  "dur": 1.52,
+  "eng": "edge1",
+  "hyp": "Das ist eine Fahne.",
+  "mos": 3.03,
+  "text": "Das ist eine Fahne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_feder": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Das ist eine Feder.",
+  "mos": 3.1,
+  "text": "Das ist eine Feder.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_fee": {
+  "cer": 0.17,
+  "dur": 1.31,
+  "eng": "edge1",
+  "hyp": "Das ist eine Vieh.",
+  "mos": 3.04,
+  "text": "Das ist eine Fee.",
+  "tries": 3,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_fenster": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist ein Fenster.",
+  "mos": 2.81,
+  "text": "Das ist ein Fenster.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5341,6 +10191,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_geschenk": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist ein Geschenk.",
+  "mos": 2.95,
+  "text": "Das ist ein Geschenk.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_glas": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Das ist ein Glas.",
+  "mos": 2.89,
+  "text": "Das ist ein Glas.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_gurke": {
   "cer": 0.0,
   "dur": 1.35,
@@ -5348,6 +10218,36 @@
   "hyp": "Das ist eine Gurke.",
   "mos": 3.14,
   "text": "Das ist eine Gurke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hahn": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hahn.",
+  "mos": 2.97,
+  "text": "Das ist ein Hahn.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hand": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist eine Hand.",
+  "mos": 3.17,
+  "text": "Das ist eine Hand.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hase": {
+  "cer": 0.0,
+  "dur": 1.42,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hase.",
+  "mos": 3.02,
+  "text": "Das ist ein Hase.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5368,6 +10268,76 @@
   "hyp": "Das ist ein Herz.",
   "mos": 3.23,
   "text": "Das ist ein Herz.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hose": {
+  "cer": 0.0,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Das ist eine Hose.",
+  "mos": 2.78,
+  "text": "Das ist eine Hose.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hund": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hund.",
+  "mos": 2.94,
+  "text": "Das ist ein Hund.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_hut": {
+  "cer": 0.0,
+  "dur": 1.28,
+  "eng": "edge1",
+  "hyp": "Das ist ein Hut.",
+  "mos": 2.99,
+  "text": "Das ist ein Hut.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_igel": {
+  "cer": 0.0,
+  "dur": 1.35,
+  "eng": "edge1",
+  "hyp": "Das ist ein Igel.",
+  "mos": 2.6,
+  "text": "Das ist ein Igel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_jacke": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist eine Jacke.",
+  "mos": 3.2,
+  "text": "Das ist eine Jacke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_kaese": {
+  "cer": 0.0,
+  "dur": 1.2,
+  "eng": "edge1",
+  "hyp": "Das ist Käse.",
+  "mos": 3.07,
+  "text": "Das ist Käse.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_kamm": {
+  "cer": 0.0,
+  "dur": 1.3,
+  "eng": "edge1",
+  "hyp": "Das ist ein Kamm.",
+  "mos": 3.12,
+  "text": "Das ist ein Kamm.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5398,6 +10368,56 @@
   "hyp": "Das ist ein Keks.",
   "mos": 3.04,
   "text": "Das ist ein Keks.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_kerze": {
+  "cer": 0.0,
+  "dur": 1.6,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kerze.",
+  "mos": 3.1,
+  "text": "Das ist eine Kerze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_kirsche": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kirsche.",
+  "mos": 2.98,
+  "text": "Das ist eine Kirsche.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_kiste": {
+  "cer": 0.0,
+  "dur": 1.58,
+  "eng": "edge1",
+  "hyp": "Das ist eine Kiste.",
+  "mos": 2.51,
+  "text": "Das ist eine Kiste.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_koch": {
+  "cer": 0.0,
+  "dur": 1.27,
+  "eng": "edge1",
+  "hyp": "Das ist ein Koch.",
+  "mos": 3.13,
+  "text": "Das ist ein Koch.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_koffer": {
+  "cer": 0.0,
+  "dur": 1.36,
+  "eng": "edge1",
+  "hyp": "Das ist ein Koffer.",
+  "mos": 3.11,
+  "text": "Das ist ein Koffer.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5441,6 +10461,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_leiter": {
+  "cer": 0.0,
+  "dur": 1.49,
+  "eng": "edge1",
+  "hyp": "Das ist eine Leiter.",
+  "mos": 3.07,
+  "text": "Das ist eine Leiter.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_licht": {
   "cer": 0.0,
   "dur": 1.16,
@@ -5468,6 +10498,16 @@
   "hyp": "Das ist ein Löwe.",
   "mos": 3.23,
   "text": "Das ist ein Löwe.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_lolli": {
+  "cer": 0.0,
+  "dur": 1.37,
+  "eng": "edge1",
+  "hyp": "Das ist ein Lolli.",
+  "mos": 2.66,
+  "text": "Das ist ein Lolli.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5521,6 +10561,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_muetze": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist eine Mütze.",
+  "mos": 2.93,
+  "text": "Das ist eine Mütze.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_nase": {
   "cer": 0.0,
   "dur": 1.33,
@@ -5531,6 +10581,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_nest": {
+  "cer": 0.0,
+  "dur": 1.37,
+  "eng": "edge1",
+  "hyp": "Das ist ein Nest.",
+  "mos": 2.9,
+  "text": "Das ist ein Nest.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_nudel": {
   "cer": 0.0,
   "dur": 1.28,
@@ -5538,6 +10598,16 @@
   "hyp": "Das ist eine Nudel.",
   "mos": 3.29,
   "text": "Das ist eine Nudel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_nuss": {
+  "cer": 0.0,
+  "dur": 1.41,
+  "eng": "edge1",
+  "hyp": "Das ist eine Nuss.",
+  "mos": 3.07,
+  "text": "Das ist eine Nuss.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5561,6 +10631,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_pferd": {
+  "cer": 0.0,
+  "dur": 1.46,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pferd.",
+  "mos": 2.95,
+  "text": "Das ist ein Pferd.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_pfirsich": {
   "cer": 0.0,
   "dur": 1.38,
@@ -5578,6 +10658,16 @@
   "hyp": "Das ist ein Pilz.",
   "mos": 3.25,
   "text": "Das ist ein Pilz.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_pinguin": {
+  "cer": 0.0,
+  "dur": 1.61,
+  "eng": "edge1",
+  "hyp": "Das ist ein Pinguin.",
+  "mos": 2.52,
+  "text": "Das ist ein Pinguin.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5631,6 +10721,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_roller": {
+  "cer": 0.0,
+  "dur": 1.31,
+  "eng": "edge1",
+  "hyp": "Das ist ein Roller.",
+  "mos": 2.89,
+  "text": "Das ist ein Roller.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_rose": {
   "cer": 0.0,
   "dur": 1.33,
@@ -5651,6 +10751,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_salat": {
+  "cer": 0.0,
+  "dur": 1.53,
+  "eng": "edge1",
+  "hyp": "Das ist ein Salat.",
+  "mos": 3.22,
+  "text": "Das ist ein Salat.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_schaf": {
   "cer": 0.0,
   "dur": 1.15,
@@ -5658,6 +10768,26 @@
   "hyp": "Das ist ein Schaf.",
   "mos": 3.28,
   "text": "Das ist ein Schaf.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_schal": {
+  "cer": 0.0,
+  "dur": 1.32,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schal.",
+  "mos": 3.08,
+  "text": "Das ist ein Schal.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_schaukel": {
+  "cer": 0.0,
+  "dur": 1.47,
+  "eng": "edge1",
+  "hyp": "Das ist eine Schaukel.",
+  "mos": 3.37,
+  "text": "Das ist eine Schaukel.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5681,6 +10811,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_schirm": {
+  "cer": 0.0,
+  "dur": 1.38,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schirm.",
+  "mos": 2.83,
+  "text": "Das ist ein Schirm.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_schlange": {
   "cer": 0.0,
   "dur": 1.33,
@@ -5698,6 +10838,16 @@
   "hyp": "Das ist eine Schnecke.",
   "mos": 3.3,
   "text": "Das ist eine Schnecke.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_schneemann": {
+  "cer": 0.0,
+  "dur": 1.56,
+  "eng": "edge1",
+  "hyp": "Das ist ein Schneemann.",
+  "mos": 2.83,
+  "text": "Das ist ein Schneemann.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5741,6 +10891,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_sofa": {
+  "cer": 0.0,
+  "dur": 1.43,
+  "eng": "edge1",
+  "hyp": "Das ist ein Sofa.",
+  "mos": 2.75,
+  "text": "Das ist ein Sofa.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_sonne": {
   "cer": 0.0,
   "dur": 1.19,
@@ -5748,6 +10908,26 @@
   "hyp": "Das ist eine Sonne.",
   "mos": 3.13,
   "text": "Das ist eine Sonne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_stern": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist ein Stern.",
+  "mos": 2.91,
+  "text": "Das ist ein Stern.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_stuhl": {
+  "cer": 0.0,
+  "dur": 1.33,
+  "eng": "edge1",
+  "hyp": "Das ist ein Stuhl.",
+  "mos": 2.99,
+  "text": "Das ist ein Stuhl.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5791,6 +10971,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_telefon": {
+  "cer": 0.0,
+  "dur": 1.68,
+  "eng": "edge1",
+  "hyp": "Das ist ein Telefon.",
+  "mos": 2.96,
+  "text": "Das ist ein Telefon.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_teller": {
   "cer": 0.0,
   "dur": 1.17,
@@ -5798,6 +10988,16 @@
   "hyp": "Das ist ein Teller.",
   "mos": 3.38,
   "text": "Das ist ein Teller.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_tiger": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist ein Tiger.",
+  "mos": 2.94,
+  "text": "Das ist ein Tiger.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5817,6 +11017,16 @@
   "text": "Das ist eine Tomate.",
   "tries": 1
  },
+ "t3_s_tonne": {
+  "cer": 0.0,
+  "dur": 1.4,
+  "eng": "edge1",
+  "hyp": "Das ist eine Tonne.",
+  "mos": 3.03,
+  "text": "Das ist eine Tonne.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_topf": {
   "cer": 0.0,
   "dur": 1.13,
@@ -5827,6 +11037,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_s_trommel": {
+  "cer": 0.0,
+  "dur": 1.45,
+  "eng": "edge1",
+  "hyp": "Das ist eine Trommel.",
+  "mos": 3.0,
+  "text": "Das ist eine Trommel.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_s_tuer": {
   "cer": 0.0,
   "dur": 1.19,
@@ -5834,6 +11054,16 @@
   "hyp": "Das ist eine Tür.",
   "mos": 3.42,
   "text": "Das ist eine Tür.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_vase": {
+  "cer": 0.0,
+  "dur": 1.5,
+  "eng": "edge1",
+  "hyp": "Das ist eine Vase.",
+  "mos": 3.14,
+  "text": "Das ist eine Vase.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -5874,6 +11104,16 @@
   "hyp": "Das ist ein Wurm.",
   "mos": 3.03,
   "text": "Das ist ein Wurm.",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_s_wurst": {
+  "cer": 0.0,
+  "dur": 1.51,
+  "eng": "edge1",
+  "hyp": "Das ist eine Wurst.",
+  "mos": 3.01,
+  "text": "Das ist eine Wurst.",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6177,6 +11417,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_affe": {
+  "cer": 0.0,
+  "dur": 0.56,
+  "eng": "edge1",
+  "hyp": "Affe!",
+  "mos": 3.09,
+  "text": "Affe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_apfel": {
   "cer": 0.0,
   "dur": 0.55,
@@ -6197,6 +11447,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_baer": {
+  "cer": 0.0,
+  "dur": 0.61,
+  "eng": "edge1",
+  "hyp": "Bär!",
+  "mos": 2.94,
+  "text": "Bär!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_bagger": {
+  "cer": 0.0,
+  "dur": 0.6,
+  "eng": "edge1",
+  "hyp": "Bagger!",
+  "mos": 3.33,
+  "text": "Bagger!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_ball": {
   "cer": 0.0,
   "dur": 0.44,
@@ -6204,6 +11474,16 @@
   "hyp": "Ball!",
   "mos": 3.02,
   "text": "Ball!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_ballon": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Ballon!",
+  "mos": 2.99,
+  "text": "Ballon!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6227,6 +11507,36 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_becher": {
+  "cer": 0.0,
+  "dur": 0.62,
+  "eng": "edge1",
+  "hyp": "Becher!",
+  "mos": 3.18,
+  "text": "Becher!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_bett": {
+  "cer": 0.0,
+  "dur": 0.52,
+  "eng": "edge1",
+  "hyp": "Bett!",
+  "mos": 3.14,
+  "text": "Bett!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_biene": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Biene!",
+  "mos": 2.77,
+  "text": "Biene!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_birne": {
   "cer": 0.0,
   "dur": 0.61,
@@ -6234,6 +11544,26 @@
   "hyp": "Birne!",
   "mos": 3.18,
   "text": "Birne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_blume": {
+  "cer": 0.0,
+  "dur": 0.64,
+  "eng": "edge1",
+  "hyp": "Blume!",
+  "mos": 2.78,
+  "text": "Blume!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_brille": {
+  "cer": 0.0,
+  "dur": 0.61,
+  "eng": "edge1",
+  "hyp": "Brille!",
+  "mos": 2.98,
+  "text": "Brille!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6257,6 +11587,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_buch": {
+  "cer": 0.0,
+  "dur": 0.49,
+  "eng": "edge1",
+  "hyp": "Buch!",
+  "mos": 3.04,
+  "text": "Buch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_bus": {
   "cer": 0.0,
   "dur": 0.5,
@@ -6274,6 +11614,16 @@
   "hyp": "Dach!",
   "mos": 2.72,
   "text": "Dach!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_dino": {
+  "cer": 0.0,
+  "dur": 0.62,
+  "eng": "edge1",
+  "hyp": "Dino!",
+  "mos": 2.72,
+  "text": "Dino!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6307,6 +11657,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_elefant": {
+  "cer": 0.0,
+  "dur": 0.8,
+  "eng": "edge1",
+  "hyp": "Elefant",
+  "mos": 3.19,
+  "text": "Elefant!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_ente": {
+  "cer": 0.0,
+  "dur": 0.61,
+  "eng": "edge1",
+  "hyp": "Ente!",
+  "mos": 2.98,
+  "text": "Ente!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_esel": {
   "cer": 0.0,
   "dur": 0.53,
@@ -6314,6 +11684,46 @@
   "hyp": "Esel!",
   "mos": 2.86,
   "text": "Esel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_fahne": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Fahne!",
+  "mos": 2.45,
+  "text": "Fahne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_feder": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Feder!",
+  "mos": 2.47,
+  "text": "Feder!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_fee": {
+  "cer": 0.0,
+  "dur": 0.51,
+  "eng": "edge1",
+  "hyp": "Fee!",
+  "mos": 2.67,
+  "text": "Fee!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_fenster": {
+  "cer": 0.0,
+  "dur": 0.77,
+  "eng": "edge1",
+  "hyp": "Fenster",
+  "mos": 2.8,
+  "text": "Fenster!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6377,6 +11787,26 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_geschenk": {
+  "cer": 0.0,
+  "dur": 0.79,
+  "eng": "edge1",
+  "hyp": "Geschenk",
+  "mos": 2.94,
+  "text": "Geschenk!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_glas": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Glas!",
+  "mos": 3.03,
+  "text": "Glas!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_gurke": {
   "cer": 0.0,
   "dur": 0.74,
@@ -6384,6 +11814,36 @@
   "hyp": "Gurke!",
   "mos": 3.28,
   "text": "Gurke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hahn": {
+  "cer": 0.0,
+  "dur": 0.56,
+  "eng": "edge1",
+  "hyp": "Hahn!",
+  "mos": 2.82,
+  "text": "Hahn!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hand": {
+  "cer": 0.0,
+  "dur": 0.57,
+  "eng": "edge1",
+  "hyp": "Hand!",
+  "mos": 2.72,
+  "text": "Hand!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hase": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Hase!",
+  "mos": 3.01,
+  "text": "Hase!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6404,6 +11864,76 @@
   "hyp": "Herz!",
   "mos": 3.29,
   "text": "Herz!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hose": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Hose!",
+  "mos": 2.81,
+  "text": "Hose!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hund": {
+  "cer": 0.0,
+  "dur": 0.55,
+  "eng": "edge1",
+  "hyp": "Hund!",
+  "mos": 2.84,
+  "text": "Hund!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_hut": {
+  "cer": 0.0,
+  "dur": 0.59,
+  "eng": "edge1",
+  "hyp": "Hut!",
+  "mos": 3.08,
+  "text": "Hut!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_igel": {
+  "cer": 0.0,
+  "dur": 0.57,
+  "eng": "edge1",
+  "hyp": "Igel!",
+  "mos": 2.74,
+  "text": "Igel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_jacke": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Jacke!",
+  "mos": 3.1,
+  "text": "Jacke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_kaese": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Käse!",
+  "mos": 3.03,
+  "text": "Käse!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_kamm": {
+  "cer": 0.0,
+  "dur": 0.51,
+  "eng": "edge1",
+  "hyp": "Kamm!",
+  "mos": 3.0,
+  "text": "Kamm!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6434,6 +11964,56 @@
   "hyp": "Keks!",
   "mos": 2.94,
   "text": "Keks!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_kerze": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Kerze!",
+  "mos": 2.94,
+  "text": "Kerze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_kirsche": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Kirsche",
+  "mos": 2.94,
+  "text": "Kirsche!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_kiste": {
+  "cer": 0.0,
+  "dur": 0.66,
+  "eng": "edge1",
+  "hyp": "Kiste!",
+  "mos": 2.55,
+  "text": "Kiste!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_koch": {
+  "cer": 0.0,
+  "dur": 0.45,
+  "eng": "edge1",
+  "hyp": "Koch!",
+  "mos": 3.13,
+  "text": "Koch!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_koffer": {
+  "cer": 0.0,
+  "dur": 0.63,
+  "eng": "edge1",
+  "hyp": "Koffer!",
+  "mos": 2.95,
+  "text": "Koffer!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6477,6 +12057,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_leiter": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Leiter!",
+  "mos": 3.24,
+  "text": "Leiter!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_licht": {
   "cer": 0.0,
   "dur": 0.51,
@@ -6504,6 +12094,16 @@
   "hyp": "Löwe!",
   "mos": 3.12,
   "text": "Löwe!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_lolli": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Lolli!",
+  "mos": 2.7,
+  "text": "Lolli!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6557,6 +12157,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_muetze": {
+  "cer": 0.0,
+  "dur": 0.65,
+  "eng": "edge1",
+  "hyp": "Mütze!",
+  "mos": 2.71,
+  "text": "Mütze!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_nase": {
   "cer": 0.0,
   "dur": 0.71,
@@ -6567,6 +12177,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_nest": {
+  "cer": 0.0,
+  "dur": 0.63,
+  "eng": "edge1",
+  "hyp": "Nest!",
+  "mos": 2.6,
+  "text": "Nest!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_nudel": {
   "cer": 0.0,
   "dur": 0.55,
@@ -6574,6 +12194,16 @@
   "hyp": "Nudel!",
   "mos": 2.59,
   "text": "Nudel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_nuss": {
+  "cer": 0.0,
+  "dur": 0.57,
+  "eng": "edge1",
+  "hyp": "Nuss!",
+  "mos": 2.79,
+  "text": "Nuss!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6597,6 +12227,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_pferd": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Pferd!",
+  "mos": 3.21,
+  "text": "Pferd!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_pfirsich": {
   "cer": 0.0,
   "dur": 0.74,
@@ -6614,6 +12254,16 @@
   "hyp": "Pilz!",
   "mos": 3.04,
   "text": "Pilz!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_pinguin": {
+  "cer": 0.0,
+  "dur": 0.89,
+  "eng": "edge1",
+  "hyp": "Pinguin",
+  "mos": 2.76,
+  "text": "Pinguin!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6667,6 +12317,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_roller": {
+  "cer": 0.0,
+  "dur": 0.67,
+  "eng": "edge1",
+  "hyp": "Roller!",
+  "mos": 3.01,
+  "text": "Roller!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_rose": {
   "cer": 0.0,
   "dur": 0.66,
@@ -6687,6 +12347,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_salat": {
+  "cer": 0.0,
+  "dur": 0.85,
+  "eng": "edge1",
+  "hyp": "Salat!",
+  "mos": 3.28,
+  "text": "Salat!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_schaf": {
   "cer": 0.0,
   "dur": 0.62,
@@ -6694,6 +12364,26 @@
   "hyp": "Schaf!",
   "mos": 2.99,
   "text": "Schaf!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_schal": {
+  "cer": 0.0,
+  "dur": 0.68,
+  "eng": "edge1",
+  "hyp": "Schal!",
+  "mos": 2.74,
+  "text": "Schal!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_schaukel": {
+  "cer": 0.0,
+  "dur": 0.8,
+  "eng": "edge1",
+  "hyp": "Schaukel",
+  "mos": 2.84,
+  "text": "Schaukel!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6717,6 +12407,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_schirm": {
+  "cer": 0.0,
+  "dur": 0.66,
+  "eng": "edge1",
+  "hyp": "Schirm!",
+  "mos": 2.76,
+  "text": "Schirm!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_schlange": {
   "cer": 0.0,
   "dur": 0.73,
@@ -6734,6 +12434,16 @@
   "hyp": "Schnecke",
   "mos": 2.97,
   "text": "Schnecke!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_schneemann": {
+  "cer": 0.0,
+  "dur": 0.87,
+  "eng": "edge1",
+  "hyp": "Schneemann",
+  "mos": 2.94,
+  "text": "Schneemann!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6777,6 +12487,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_sofa": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Sofa!",
+  "mos": 3.3,
+  "text": "Sofa!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_sonne": {
   "cer": 0.0,
   "dur": 0.61,
@@ -6784,6 +12504,26 @@
   "hyp": "Sonne!",
   "mos": 2.78,
   "text": "Sonne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_stern": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Stern!",
+  "mos": 3.12,
+  "text": "Stern!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_stuhl": {
+  "cer": 0.0,
+  "dur": 0.71,
+  "eng": "edge1",
+  "hyp": "Stuhl!",
+  "mos": 3.05,
+  "text": "Stuhl!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6827,6 +12567,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_telefon": {
+  "cer": 0.0,
+  "dur": 0.91,
+  "eng": "edge1",
+  "hyp": "Telefon",
+  "mos": 2.86,
+  "text": "Telefon!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_teller": {
   "cer": 0.0,
   "dur": 0.55,
@@ -6834,6 +12584,16 @@
   "hyp": "Teller!",
   "mos": 3.05,
   "text": "Teller!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_tiger": {
+  "cer": 0.0,
+  "dur": 0.66,
+  "eng": "edge1",
+  "hyp": "Tiger!",
+  "mos": 2.88,
+  "text": "Tiger!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6853,6 +12613,16 @@
   "text": "Tomate!",
   "tries": 1
  },
+ "t3_w_tonne": {
+  "cer": 0.0,
+  "dur": 0.58,
+  "eng": "edge1",
+  "hyp": "Tonne!",
+  "mos": 3.13,
+  "text": "Tonne!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_topf": {
   "cer": 0.0,
   "dur": 0.57,
@@ -6863,6 +12633,16 @@
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
+ "t3_w_trommel": {
+  "cer": 0.0,
+  "dur": 0.69,
+  "eng": "edge1",
+  "hyp": "Trommel!",
+  "mos": 3.06,
+  "text": "Trommel!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
  "t3_w_tuer": {
   "cer": 0.0,
   "dur": 0.57,
@@ -6870,6 +12650,16 @@
   "hyp": "Tür!",
   "mos": 2.38,
   "text": "Tür!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_vase": {
+  "cer": 0.0,
+  "dur": 0.72,
+  "eng": "edge1",
+  "hyp": "Vase!",
+  "mos": 3.04,
+  "text": "Vase!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },
@@ -6910,6 +12700,16 @@
   "hyp": "Wurm!",
   "mos": 2.8,
   "text": "Wurm!",
+  "tries": 1,
+  "voice": "de-DE-KatjaNeural"
+ },
+ "t3_w_wurst": {
+  "cer": 0.0,
+  "dur": 0.7,
+  "eng": "edge1",
+  "hyp": "Wurst!",
+  "mos": 2.49,
+  "text": "Wurst!",
   "tries": 1,
   "voice": "de-DE-KatjaNeural"
  },

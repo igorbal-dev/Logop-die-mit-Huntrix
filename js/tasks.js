@@ -529,7 +529,8 @@
   /* Klatsch! — слоги по одному; на целевой звук нажать на ладошку. Цель: выделить звук из потока */
   X.klatsch = async (target, stream) => {
     const b = board(), [hand] = row(b, [SA.pic('hand')]); hand.style.cssText = 'width:34%;max-width:34%';
-    const intro = target === 'sch' ? 't2_klatsch_sch' : 't2_klatsch_m', ru = target === 'sch' ? 't2_ru_klatsch_sch' : 't2_ru_klatsch_m';
+    const intro = 't2_klatsch_' + target, ru = 't2_ru_klatsch_' + target;
+    const isTarget = k => new RegExp('^t2_s_' + target + '[aeiouä]').test(k);      /* «s» — не «scha» */
     X.help(2, [intro]);
     T.body(2, 'point');
     if (X.once('klatsch_' + target)) await say(intro);
@@ -539,7 +540,7 @@
     hand.addEventListener('pointerdown', onTap);
     try {
       for (const s of stream){
-        const isT = s.startsWith(`t2_s_${target}`);
+        const isT = isTarget(s);
         tappedNow = false; armed = isT;
         await say(s);
         if (SA.AUTO && isT) tappedNow = true;

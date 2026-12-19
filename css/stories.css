@@ -1,0 +1,26 @@
+/* Истории с Mira (js/stories.js): «страница книжки» 4:3 с фоном и картинками */
+.st-page{position:absolute;left:50%;top:50%;translate:-50% -50%;border-radius:26px;background:#fff;box-shadow:0 8px 0 var(--shadow);padding:1.6%;box-sizing:border-box}
+.st-scene{position:relative;width:100%;height:100%;border-radius:18px;overflow:hidden;background:#cfeeff}
+.st-turn{animation:stturn .45s ease-out}
+@keyframes stturn{0%{opacity:.2;transform:translateX(6%)}100%{opacity:1;transform:none}}
+.st-sky{position:absolute;inset:0;background:linear-gradient(#aee0ff,#e6f6ff)}
+.st-hill{position:absolute;left:-10%;right:-10%;bottom:14%;height:30%;background:#b5e6a0;border-radius:50% 50% 0 0/100% 100% 0 0}
+.st-ground{position:absolute;left:0;right:0;bottom:0;height:22%;border-top:5px solid #4a8f3e;box-sizing:border-box}
+.st-water{background:linear-gradient(#7cc8f5,#4a9fdc);border-color:#3b86c2!important}
+.st-bank{position:absolute;left:-12%;bottom:0;width:58%;height:30%;background:#8fd67a;border:5px solid #4a8f3e;border-radius:0 90% 0 0/0 100% 0 0;box-sizing:border-box}
+.st-line{position:absolute;left:0;right:0;bottom:11%;height:1.6%;background:repeating-linear-gradient(90deg,#fff 0 8%,transparent 8% 16%)}
+.st-window{position:absolute;left:8%;top:10%;width:24%;aspect-ratio:1;background:#bfe6ff;border:6px solid #a8774b;border-radius:10px;box-sizing:border-box}
+.st-window i{position:absolute;inset:0;background:linear-gradient(#a8774b,#a8774b) 50% 0/6px 100% no-repeat,linear-gradient(#a8774b,#a8774b) 0 50%/100% 6px no-repeat}
+.st-star{position:absolute;width:1.6%;aspect-ratio:1;border-radius:50%;background:#fff6b0;animation:sttw 1.6s ease-in-out infinite alternate}
+@keyframes sttw{from{opacity:.35;transform:scale(.7)}to{opacity:1;transform:scale(1.2)}}
+.st-it{position:absolute;aspect-ratio:1;pointer-events:none}
+.st-in{width:100%;height:100%}
+.st-in svg{display:block;width:100%;height:100%;overflow:visible}
+.st-bob{animation:stbob 2.2s ease-in-out infinite alternate}
+@keyframes stbob{from{translate:0 0}to{translate:0 -6%}}
+.st-rain{position:absolute;inset:0;z-index:4;pointer-events:none}
+.st-rain i{position:absolute;top:-10%;width:1.2%;height:7%;border-radius:99px;background:#5aa9ff;animation:strain .9s linear infinite}
+@keyframes strain{to{transform:translateY(1700%)}}
+.st-dots{position:absolute;left:50%;top:3.5%;translate:-50% 0;display:flex;gap:8px;z-index:6;background:rgba(255,255,255,.75);padding:5px 9px;border-radius:99px}
+.st-dots i{width:11px;height:11px;border-radius:50%;background:#d9cfe6}
+.st-dots i.on{background:var(--t2)}

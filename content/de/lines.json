@@ -3693,6 +3693,4005 @@
    "lang": "de",
    "text": "Ka, ga, ka, ga.",
    "say": "Kah, gah, kah, gah."
+  },
+  "t2_n_auto": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Auto."
+  },
+  "t2_pl_auto": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Autos!"
+  },
+  "t2_n_ei": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Ei."
+  },
+  "t2_pl_ei": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Eier!"
+  },
+  "t2_n_ball": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Ball."
+  },
+  "t2_pl_ball": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bälle!"
+  },
+  "t2_n_baum": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Baum."
+  },
+  "t2_pl_baum": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bäume!"
+  },
+  "t2_n_oma": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist die Oma."
+  },
+  "t2_n_puppe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Puppe."
+  },
+  "t2_pl_puppe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Puppen!"
+  },
+  "t2_n_mama": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist die Mama."
+  },
+  "t2_n_papa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist der Papa."
+  },
+  "t2_n_maus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Maus."
+  },
+  "t2_pl_maus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Mäuse!"
+  },
+  "t2_n_mond": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist der Mond."
+  },
+  "t2_n_banane": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Banane."
+  },
+  "t2_pl_banane": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bananen!"
+  },
+  "t2_n_tuer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Tür."
+  },
+  "t2_pl_tuer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Türen!"
+  },
+  "t2_n_teddy": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Teddy."
+  },
+  "t2_pl_teddy": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Teddys!"
+  },
+  "t2_n_nase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Nase."
+  },
+  "t2_pl_nase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Nasen!"
+  },
+  "t2_n_nudel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Nudel."
+  },
+  "t2_pl_nudel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Nudeln!"
+  },
+  "t2_n_loeffel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Löffel."
+  },
+  "t2_pl_loeffel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Löffel!"
+  },
+  "t2_n_lampe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Lampe."
+  },
+  "t2_pl_lampe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Lampen!"
+  },
+  "t2_n_kuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Kuh."
+  },
+  "t2_pl_kuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kühe!"
+  },
+  "t2_n_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Katze."
+  },
+  "t2_pl_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Katzen!"
+  },
+  "t2_n_keks": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Keks."
+  },
+  "t2_pl_keks": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kekse!"
+  },
+  "t2_n_kuchen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Kuchen."
+  },
+  "t2_pl_kuchen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kuchen!"
+  },
+  "t2_n_gabel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Gabel."
+  },
+  "t2_pl_gabel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Gabeln!"
+  },
+  "t2_n_gurke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Gurke."
+  },
+  "t2_pl_gurke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Gurken!"
+  },
+  "t2_pl_kopf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Köpfe!"
+  },
+  "t2_pl_topf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Töpfe!"
+  },
+  "t2_pl_kanne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kannen!"
+  },
+  "t2_pl_tanne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tannen!"
+  },
+  "t2_pl_tasche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Taschen!"
+  },
+  "t2_pl_tasse": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tassen!"
+  },
+  "t2_pl_schlange": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schlangen!"
+  },
+  "t2_pl_zug": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Züge!"
+  },
+  "t2_n_tomate": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Tomate."
+  },
+  "t2_pl_tomate": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tomaten!"
+  },
+  "t2_pl_tisch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tische!"
+  },
+  "t2_n_schaf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schaf."
+  },
+  "t2_pl_schaf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schafe!"
+  },
+  "t2_n_schiff": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schiff."
+  },
+  "t2_pl_schiff": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schiffe!"
+  },
+  "t2_n_schuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schuh."
+  },
+  "t2_pl_schuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schuhe!"
+  },
+  "t2_n_schwein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schwein."
+  },
+  "t2_pl_schwein": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schweine!"
+  },
+  "t2_n_schere": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Schere."
+  },
+  "t2_pl_schere": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Scheren!"
+  },
+  "t2_pl_fisch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Fische!"
+  },
+  "t2_n_flasche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Flasche."
+  },
+  "t2_pl_flasche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Flaschen!"
+  },
+  "t2_n_sonne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist die Sonne."
+  },
+  "t2_n_socke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Socke."
+  },
+  "t2_pl_socke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Socken!"
+  },
+  "t2_n_saft": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist Saft."
+  },
+  "t2_n_seife": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist Seife."
+  },
+  "t2_n_haus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Haus."
+  },
+  "t2_pl_haus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Häuser!"
+  },
+  "t2_n_eis": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Eis."
+  },
+  "t2_n_bus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Bus."
+  },
+  "t2_pl_bus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Busse!"
+  },
+  "t2_n_zahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Zahn."
+  },
+  "t2_pl_zahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Zähne!"
+  },
+  "t2_n_zebra": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Zebra."
+  },
+  "t2_pl_zebra": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Zebras!"
+  },
+  "t2_n_zitrone": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Zitrone."
+  },
+  "t2_pl_zitrone": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Zitronen!"
+  },
+  "t2_n_zelt": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Zelt."
+  },
+  "t2_pl_zelt": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Zelte!"
+  },
+  "t2_n_pilz": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Pilz."
+  },
+  "t2_pl_pilz": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Pilze!"
+  },
+  "t2_n_herz": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Herz."
+  },
+  "t2_pl_herz": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Herzen!"
+  },
+  "t2_n_pizza": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Pizza."
+  },
+  "t2_pl_pizza": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Pizzen!"
+  },
+  "t2_n_gans": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Gans."
+  },
+  "t2_pl_gans": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Gänse!"
+  },
+  "t2_n_rakete": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Rakete."
+  },
+  "t2_pl_rakete": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Raketen!"
+  },
+  "t2_n_schnecke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Schnecke."
+  },
+  "t2_pl_schnecke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schnecken!"
+  },
+  "t2_n_vogel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Vogel."
+  },
+  "t2_pl_vogel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Vögel!"
+  },
+  "t2_n_loewe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Löwe."
+  },
+  "t2_pl_loewe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Löwen!"
+  },
+  "t2_n_licht": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Licht."
+  },
+  "t2_pl_licht": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Lichter!"
+  },
+  "t2_n_teller": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Teller."
+  },
+  "t2_pl_teller": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Teller!"
+  },
+  "t2_n_esel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Esel."
+  },
+  "t2_pl_esel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Esel!"
+  },
+  "t2_n_wolke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Wolke."
+  },
+  "t2_pl_wolke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Wolken!"
+  },
+  "t2_n_rad": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Rad."
+  },
+  "t2_pl_rad": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Räder!"
+  },
+  "t2_n_rose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Rose."
+  },
+  "t2_pl_rose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Rosen!"
+  },
+  "t2_n_ring": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Ring."
+  },
+  "t2_pl_ring": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Ringe!"
+  },
+  "t2_n_birne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Birne."
+  },
+  "t2_pl_birne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Birnen!"
+  },
+  "t2_n_moehre": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Möhre."
+  },
+  "t2_pl_moehre": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Möhren!"
+  },
+  "t2_n_milch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist Milch."
+  },
+  "t2_n_broetchen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Brötchen."
+  },
+  "t2_pl_broetchen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Brötchen!"
+  },
+  "t2_n_pfirsich": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Pfirsich."
+  },
+  "t2_pl_pfirsich": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Pfirsiche!"
+  },
+  "t2_n_frosch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Frosch."
+  },
+  "t2_pl_frosch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Frösche!"
+  },
+  "t2_n_fuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Fuß."
+  },
+  "t2_pl_fuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Füße!"
+  },
+  "t2_n_wal": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Wal."
+  },
+  "t2_pl_wal": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Wale!"
+  },
+  "t2_n_wurm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Wurm."
+  },
+  "t2_pl_wurm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Würmer!"
+  },
+  "t2_n_apfel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Apfel."
+  },
+  "t2_pl_apfel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Äpfel!"
+  },
+  "t2_n_dose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Dose."
+  },
+  "t2_pl_dose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Dosen!"
+  },
+  "t2_n_dach": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Dach."
+  },
+  "t2_pl_dach": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Dächer!"
+  },
+  "t2_n_brot": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Brot."
+  },
+  "t2_pl_brot": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Brote!"
+  },
+  "t3_w_hund": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hund!"
+  },
+  "t3_s_hund": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Hund."
+  },
+  "t2_w_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hund!"
+  },
+  "t2_n_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Hund."
+  },
+  "t2_pl_hund": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hunde!"
+  },
+  "t3_w_baer": {
+   "t": 3,
+   "lang": "de",
+   "text": "Bär!"
+  },
+  "t3_s_baer": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Bär."
+  },
+  "t2_w_baer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Bär!"
+  },
+  "t2_n_baer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Bär."
+  },
+  "t2_pl_baer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bären!"
+  },
+  "t3_w_hut": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hut!"
+  },
+  "t3_s_hut": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Hut."
+  },
+  "t2_w_hut": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hut!"
+  },
+  "t2_n_hut": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Hut."
+  },
+  "t2_pl_hut": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hüte!"
+  },
+  "t3_w_trommel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Trommel!"
+  },
+  "t3_s_trommel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Trommel."
+  },
+  "t2_w_trommel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Trommel!"
+  },
+  "t2_n_trommel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Trommel."
+  },
+  "t2_pl_trommel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Trommeln!"
+  },
+  "t3_w_hand": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hand!"
+  },
+  "t3_s_hand": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Hand."
+  },
+  "t2_w_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hand!"
+  },
+  "t2_n_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Hand."
+  },
+  "t2_pl_hand": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hände!"
+  },
+  "t3_w_kiste": {
+   "t": 3,
+   "lang": "de",
+   "text": "Kiste!"
+  },
+  "t3_s_kiste": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Kiste."
+  },
+  "t2_w_kiste": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kiste!"
+  },
+  "t2_n_kiste": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Kiste."
+  },
+  "t2_pl_kiste": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kisten!"
+  },
+  "t3_w_hase": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hase!"
+  },
+  "t3_s_hase": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Hase."
+  },
+  "t2_w_hase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hase!"
+  },
+  "t2_n_hase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Hase."
+  },
+  "t2_pl_hase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hasen!"
+  },
+  "t3_w_hahn": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hahn!"
+  },
+  "t3_s_hahn": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Hahn."
+  },
+  "t2_w_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hahn!"
+  },
+  "t2_n_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Hahn."
+  },
+  "t2_pl_hahn": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hähne!"
+  },
+  "t3_w_tonne": {
+   "t": 3,
+   "lang": "de",
+   "text": "Tonne!"
+  },
+  "t3_s_tonne": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Tonne."
+  },
+  "t2_w_tonne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tonne!"
+  },
+  "t2_n_tonne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Tonne."
+  },
+  "t2_pl_tonne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tonnen!"
+  },
+  "t3_w_hose": {
+   "t": 3,
+   "lang": "de",
+   "text": "Hose!"
+  },
+  "t3_s_hose": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Hose."
+  },
+  "t2_w_hose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hose!"
+  },
+  "t2_n_hose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Hose."
+  },
+  "t2_pl_hose": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Hosen!"
+  },
+  "t3_w_nuss": {
+   "t": 3,
+   "lang": "de",
+   "text": "Nuss!"
+  },
+  "t3_s_nuss": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Nuss."
+  },
+  "t2_w_nuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Nuss!"
+  },
+  "t2_n_nuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Nuss."
+  },
+  "t2_pl_nuss": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Nüsse!"
+  },
+  "t3_w_bett": {
+   "t": 3,
+   "lang": "de",
+   "text": "Bett!"
+  },
+  "t3_s_bett": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Bett."
+  },
+  "t2_w_bett": {
+   "t": 2,
+   "lang": "de",
+   "text": "Bett!"
+  },
+  "t2_n_bett": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Bett."
+  },
+  "t2_pl_bett": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Betten!"
+  },
+  "t3_w_buch": {
+   "t": 3,
+   "lang": "de",
+   "text": "Buch!"
+  },
+  "t3_s_buch": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Buch."
+  },
+  "t2_w_buch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Buch!"
+  },
+  "t2_n_buch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Buch."
+  },
+  "t2_pl_buch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bücher!"
+  },
+  "t3_w_fenster": {
+   "t": 3,
+   "lang": "de",
+   "text": "Fenster!"
+  },
+  "t3_s_fenster": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Fenster."
+  },
+  "t2_w_fenster": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fenster!"
+  },
+  "t2_n_fenster": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Fenster."
+  },
+  "t2_pl_fenster": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Fenster!"
+  },
+  "t3_w_stuhl": {
+   "t": 3,
+   "lang": "de",
+   "text": "Stuhl!"
+  },
+  "t3_s_stuhl": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Stuhl."
+  },
+  "t2_w_stuhl": {
+   "t": 2,
+   "lang": "de",
+   "text": "Stuhl!"
+  },
+  "t2_n_stuhl": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Stuhl."
+  },
+  "t2_pl_stuhl": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Stühle!"
+  },
+  "t3_w_blume": {
+   "t": 3,
+   "lang": "de",
+   "text": "Blume!"
+  },
+  "t3_s_blume": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Blume."
+  },
+  "t2_w_blume": {
+   "t": 2,
+   "lang": "de",
+   "text": "Blume!"
+  },
+  "t2_n_blume": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Blume."
+  },
+  "t2_pl_blume": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Blumen!"
+  },
+  "t3_w_ballon": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ballon!"
+  },
+  "t3_s_ballon": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Ballon."
+  },
+  "t2_w_ballon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ballon!"
+  },
+  "t2_n_ballon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Ballon."
+  },
+  "t2_pl_ballon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Ballons!"
+  },
+  "t3_w_kaese": {
+   "t": 3,
+   "lang": "de",
+   "text": "Käse!"
+  },
+  "t3_s_kaese": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist Käse."
+  },
+  "t2_w_kaese": {
+   "t": 2,
+   "lang": "de",
+   "text": "Käse!"
+  },
+  "t2_n_kaese": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist Käse."
+  },
+  "t3_w_wurst": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wurst!"
+  },
+  "t3_s_wurst": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Wurst."
+  },
+  "t2_w_wurst": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wurst!"
+  },
+  "t2_n_wurst": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Wurst."
+  },
+  "t2_pl_wurst": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Würste!"
+  },
+  "t3_w_affe": {
+   "t": 3,
+   "lang": "de",
+   "text": "Affe!"
+  },
+  "t3_s_affe": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Affe."
+  },
+  "t2_w_affe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Affe!"
+  },
+  "t2_n_affe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Affe."
+  },
+  "t2_pl_affe": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Affen!"
+  },
+  "t3_w_igel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Igel!"
+  },
+  "t3_s_igel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Igel."
+  },
+  "t2_w_igel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Igel!"
+  },
+  "t2_n_igel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Igel."
+  },
+  "t2_pl_igel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Igel!"
+  },
+  "t3_w_ente": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ente!"
+  },
+  "t3_s_ente": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Ente."
+  },
+  "t2_w_ente": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ente!"
+  },
+  "t2_n_ente": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Ente."
+  },
+  "t2_pl_ente": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Enten!"
+  },
+  "t3_w_biene": {
+   "t": 3,
+   "lang": "de",
+   "text": "Biene!"
+  },
+  "t3_s_biene": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Biene."
+  },
+  "t2_w_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Biene!"
+  },
+  "t2_n_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Biene."
+  },
+  "t2_pl_biene": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bienen!"
+  },
+  "t3_w_pferd": {
+   "t": 3,
+   "lang": "de",
+   "text": "Pferd!"
+  },
+  "t3_s_pferd": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Pferd."
+  },
+  "t2_w_pferd": {
+   "t": 2,
+   "lang": "de",
+   "text": "Pferd!"
+  },
+  "t2_n_pferd": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Pferd."
+  },
+  "t2_pl_pferd": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Pferde!"
+  },
+  "t3_w_elefant": {
+   "t": 3,
+   "lang": "de",
+   "text": "Elefant!"
+  },
+  "t3_s_elefant": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Elefant."
+  },
+  "t2_w_elefant": {
+   "t": 2,
+   "lang": "de",
+   "text": "Elefant!"
+  },
+  "t2_n_elefant": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Elefant."
+  },
+  "t2_pl_elefant": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Elefanten!"
+  },
+  "t3_w_feder": {
+   "t": 3,
+   "lang": "de",
+   "text": "Feder!"
+  },
+  "t3_s_feder": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Feder."
+  },
+  "t2_w_feder": {
+   "t": 2,
+   "lang": "de",
+   "text": "Feder!"
+  },
+  "t2_n_feder": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Feder."
+  },
+  "t2_pl_feder": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Federn!"
+  },
+  "t3_w_fahne": {
+   "t": 3,
+   "lang": "de",
+   "text": "Fahne!"
+  },
+  "t3_s_fahne": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Fahne."
+  },
+  "t2_w_fahne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fahne!"
+  },
+  "t2_n_fahne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Fahne."
+  },
+  "t2_pl_fahne": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Fahnen!"
+  },
+  "t3_w_vase": {
+   "t": 3,
+   "lang": "de",
+   "text": "Vase!"
+  },
+  "t3_s_vase": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Vase."
+  },
+  "t2_w_vase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Vase!"
+  },
+  "t2_n_vase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Vase."
+  },
+  "t2_pl_vase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Vasen!"
+  },
+  "t3_w_fee": {
+   "t": 3,
+   "lang": "de",
+   "text": "Fee!"
+  },
+  "t3_s_fee": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Fee."
+  },
+  "t2_w_fee": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fee!"
+  },
+  "t2_n_fee": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Fee."
+  },
+  "t2_pl_fee": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Feen!"
+  },
+  "t3_w_sofa": {
+   "t": 3,
+   "lang": "de",
+   "text": "Sofa!"
+  },
+  "t3_s_sofa": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Sofa."
+  },
+  "t2_w_sofa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Sofa!"
+  },
+  "t2_n_sofa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Sofa."
+  },
+  "t2_pl_sofa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Sofas!"
+  },
+  "t3_w_salat": {
+   "t": 3,
+   "lang": "de",
+   "text": "Salat!"
+  },
+  "t3_s_salat": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Salat."
+  },
+  "t2_w_salat": {
+   "t": 2,
+   "lang": "de",
+   "text": "Salat!"
+  },
+  "t2_n_salat": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Salat."
+  },
+  "t3_w_schal": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schal!"
+  },
+  "t3_s_schal": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Schal."
+  },
+  "t2_w_schal": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schal!"
+  },
+  "t2_n_schal": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schal."
+  },
+  "t2_pl_schal": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schals!"
+  },
+  "t3_w_schaukel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schaukel!"
+  },
+  "t3_s_schaukel": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Schaukel."
+  },
+  "t2_w_schaukel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schaukel!"
+  },
+  "t2_n_schaukel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Schaukel."
+  },
+  "t2_pl_schaukel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schaukeln!"
+  },
+  "t3_w_schneemann": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schneemann!"
+  },
+  "t3_s_schneemann": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Schneemann."
+  },
+  "t2_w_schneemann": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schneemann!"
+  },
+  "t2_n_schneemann": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schneemann."
+  },
+  "t2_pl_schneemann": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schneemänner!"
+  },
+  "t3_w_schirm": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schirm!"
+  },
+  "t3_s_schirm": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Schirm."
+  },
+  "t2_w_schirm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schirm!"
+  },
+  "t2_n_schirm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Schirm."
+  },
+  "t2_pl_schirm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Schirme!"
+  },
+  "t3_w_roller": {
+   "t": 3,
+   "lang": "de",
+   "text": "Roller!"
+  },
+  "t3_s_roller": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Roller."
+  },
+  "t2_w_roller": {
+   "t": 2,
+   "lang": "de",
+   "text": "Roller!"
+  },
+  "t2_n_roller": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Roller."
+  },
+  "t2_pl_roller": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Roller!"
+  },
+  "t3_w_lolli": {
+   "t": 3,
+   "lang": "de",
+   "text": "Lolli!"
+  },
+  "t3_s_lolli": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Lolli."
+  },
+  "t2_w_lolli": {
+   "t": 2,
+   "lang": "de",
+   "text": "Lolli!"
+  },
+  "t2_n_lolli": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Lolli."
+  },
+  "t2_pl_lolli": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Lollis!"
+  },
+  "t3_w_leiter": {
+   "t": 3,
+   "lang": "de",
+   "text": "Leiter!"
+  },
+  "t3_s_leiter": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Leiter."
+  },
+  "t2_w_leiter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Leiter!"
+  },
+  "t2_n_leiter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Leiter."
+  },
+  "t2_pl_leiter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Leitern!"
+  },
+  "t3_w_koch": {
+   "t": 3,
+   "lang": "de",
+   "text": "Koch!"
+  },
+  "t3_s_koch": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Koch."
+  },
+  "t2_w_koch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Koch!"
+  },
+  "t2_n_koch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Koch."
+  },
+  "t2_pl_koch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Köche!"
+  },
+  "t3_w_becher": {
+   "t": 3,
+   "lang": "de",
+   "text": "Becher!"
+  },
+  "t3_s_becher": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Becher."
+  },
+  "t2_w_becher": {
+   "t": 2,
+   "lang": "de",
+   "text": "Becher!"
+  },
+  "t2_n_becher": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Becher."
+  },
+  "t2_pl_becher": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Becher!"
+  },
+  "t3_w_kirsche": {
+   "t": 3,
+   "lang": "de",
+   "text": "Kirsche!"
+  },
+  "t3_s_kirsche": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Kirsche."
+  },
+  "t2_w_kirsche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kirsche!"
+  },
+  "t2_n_kirsche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Kirsche."
+  },
+  "t2_pl_kirsche": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kirschen!"
+  },
+  "t3_w_koffer": {
+   "t": 3,
+   "lang": "de",
+   "text": "Koffer!"
+  },
+  "t3_s_koffer": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Koffer."
+  },
+  "t2_w_koffer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Koffer!"
+  },
+  "t2_n_koffer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Koffer."
+  },
+  "t2_pl_koffer": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Koffer!"
+  },
+  "t3_w_kamm": {
+   "t": 3,
+   "lang": "de",
+   "text": "Kamm!"
+  },
+  "t3_s_kamm": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Kamm."
+  },
+  "t2_w_kamm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kamm!"
+  },
+  "t2_n_kamm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Kamm."
+  },
+  "t2_pl_kamm": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kämme!"
+  },
+  "t3_w_kerze": {
+   "t": 3,
+   "lang": "de",
+   "text": "Kerze!"
+  },
+  "t3_s_kerze": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Kerze."
+  },
+  "t2_w_kerze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kerze!"
+  },
+  "t2_n_kerze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Kerze."
+  },
+  "t2_pl_kerze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Kerzen!"
+  },
+  "t3_w_glas": {
+   "t": 3,
+   "lang": "de",
+   "text": "Glas!"
+  },
+  "t3_s_glas": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Glas."
+  },
+  "t2_w_glas": {
+   "t": 2,
+   "lang": "de",
+   "text": "Glas!"
+  },
+  "t2_n_glas": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Glas."
+  },
+  "t2_pl_glas": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Gläser!"
+  },
+  "t3_w_geschenk": {
+   "t": 3,
+   "lang": "de",
+   "text": "Geschenk!"
+  },
+  "t3_s_geschenk": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Geschenk."
+  },
+  "t2_w_geschenk": {
+   "t": 2,
+   "lang": "de",
+   "text": "Geschenk!"
+  },
+  "t2_n_geschenk": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Geschenk."
+  },
+  "t2_pl_geschenk": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Geschenke!"
+  },
+  "t3_w_dino": {
+   "t": 3,
+   "lang": "de",
+   "text": "Dino!"
+  },
+  "t3_s_dino": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Dino."
+  },
+  "t2_w_dino": {
+   "t": 2,
+   "lang": "de",
+   "text": "Dino!"
+  },
+  "t2_n_dino": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Dino."
+  },
+  "t2_pl_dino": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Dinos!"
+  },
+  "t3_w_tiger": {
+   "t": 3,
+   "lang": "de",
+   "text": "Tiger!"
+  },
+  "t3_s_tiger": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Tiger."
+  },
+  "t2_w_tiger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tiger!"
+  },
+  "t2_n_tiger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Tiger."
+  },
+  "t2_pl_tiger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Tiger!"
+  },
+  "t3_w_telefon": {
+   "t": 3,
+   "lang": "de",
+   "text": "Telefon!"
+  },
+  "t3_s_telefon": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Telefon."
+  },
+  "t2_w_telefon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Telefon!"
+  },
+  "t2_n_telefon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Telefon."
+  },
+  "t2_pl_telefon": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Telefone!"
+  },
+  "t3_w_nest": {
+   "t": 3,
+   "lang": "de",
+   "text": "Nest!"
+  },
+  "t3_s_nest": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Nest."
+  },
+  "t2_w_nest": {
+   "t": 2,
+   "lang": "de",
+   "text": "Nest!"
+  },
+  "t2_n_nest": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Nest."
+  },
+  "t2_pl_nest": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Nester!"
+  },
+  "t3_w_muetze": {
+   "t": 3,
+   "lang": "de",
+   "text": "Mütze!"
+  },
+  "t3_s_muetze": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Mütze."
+  },
+  "t2_w_muetze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Mütze!"
+  },
+  "t2_n_muetze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Mütze."
+  },
+  "t2_pl_muetze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Mützen!"
+  },
+  "t3_w_pinguin": {
+   "t": 3,
+   "lang": "de",
+   "text": "Pinguin!"
+  },
+  "t3_s_pinguin": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Pinguin."
+  },
+  "t2_w_pinguin": {
+   "t": 2,
+   "lang": "de",
+   "text": "Pinguin!"
+  },
+  "t2_n_pinguin": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Pinguin."
+  },
+  "t2_pl_pinguin": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Pinguine!"
+  },
+  "t3_w_bagger": {
+   "t": 3,
+   "lang": "de",
+   "text": "Bagger!"
+  },
+  "t3_s_bagger": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Bagger."
+  },
+  "t2_w_bagger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Bagger!"
+  },
+  "t2_n_bagger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Bagger."
+  },
+  "t2_pl_bagger": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Bagger!"
+  },
+  "t3_w_brille": {
+   "t": 3,
+   "lang": "de",
+   "text": "Brille!"
+  },
+  "t3_s_brille": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Brille."
+  },
+  "t2_w_brille": {
+   "t": 2,
+   "lang": "de",
+   "text": "Brille!"
+  },
+  "t2_n_brille": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Brille."
+  },
+  "t2_pl_brille": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Brillen!"
+  },
+  "t3_w_jacke": {
+   "t": 3,
+   "lang": "de",
+   "text": "Jacke!"
+  },
+  "t3_s_jacke": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist eine Jacke."
+  },
+  "t2_w_jacke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jacke!"
+  },
+  "t2_n_jacke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist eine Jacke."
+  },
+  "t2_pl_jacke": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Jacken!"
+  },
+  "t3_w_stern": {
+   "t": 3,
+   "lang": "de",
+   "text": "Stern!"
+  },
+  "t3_s_stern": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das ist ein Stern."
+  },
+  "t2_w_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Stern!"
+  },
+  "t2_n_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist ein Stern."
+  },
+  "t2_pl_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Viele Sterne!"
+  },
+  "t2_s_fa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fah!",
+   "alts": [
+    "Fa!"
+   ],
+   "expect": "Fa"
+  },
+  "t2_s_fo": {
+   "t": 2,
+   "lang": "de",
+   "text": "Foh!",
+   "alts": [
+    "Fo!"
+   ],
+   "expect": "Fo"
+  },
+  "t2_s_fu": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fuh!",
+   "alts": [
+    "Fu!"
+   ],
+   "expect": "Fu"
+  },
+  "t2_s_wa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wah!",
+   "alts": [
+    "Wa!"
+   ],
+   "expect": "Wa"
+  },
+  "t2_s_ha": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hah!",
+   "alts": [
+    "Ha!"
+   ],
+   "expect": "Ha"
+  },
+  "t2_s_ra": {
+   "t": 2,
+   "lang": "de",
+   "text": "Rah!",
+   "alts": [
+    "Ra!"
+   ],
+   "expect": "Ra"
+  },
+  "t2_s_za": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zah!",
+   "alts": [
+    "Za!"
+   ],
+   "expect": "Za"
+  },
+  "t2_s_scho2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schoh!"
+  },
+  "t2_klatsch_f": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wenn du Fff hörst, klatsch auf die Hand!",
+   "say": "Wenn du {f} hörst, klatsch auf die Hand!",
+   "expect": "Wenn du hörst, klatsch auf die Hand!"
+  },
+  "t2_ru_klatsch_f": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Услышишь «ффф» — хлопни по ладошке!",
+   "say": "Услышишь {f} — хлопни по ладошке!",
+   "expect": "Услышишь — хлопни по ладошке!"
+  },
+  "t2_klatsch_s": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wenn du die Schlange hörst, Sss, klatsch auf die Hand!",
+   "say": "Wenn du die Schlange hörst, {s} klatsch auf die Hand!",
+   "expect": "Wenn du die Schlange hörst, klatsch auf die Hand!"
+  },
+  "t2_ru_klatsch_s": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Услышишь змейку «ссс» — хлопни по ладошке!",
+   "say": "Услышишь змейку {s} — хлопни по ладошке!",
+   "expect": "Услышишь змейку — хлопни по ладошке!"
+  },
+  "t2_klatsch_l": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wenn du Lah hörst, klatsch auf die Hand!"
+  },
+  "t2_ru_klatsch_l": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Услышишь «ла» — хлопни по ладошке!"
+  },
+  "t3_r_w": {
+   "t": 3,
+   "lang": "de",
+   "text": "Waa, woo, wuu, wii.",
+   "alts": [
+    "Wa, wo, wu, wi!"
+   ],
+   "expect": "Wa wo wu wi"
+  },
+  "t3_r_h": {
+   "t": 3,
+   "lang": "de",
+   "text": "Haa, hoo, huu, hii.",
+   "alts": [
+    "Ha, ho, hu, hi!"
+   ],
+   "expect": "Ha ho hu hi"
+  },
+  "t3_h_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir hauchen, wie auf einen kalten Spiegel: Haa, haa, haa!"
+  },
+  "t3_wind_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Heute machen wir Wind mit den Lippen. Hör gut zu und sag es nach."
+  },
+  "t3_r_lr": {
+   "t": 3,
+   "lang": "de",
+   "text": "Lah, rah, lah, rah.",
+   "expect": "La ra la ra"
+  },
+  "t3_r_ssch": {
+   "t": 3,
+   "lang": "de",
+   "text": "Saa, schaa, saa, schaa.",
+   "expect": "Sa scha sa scha"
+  },
+  "t3_r_zs": {
+   "t": 3,
+   "lang": "de",
+   "text": "Zaa, saa, zaa, saa.",
+   "expect": "Za sa za sa"
+  },
+  "t3_saetze_los": {
+   "t": 3,
+   "lang": "de",
+   "text": "Heute sagen wir kleine Sätze. Das kannst du schon!"
+  },
+  "t3_p_h1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Der Hase hüpft."
+  },
+  "t3_p_h2": {
+   "t": 3,
+   "lang": "de",
+   "text": "Der Hut ist hoch."
+  },
+  "t3_p_m1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Die Mama malt."
+  },
+  "t3_p_b1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Der Ball ist bunt."
+  },
+  "t3_p_n1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Die Nase ist nass."
+  },
+  "t3_p_ich1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ich bin Emily."
+  },
+  "t3_p_ich2": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ich mag Kuchen."
+  },
+  "t3_p_ich3": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ich sehe einen Stern."
+  },
+  "t3_lektion_fertig2": {
+   "t": 3,
+   "lang": "de",
+   "text": "Die ganze Lektion ist geschafft! Toll gemacht, Emily!"
+  },
+  "t2_quatsch_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ich sage dir, was auf dem Bild ist. Stimmt das? Dann tipp auf das grüne Gesicht. Ist es Quatsch? Dann tipp auf das lustige Gesicht."
+  },
+  "t2_quatsch2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Stimmt das? Oder ist das Quatsch?"
+  },
+  "t2_ru_quatsch": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Если я сказала правильно — нажми зелёное лицо. Если это ерунда — нажми смешную рожицу."
+  },
+  "t2_quatsch_lach": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hihi, das war Quatsch!"
+  },
+  "t2_quatsch_lach2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Haha, so ein Quatsch!"
+  },
+  "t2_quatsch_stimmt": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das stimmt!"
+  },
+  "t2_reim_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt reimen wir! Haus und Maus, das klingt am Ende gleich. Welches Bild reimt sich?"
+  },
+  "t2_reim2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hör genau hin: Welches Wort klingt fast gleich?"
+  },
+  "t2_ru_reim": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Какое слово звучит похоже на первое? Нажми на картинку."
+  },
+  "t2_reim_ja": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja, das reimt sich!"
+  },
+  "t2_anlaut_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt hören wir auf den Anfang vom Wort. Ich sage einen Laut, und du zeigst mir das Bild, das so anfängt."
+  },
+  "t2_anlaut2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hör auf den Anfang! Welches Wort fängt so an?"
+  },
+  "t2_ru_anlaut": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Послушай, как начинается слово. Какая картинка начинается на этот звук?"
+  },
+  "t2_anlaut_m": {
+   "t": 2,
+   "lang": "de",
+   "text": "Mmm, mmm! Welches Wort fängt so an?",
+   "expect": "Mmm, mmm! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Bah, bah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_p": {
+   "t": 2,
+   "lang": "de",
+   "text": "Pah, pah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_t": {
+   "t": 2,
+   "lang": "de",
+   "text": "Tah, tah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_k": {
+   "t": 2,
+   "lang": "de",
+   "text": "Kah, kah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_n": {
+   "t": 2,
+   "lang": "de",
+   "text": "Nah, nah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_l": {
+   "t": 2,
+   "lang": "de",
+   "text": "Lah, lah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_h": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hah, hah! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_r": {
+   "t": 2,
+   "lang": "de",
+   "text": "Raa, raa! Welches Wort fängt so an?"
+  },
+  "t2_anlaut_f": {
+   "t": 2,
+   "lang": "de",
+   "text": "Fff! Welches Wort fängt so an?",
+   "say": "Hör zu: {f} Welches Wort fängt so an?",
+   "expect": "Hör zu: Welches Wort fängt so an?"
+  },
+  "t2_anlaut_s": {
+   "t": 2,
+   "lang": "de",
+   "text": "Sss! Welches Wort fängt so an?",
+   "say": "Hör zu: {s} Welches Wort fängt so an?",
+   "expect": "Hör zu: Welches Wort fängt so an?"
+  },
+  "t2_anlaut_sch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schhh! Welches Wort fängt so an?",
+   "say": "Hör zu: {sch} Welches Wort fängt so an?",
+   "expect": "Hör zu: Welches Wort fängt so an?"
+  },
+  "t2_wo_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball? Schau genau hin und tipp auf das richtige Bild."
+  },
+  "t2_wo_auf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball auf der Kiste?"
+  },
+  "t2_wo2_auf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist auf der Kiste."
+  },
+  "t2_ru_wo_auf": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч на ящике."
+  },
+  "t2_won_auf": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist auf der Kiste."
+  },
+  "t2_wo_unter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball unter dem Tisch?"
+  },
+  "t2_wo2_unter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist unter dem Tisch."
+  },
+  "t2_ru_wo_unter": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч под столом."
+  },
+  "t2_won_unter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist unter dem Tisch."
+  },
+  "t2_wo_in": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball in der Kiste?"
+  },
+  "t2_wo2_in": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist in der Kiste."
+  },
+  "t2_ru_wo_in": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч в ящике."
+  },
+  "t2_won_in": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist in der Kiste."
+  },
+  "t2_wo_neben": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball neben der Kiste?"
+  },
+  "t2_wo2_neben": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist neben der Kiste."
+  },
+  "t2_ru_wo_neben": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч рядом с ящиком."
+  },
+  "t2_won_neben": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist neben der Kiste."
+  },
+  "t2_wo_hinter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball hinter der Kiste?"
+  },
+  "t2_wo2_hinter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist hinter der Kiste."
+  },
+  "t2_ru_wo_hinter": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч за ящиком."
+  },
+  "t2_won_hinter": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist hinter der Kiste."
+  },
+  "t2_wo_vor": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist der Ball vor der Kiste?"
+  },
+  "t2_wo2_vor": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir: Der Ball ist vor der Kiste."
+  },
+  "t2_ru_wo_vor": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи, где мяч перед ящиком."
+  },
+  "t2_won_vor": {
+   "t": 2,
+   "lang": "de",
+   "text": "Genau! Der Ball ist vor der Kiste."
+  },
+  "t2_zahl_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt zählen wir! Ich sage eine Zahl, und du zeigst mir das richtige Bild."
+  },
+  "t2_zahl2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zähl mit dem Finger! Welches Bild passt?"
+  },
+  "t2_zahl_apfel_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist ein Apfel?"
+  },
+  "t2_zahl_apfel_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind zwei Äpfel?"
+  },
+  "t2_zahl_apfel_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind drei Äpfel?"
+  },
+  "t2_zahl_apfel_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind vier Äpfel?"
+  },
+  "t2_zahl_apfel_5": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind fünf Äpfel?"
+  },
+  "t2_zahl_ball_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist ein Ball?"
+  },
+  "t2_zahl_ball_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind zwei Bälle?"
+  },
+  "t2_zahl_ball_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind drei Bälle?"
+  },
+  "t2_zahl_ball_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind vier Bälle?"
+  },
+  "t2_zahl_ball_5": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind fünf Bälle?"
+  },
+  "t2_zahl_stern_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo ist ein Stern?"
+  },
+  "t2_zahl_stern_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind zwei Sterne?"
+  },
+  "t2_zahl_stern_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind drei Sterne?"
+  },
+  "t2_zahl_stern_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind vier Sterne?"
+  },
+  "t2_zahl_stern_5": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo sind fünf Sterne?"
+  },
+  "t2_ru_zahl_1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи картинку, где только одна штучка."
+  },
+  "t2_ru_zahl_2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Посчитай пальчиком. Покажи, где две."
+  },
+  "t2_ru_zahl_3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Посчитай пальчиком. Покажи, где три."
+  },
+  "t2_ru_zahl_4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Посчитай пальчиком. Покажи, где четыре."
+  },
+  "t2_ru_zahl_5": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Посчитай пальчиком. Покажи, где пять."
+  },
+  "t2_farbe_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schau mal, so viele bunte Ballons! Ich sage eine Farbe, und du tippst auf den Ballon."
+  },
+  "t2_farbe_rot": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den roten Ballon!"
+  },
+  "t2_farbe2_rot": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist rot?"
+  },
+  "t2_ru_farbe_rot": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи красный шарик."
+  },
+  "t2_farbe_blau": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den blauen Ballon!"
+  },
+  "t2_farbe2_blau": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist blau?"
+  },
+  "t2_ru_farbe_blau": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи синий шарик."
+  },
+  "t2_farbe_gelb": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den gelben Ballon!"
+  },
+  "t2_farbe2_gelb": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist gelb?"
+  },
+  "t2_ru_farbe_gelb": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи жёлтый шарик."
+  },
+  "t2_farbe_gruen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den grünen Ballon!"
+  },
+  "t2_farbe2_gruen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist grün?"
+  },
+  "t2_ru_farbe_gruen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи зелёный шарик."
+  },
+  "t2_farbe_lila": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den lila Ballon!"
+  },
+  "t2_farbe2_lila": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist lila?"
+  },
+  "t2_ru_farbe_lila": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи фиолетовый шарик."
+  },
+  "t2_farbe_orange": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den orangen Ballon!"
+  },
+  "t2_farbe2_orange": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist orange?"
+  },
+  "t2_ru_farbe_orange": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи оранжевый шарик."
+  },
+  "t2_farbe_rosa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zeig mir den rosa Ballon!"
+  },
+  "t2_farbe2_rosa": {
+   "t": 2,
+   "lang": "de",
+   "text": "Welcher Ballon ist rosa?"
+  },
+  "t2_ru_farbe_rosa": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Покажи розовый шарик."
+  },
+  "t2_passt_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Vier Bilder. Drei gehören zusammen, eins passt nicht dazu. Welches passt nicht?"
+  },
+  "t2_passt2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schau genau: Welches Bild ist anders als die anderen?"
+  },
+  "t2_ru_passt": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Три картинки подходят друг к другу, а одна лишняя. Нажми на лишнюю."
+  },
+  "t2_passt_tiere": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das sind alles Tiere."
+  },
+  "t2_passt_essen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das kann man alles essen."
+  },
+  "t2_passt_kleidung": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das kann man alles anziehen."
+  },
+  "t2_passt_sachen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Damit kann man fahren."
+  },
+  "t2_verb_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Schau, was machen die Kinder? Ich frage, und du zeigst mir das Bild."
+  },
+  "t2_verb_schlafen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer schläft?"
+  },
+  "t2_verb2_schlafen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind schläft. Wo ist das?"
+  },
+  "t2_ru_verb_schlafen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто спит? Покажи."
+  },
+  "t2_verbn_schlafen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind schläft."
+  },
+  "t2_verb_essen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer isst?"
+  },
+  "t2_verb2_essen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind isst. Wo ist das?"
+  },
+  "t2_ru_verb_essen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто ест? Покажи."
+  },
+  "t2_verbn_essen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind isst."
+  },
+  "t2_verb_trinken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer trinkt?"
+  },
+  "t2_verb2_trinken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind trinkt. Wo ist das?"
+  },
+  "t2_ru_verb_trinken": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто пьёт? Покажи."
+  },
+  "t2_verbn_trinken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind trinkt."
+  },
+  "t2_verb_lachen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer lacht?"
+  },
+  "t2_verb2_lachen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind lacht. Wo ist das?"
+  },
+  "t2_ru_verb_lachen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто смеётся? Покажи."
+  },
+  "t2_verbn_lachen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind lacht."
+  },
+  "t2_verb_weinen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer weint?"
+  },
+  "t2_verb2_weinen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind weint. Wo ist das?"
+  },
+  "t2_ru_verb_weinen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто плачет? Покажи."
+  },
+  "t2_verbn_weinen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind weint."
+  },
+  "t2_verb_springen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer springt?"
+  },
+  "t2_verb2_springen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind springt. Wo ist das?"
+  },
+  "t2_ru_verb_springen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто прыгает? Покажи."
+  },
+  "t2_verbn_springen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind springt."
+  },
+  "t2_verb_laufen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer läuft?"
+  },
+  "t2_verb2_laufen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind läuft. Wo ist das?"
+  },
+  "t2_ru_verb_laufen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто бежит? Покажи."
+  },
+  "t2_verbn_laufen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind läuft."
+  },
+  "t2_verb_winken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer winkt?"
+  },
+  "t2_verb2_winken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind winkt. Wo ist das?"
+  },
+  "t2_ru_verb_winken": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто машет рукой? Покажи."
+  },
+  "t2_verbn_winken": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind winkt."
+  },
+  "t2_verb_malen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer malt?"
+  },
+  "t2_verb2_malen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind malt. Wo ist das?"
+  },
+  "t2_ru_verb_malen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто рисует? Покажи."
+  },
+  "t2_verbn_malen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind malt."
+  },
+  "t2_verb_singen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer singt?"
+  },
+  "t2_verb2_singen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Kind singt. Wo ist das?"
+  },
+  "t2_ru_verb_singen": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто поёт? Покажи."
+  },
+  "t2_verbn_singen": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ja! Das Kind singt."
+  },
+  "t2_mz_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Hier ist eins, und hier sind viele. Hör gut zu: Was sage ich?"
+  },
+  "t2_mz2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eins oder viele? Hör noch mal."
+  },
+  "t2_ru_mz": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Один или много? Послушай и нажми на картинку."
+  },
+  "t2_ein_hase": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Hase."
+  },
+  "t2_ein_ball": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Ball."
+  },
+  "t2_ein_apfel": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Apfel."
+  },
+  "t2_ein_blume": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Blume."
+  },
+  "t2_ein_fisch": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Fisch."
+  },
+  "t2_ein_katze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Katze."
+  },
+  "t2_ein_schuh": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Schuh."
+  },
+  "t2_ein_stern": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Stern."
+  },
+  "t2_ein_auto": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Auto."
+  },
+  "t2_ein_ente": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Ente."
+  },
+  "t2_ein_kerze": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Kerze."
+  },
+  "t2_ein_banane": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Banane."
+  },
+  "t2_ein_maus": {
+   "t": 2,
+   "lang": "de",
+   "text": "Eine Maus."
+  },
+  "t2_ein_keks": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ein Keks."
+  },
+  "t3_fehlt_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schau dir die Bilder gut an! Gleich versteckt sich eins."
+  },
+  "t3_fehlt_augen": {
+   "t": 3,
+   "lang": "de",
+   "text": "Augen zu! Simsalabim!"
+  },
+  "t3_fehlt_frage": {
+   "t": 3,
+   "lang": "de",
+   "text": "Augen auf! Was fehlt?"
+  },
+  "t3_fehlt_frage2": {
+   "t": 3,
+   "lang": "de",
+   "text": "Welches Bild ist weg? Sag es mir!"
+  },
+  "t3_ru_fehlt": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Какая картинка спряталась? Скажи!"
+  },
+  "t3_fehlt_da": {
+   "t": 3,
+   "lang": "de",
+   "text": "Da ist es wieder!"
+  },
+  "t3_sticker1": {
+   "t": 3,
+   "lang": "de",
+   "text": "Ein neuer Sticker für dich!"
+  },
+  "t3_sticker2": {
+   "t": 3,
+   "lang": "de",
+   "text": "Schau mal, ein Sticker für dein Album!"
+  },
+  "t3_sticker3": {
+   "t": 3,
+   "lang": "de",
+   "text": "Oh, ein neuer Sticker! Toll!"
+  },
+  "t3_sticker_gold": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wow, ein goldener Sticker!"
+  },
+  "t2_story_intro": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ich erzähle dir eine kleine Geschichte. Hör gut zu!"
+  },
+  "t2_story_los": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt kommt eine Geschichte!"
+  },
+  "t2_story_los2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Noch eine Geschichte für dich. Hör zu!"
+  },
+  "t2_story_ende": {
+   "t": 2,
+   "lang": "de",
+   "text": "Und das ist das Ende."
+  },
+  "t2_story_ende2": {
+   "t": 2,
+   "lang": "de",
+   "text": "So endet die Geschichte."
+  },
+  "t2_story_ende3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Ende! Das war schön."
+  },
+  "t2_story_frage": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt frage ich dich etwas. Tipp auf das richtige Bild!"
+  },
+  "t2_st_schaf_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das ist das Schaf. Das Schaf geht spazieren."
+  },
+  "t2_st_schaf_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Oh! Da liegt ein Schuh. Ein roter Schuh!"
+  },
+  "t2_st_schaf_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Das Schaf nimmt den Schuh und läuft zum Schiff."
+  },
+  "t2_st_schaf_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Im Schiff sitzt das Schwein. Das Schwein ruft: Mein Schuh! Danke, liebes Schaf!"
+  },
+  "t2_st_schaf_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was findet das Schaf?"
+  },
+  "t2_st_schaf_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was liegt da im Gras?"
+  },
+  "t2_ru_st_schaf_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что нашла овечка? Покажи."
+  },
+  "t2_st_schaf_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sitzt im Schiff?"
+  },
+  "t2_st_schaf_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer wartet im Schiff auf das Schaf?"
+  },
+  "t2_ru_st_schaf_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто сидит на кораблике?"
+  },
+  "t2_st_schaf_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wohin läuft das Schaf?"
+  },
+  "t2_st_schaf_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo läuft das Schaf mit dem Schuh hin?"
+  },
+  "t2_ru_st_schaf_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Куда побежала овечка?"
+  },
+  "t2_st_schaf_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer findet den Schuh?"
+  },
+  "t2_st_schaf_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer geht spazieren und findet den Schuh?"
+  },
+  "t2_ru_st_schaf_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто нашёл ботинок?"
+  },
+  "t2_st_sonne_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Sonne scheint. Es ist heiß."
+  },
+  "t2_st_sonne_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Maus kommt aus dem Haus. Puh, ist das heiß!"
+  },
+  "t2_st_sonne_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Maus trinkt Saft und isst ein Eis. Mmm, lecker!"
+  },
+  "t2_st_sonne_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Jetzt ist die Maus froh. Sie tanzt in der Sonne."
+  },
+  "t2_st_sonne_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was isst die Maus?"
+  },
+  "t2_st_sonne_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was schmeckt der Maus so gut?"
+  },
+  "t2_ru_st_sonne_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что съела мышка?"
+  },
+  "t2_st_sonne_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was trinkt die Maus?"
+  },
+  "t2_st_sonne_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat die Maus im Glas?"
+  },
+  "t2_ru_st_sonne_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что пьёт мышка?"
+  },
+  "t2_st_sonne_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer kommt aus dem Haus?"
+  },
+  "t2_st_sonne_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer wohnt in dem Haus?"
+  },
+  "t2_ru_st_sonne_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто вышел из домика?"
+  },
+  "t2_st_sonne_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was scheint am Himmel?"
+  },
+  "t2_st_sonne_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was macht es so heiß?"
+  },
+  "t2_ru_st_sonne_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что светит на небе?"
+  },
+  "t2_st_kuh_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Kuh hat heute Geburtstag."
+  },
+  "t2_st_kuh_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Katze kommt. Sie bringt einen Kuchen."
+  },
+  "t2_st_kuh_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Hund kommt auch. Er bringt einen Keks."
+  },
+  "t2_st_kuh_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Alle essen Kuchen und Kekse. Alles Gute, liebe Kuh!"
+  },
+  "t2_st_kuh_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer hat Geburtstag?"
+  },
+  "t2_st_kuh_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer feiert heute?"
+  },
+  "t2_ru_st_kuh_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "У кого день рождения?"
+  },
+  "t2_st_kuh_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was bringt die Katze?"
+  },
+  "t2_st_kuh_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat die Katze für die Kuh?"
+  },
+  "t2_ru_st_kuh_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что принесла кошка?"
+  },
+  "t2_st_kuh_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer bringt den Keks?"
+  },
+  "t2_st_kuh_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer kommt mit dem Keks?"
+  },
+  "t2_ru_st_kuh_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто принёс печенье?"
+  },
+  "t2_st_kuh_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was bringt der Hund?"
+  },
+  "t2_st_kuh_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat der Hund für die Kuh?"
+  },
+  "t2_ru_st_kuh_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что принёс пёсик?"
+  },
+  "t2_st_loewe_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Es ist Abend. Die Lampe leuchtet."
+  },
+  "t2_st_loewe_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Löwe sitzt am Tisch. Er hat großen Hunger."
+  },
+  "t2_st_loewe_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Auf dem Teller sind Nudeln. Der Löwe nimmt den Löffel."
+  },
+  "t2_st_loewe_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Lecker! Der Teller ist leer. Der Löwe ist satt und lacht."
+  },
+  "t2_st_loewe_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer hat Hunger?"
+  },
+  "t2_st_loewe_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sitzt am Tisch?"
+  },
+  "t2_ru_st_loewe_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто хочет кушать?"
+  },
+  "t2_st_loewe_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was isst der Löwe?"
+  },
+  "t2_st_loewe_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was ist auf dem Teller?"
+  },
+  "t2_ru_st_loewe_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что ест лев?"
+  },
+  "t2_st_loewe_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was nimmt der Löwe?"
+  },
+  "t2_st_loewe_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Womit isst der Löwe?"
+  },
+  "t2_ru_st_loewe_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Чем ест лев?"
+  },
+  "t2_st_loewe_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was leuchtet am Abend?"
+  },
+  "t2_st_loewe_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was macht das Licht im Zimmer?"
+  },
+  "t2_ru_st_loewe_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что светит вечером в комнате?"
+  },
+  "t2_st_frosch_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Frosch sitzt am Wasser. Da kommt eine Wolke."
+  },
+  "t2_st_frosch_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Es regnet! Der Frosch freut sich. Quak, quak!"
+  },
+  "t2_st_frosch_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Im Wasser schwimmt ein Fisch. Und da kommt ein großer Wal!"
+  },
+  "t2_st_frosch_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Frosch springt auf den Wal. Zusammen schwimmen sie weit weg."
+  },
+  "t2_st_frosch_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sitzt am Wasser?"
+  },
+  "t2_st_frosch_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer freut sich über den Regen?"
+  },
+  "t2_ru_st_frosch_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто сидит у воды?"
+  },
+  "t2_st_frosch_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was kommt am Himmel?"
+  },
+  "t2_st_frosch_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Woher kommt der Regen?"
+  },
+  "t2_ru_st_frosch_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что появилось на небе?"
+  },
+  "t2_st_frosch_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Auf wen springt der Frosch?"
+  },
+  "t2_st_frosch_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Mit wem schwimmt der Frosch weg?"
+  },
+  "t2_ru_st_frosch_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "На кого прыгнула лягушка?"
+  },
+  "t2_st_frosch_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer sagt Quak?"
+  },
+  "t2_st_frosch_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer macht quak, quak?"
+  },
+  "t2_ru_st_frosch_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто говорит «ква»?"
+  },
+  "t2_st_rakete_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Der Bär hat eine Rakete. Die Rakete ist groß."
+  },
+  "t2_st_rakete_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Drei, zwei, eins, los! Die Rakete fliegt hoch."
+  },
+  "t2_st_rakete_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die Rakete landet auf dem Mond. Der Bär steigt aus."
+  },
+  "t2_st_rakete_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Auf dem Mond findet der Bär einen Ring. Der Ring glitzert!"
+  },
+  "t2_st_rakete_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer fliegt mit der Rakete?"
+  },
+  "t2_st_rakete_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wem gehört die Rakete?"
+  },
+  "t2_ru_st_rakete_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто летит на ракете?"
+  },
+  "t2_st_rakete_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wohin fliegt die Rakete?"
+  },
+  "t2_st_rakete_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wo landet die Rakete?"
+  },
+  "t2_ru_st_rakete_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Куда летит ракета?"
+  },
+  "t2_st_rakete_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was findet der Bär?"
+  },
+  "t2_st_rakete_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was glitzert auf dem Mond?"
+  },
+  "t2_ru_st_rakete_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что нашёл мишка?"
+  },
+  "t2_st_rakete_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Womit fliegt der Bär?"
+  },
+  "t2_st_rakete_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was fliegt hoch in den Himmel?"
+  },
+  "t2_ru_st_rakete_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "На чём летит мишка?"
+  },
+  "t2_st_mama_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Es ist Nacht. Der Mond scheint."
+  },
+  "t2_st_mama_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die kleine Maus ist allein. Sie ruft: Mama! Mama!"
+  },
+  "t2_st_mama_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Die kleine Maus fragt die Kuh: Wo ist meine Mama?"
+  },
+  "t2_st_mama_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da kommt Mama Maus! Sie bringt warme Milch. Gute Nacht, kleine Maus!"
+  },
+  "t2_st_mama_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer ruft Mama?"
+  },
+  "t2_st_mama_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wer ist allein und sucht Mama?"
+  },
+  "t2_ru_st_mama_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кто зовёт маму?"
+  },
+  "t2_st_mama_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wen fragt die kleine Maus?"
+  },
+  "t2_st_mama_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Mit wem spricht die kleine Maus?"
+  },
+  "t2_ru_st_mama_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Кого спросил мышонок?"
+  },
+  "t2_st_mama_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was bringt Mama Maus?"
+  },
+  "t2_st_mama_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was trinkt die kleine Maus?"
+  },
+  "t2_ru_st_mama_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что принесла мама?"
+  },
+  "t2_st_mama_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was scheint in der Nacht?"
+  },
+  "t2_st_mama_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was leuchtet in der Nacht am Himmel?"
+  },
+  "t2_ru_st_mama_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что светит ночью?"
+  },
+  "t2_st_teddy_1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Teddy packt seine Tasche. Er fährt heute zu Oma."
+  },
+  "t2_st_teddy_2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Teddy fährt mit dem Bus. Brumm, brumm, macht der Bus."
+  },
+  "t2_st_teddy_3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Da ist Omas Haus. Teddy klopft an die Tür: Tock, tock, tock!"
+  },
+  "t2_st_teddy_4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Oma macht die Tür auf. Auf dem Tisch steht ein Kuchen für Teddy!"
+  },
+  "t2_st_teddy_q1": {
+   "t": 2,
+   "lang": "de",
+   "text": "Zu wem fährt Teddy?"
+  },
+  "t2_st_teddy_q1b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Wen besucht Teddy?"
+  },
+  "t2_ru_st_teddy_q1": {
+   "t": 2,
+   "lang": "ru",
+   "text": "К кому едет Тедди?"
+  },
+  "t2_st_teddy_q2": {
+   "t": 2,
+   "lang": "de",
+   "text": "Womit fährt Teddy?"
+  },
+  "t2_st_teddy_q2b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was macht brumm, brumm?"
+  },
+  "t2_ru_st_teddy_q2": {
+   "t": 2,
+   "lang": "ru",
+   "text": "На чём едет Тедди?"
+  },
+  "t2_st_teddy_q3": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was packt Teddy?"
+  },
+  "t2_st_teddy_q3b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was nimmt Teddy mit?"
+  },
+  "t2_ru_st_teddy_q3": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что собрал Тедди?"
+  },
+  "t2_st_teddy_q4": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was steht auf dem Tisch?"
+  },
+  "t2_st_teddy_q4b": {
+   "t": 2,
+   "lang": "de",
+   "text": "Was hat Oma für Teddy?"
+  },
+  "t2_ru_st_teddy_q4": {
+   "t": 2,
+   "lang": "ru",
+   "text": "Что стоит на столе?"
+  },
+  "t1_feder_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Schau, eine Feder! Puste lange und ruhig, dann fliegt sie hoch bis zur Wolke."
+  },
+  "t1_feder2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Weiter pusten, die Feder soll oben bleiben!"
+  },
+  "t1_ru_feder": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Дуй долго и ровно, чтобы пёрышко взлетело к облачку!"
+  },
+  "t1_schmetterling_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Der Schmetterling will zu den Blumen. Einmal pusten, und er fliegt zur nächsten Blume."
+  },
+  "t1_schmetterling2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Luft holen, und noch eine Blume!"
+  },
+  "t1_ru_schmetterling": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Вдохни носом и подуй — бабочка перелетит на следующий цветок!"
+  },
+  "t1_drachen_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Wir lassen den Drachen steigen! Puste kräftig, dann fliegt er ganz hoch."
+  },
+  "t1_drachen2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Mehr Wind für den Drachen!"
+  },
+  "t1_ru_drachen": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Подуй сильно-сильно, как ветер, — и змей взлетит в небо!"
+  },
+  "t1_lagerfeuer_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Das Feuer ist noch ganz klein. Puste sanft und lange, dann wird es groß und warm."
+  },
+  "t1_lagerfeuer2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Sanft weiterpusten, das Feuer wächst!"
+  },
+  "t1_ru_lagerfeuer": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Дуй на костёр мягко и долго, чтобы огонь разгорелся!"
+  },
+  "t1_lagerfeuer_ende": {
+   "t": 1,
+   "lang": "de",
+   "text": "Mmm, jetzt ist es schön warm!"
+  },
+  "t1_papierflieger_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Ein Papierflieger! Puste lange, dann fliegt er über alle Häuser."
+  },
+  "t1_papierflieger2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Puste, der Flieger will noch weiter!"
+  },
+  "t1_ru_papierflieger": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Дуй долго-долго, чтобы самолётик пролетел над домиками!"
+  },
+  "t1_watte_intro": {
+   "t": 1,
+   "lang": "de",
+   "text": "Auf dem Tisch liegen Wattebällchen. Puste kurz und kräftig: Pf! Pf! Dann fallen sie in den Korb."
+  },
+  "t1_watte2": {
+   "t": 1,
+   "lang": "de",
+   "text": "Kurz und kräftig: das nächste Bällchen!"
+  },
+  "t1_ru_watte": {
+   "t": 1,
+   "lang": "ru",
+   "text": "Дуй коротко и сильно: пф! пф! — сдуй все ватные шарики в корзинку!"
+  },
+  "t3_g_eis_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir machen ein riesiges Eis! Für jedes Wort gibt es eine Kugel."
+  },
+  "t3_g_eis_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и на мороженом появится ещё один шарик!"
+  },
+  "t3_g_eis_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "Was für ein großes Eis! Lecker!"
+  },
+  "t3_g_pizza_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir backen eine Pizza! Jedes Wort legt etwas Leckeres darauf."
+  },
+  "t3_g_pizza_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и на пицце появится начинка!"
+  },
+  "t3_g_pizza_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "Die Pizza ist fertig! Guten Appetit!"
+  },
+  "t3_g_regenbogen_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir malen einen Regenbogen! Jedes Wort ist eine neue Farbe."
+  },
+  "t3_g_regenbogen_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и у радуги появится новый цвет!"
+  },
+  "t3_g_regenbogen_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "Oh, wie bunt! Der Regenbogen ist fertig!"
+  },
+  "t3_g_aquarium_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Das Aquarium ist noch leer. Für jedes Wort schwimmt ein Fisch herein."
+  },
+  "t3_g_aquarium_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и в аквариум приплывёт рыбка!"
+  },
+  "t3_g_aquarium_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "So viele Fische! Blubb, blubb!"
+  },
+  "t3_g_kette_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir basteln eine Kette! Jedes Wort ist eine Perle."
+  },
+  "t3_g_kette_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и на нитке появится бусинка!"
+  },
+  "t3_g_kette_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "Die Kette ist fertig! Der Bär freut sich."
+  },
+  "t3_g_burg_intro": {
+   "t": 3,
+   "lang": "de",
+   "text": "Wir bauen eine Sandburg! Mit jedem Wort wird sie größer."
+  },
+  "t3_g_burg_ru": {
+   "t": 3,
+   "lang": "ru",
+   "text": "Скажи слово — и замок из песка станет больше!"
+  },
+  "t3_g_burg_ende": {
+   "t": 3,
+   "lang": "de",
+   "text": "Was für eine tolle Burg! Hurra!"
   }
  }
 }

@@ -7,7 +7,9 @@
   const DEF = {v: 2, settings: {minutes: 15, eggTarget: 2, rewardName: 'Kinder Überraschung', rewardImg: null, breathSens: 1}, egg: {filled: 0, earned: 0},
     prog: {lesson: 1, cycle: 0, done: [false, false, false, false, false], k: 0, kind: 'general', snd: null},
     /* программа по звукам: list — трудные звуки (родитель), st[код] = {stage, log: [{stage, date}]}, next — чей черёд */
-    snd: {list: [], st: {}, next: 0}, sessions: []};
+    snd: {list: [], st: {}, next: 0},
+    /* альбом наклеек: got — имена картинок по порядку получения (повторы — «золотые»), seen — сколько уже показано в альбоме */
+    album: {got: [], seen: 0}, sessions: []};
   const P = SA.P = {
     load(){
       let d = null; try { d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
@@ -16,6 +18,7 @@
       d.egg = Object.assign({}, DEF.egg, d.egg || {});
       d.prog = Object.assign({}, structuredClone(DEF.prog), d.prog || {});
       d.snd = Object.assign({}, structuredClone(DEF.snd), d.snd || {});
+      d.album = Object.assign({}, structuredClone(DEF.album), d.album || {}); if (!Array.isArray(d.album.got)) d.album.got = [];
       return d;
     },
     save(d){ try { localStorage.setItem(KEY, JSON.stringify(d)); return true; } catch(e){ return false; } },
@@ -106,7 +109,16 @@
       const stageUp = up ? P.sndEval(up) : null;
       return {full, filled: d.egg.filled, target: d.settings.eggTarget, stageUp};
     },
-    emptyEgg(){ const d = P.load(); d.egg.filled = 0; P.save(d); }
+    emptyEgg(){ const d = P.load(); d.egg.filled = 0; P.save(d); },
+    /* наклейка за станцию: случайная ещё не полученная из набора pool; все собраны — случайный повтор («золотая») */
+    albumAdd(pool){
+      const d = P.load(), got = d.album.got, fresh = pool.filter(n => !got.includes(n));
+      if (!pool.length) return null;
+      const name = fresh.length ? SA.pick(fresh) : SA.pick(pool);
+      got.push(name); P.save(d);
+      return {name, gold: !fresh.length, count: got.length};
+    },
+    albumSeen(){ const d = P.load(); if (d.album.seen !== d.album.got.length){ d.album.seen = d.album.got.length; P.save(d); } }
   };
   /* Записи попыток Эмили — только на этом устройстве (IndexedDB), чтобы родитель мог послушать и отметить потом.
      Хранятся последние 120; ключ — «номер запуска:номер задания». */

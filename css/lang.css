@@ -1,0 +1,17 @@
+/* языковые задания (js/tasks2.js) */
+/* большая картинка сверху, под ней ряд ответов */
+.lgtop{position:absolute;left:50%;top:3%;transform:translateX(-50%);width:auto;height:38%;max-width:none;aspect-ratio:1;padding:2.5%;flex:none}
+.lgtop.pop{animation:lgpop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes lgpop{from{transform:translateX(-50%) scale(.4);opacity:0}to{transform:translateX(-50%) scale(1);opacity:1}}
+/* четыре картинки 2×2 («что лишнее») */
+.cards.g4{flex-wrap:wrap;align-content:center;gap:5% 6%;top:4%;bottom:4%}
+.cards.g4 .card{flex:0 0 auto;width:auto;height:46%;max-width:44%;padding:3%}
+/* «Was fehlt?»: занавес и пустое место */
+.lgveil{position:absolute;inset:0;z-index:6;background:linear-gradient(160deg,#7b5ad6,#b06cff);display:flex;align-items:center;justify-content:space-around;border-radius:18px;animation:lgveil .35s ease-out;transition:transform .45s ease-in}
+.lgveil.off{transform:translateY(-105%)}
+.lgveil i{font-style:normal;color:#ffe066;font-size:min(12vw,18vh);animation:lgtw 1s ease-in-out infinite alternate}
+.lgveil i:nth-child(2n){animation-delay:.3s;font-size:min(8vw,12vh)}
+@keyframes lgveil{from{transform:translateY(-105%)}to{transform:none}}
+@keyframes lgtw{from{transform:scale(.8) rotate(-10deg);opacity:.7}to{transform:scale(1.1) rotate(10deg);opacity:1}}
+.card.lghole{background:#efe6fa;box-shadow:inset 0 0 0 5px #d9c8ef}
+.lgq{width:100%;height:100%;display:grid;place-items:center;font-size:min(11vw,22vh);font-weight:700;color:#b9a3da}

@@ -67,6 +67,7 @@
       try {
         /* звезда за станцию; после 3-й — танцпауза */
         A.sfx.fanfare(); T.body(3, 'praise'); SA.starEl(SA.$('#board'));
+        if (SA.Album) await SA.Album.award(SA.$('#board'));      /* наклейка в альбом (js/album.js) */
         if (i === 2) await X.dance(3, 20);
         else await A.sayOne(['t3_station_fertig', 't3_station_fertig2', 't3_station_fertig3']);
         const now = P.prog();

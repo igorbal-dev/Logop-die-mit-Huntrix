@@ -1,0 +1,815 @@
+{
+"_comment": "Слова программы: w — слово, a — артикль во фразе «Das ist …» (пусто — без артикля), d — определённый артикль, pl — множественное число (null — не используется). Из этого файла tools/words.py делает js/words.js и реплики t3_w_/t3_s_/t2_w_/t2_n_/t2_pl_.",
+"words": {
+"auto": {
+"w": "Auto",
+"a": "ein",
+"d": "das",
+"pl": "Autos"
+},
+"ei": {
+"w": "Ei",
+"a": "ein",
+"d": "das",
+"pl": "Eier"
+},
+"ball": {
+"w": "Ball",
+"a": "ein",
+"d": "der",
+"pl": "Bälle"
+},
+"baum": {
+"w": "Baum",
+"a": "ein",
+"d": "der",
+"pl": "Bäume"
+},
+"oma": {
+"w": "Oma",
+"a": "die",
+"d": "die",
+"pl": null
+},
+"puppe": {
+"w": "Puppe",
+"a": "eine",
+"d": "die",
+"pl": "Puppen"
+},
+"mama": {
+"w": "Mama",
+"a": "die",
+"d": "die",
+"pl": null
+},
+"papa": {
+"w": "Papa",
+"a": "der",
+"d": "der",
+"pl": null
+},
+"maus": {
+"w": "Maus",
+"a": "eine",
+"d": "die",
+"pl": "Mäuse"
+},
+"mond": {
+"w": "Mond",
+"a": "der",
+"d": "der",
+"pl": null
+},
+"banane": {
+"w": "Banane",
+"a": "eine",
+"d": "die",
+"pl": "Bananen"
+},
+"tuer": {
+"w": "Tür",
+"a": "eine",
+"d": "die",
+"pl": "Türen"
+},
+"teddy": {
+"w": "Teddy",
+"a": "ein",
+"d": "der",
+"pl": "Teddys"
+},
+"nase": {
+"w": "Nase",
+"a": "eine",
+"d": "die",
+"pl": "Nasen"
+},
+"nudel": {
+"w": "Nudel",
+"a": "eine",
+"d": "die",
+"pl": "Nudeln"
+},
+"loeffel": {
+"w": "Löffel",
+"a": "ein",
+"d": "der",
+"pl": "Löffel"
+},
+"lampe": {
+"w": "Lampe",
+"a": "eine",
+"d": "die",
+"pl": "Lampen"
+},
+"kuh": {
+"w": "Kuh",
+"a": "eine",
+"d": "die",
+"pl": "Kühe"
+},
+"katze": {
+"w": "Katze",
+"a": "eine",
+"d": "die",
+"pl": "Katzen"
+},
+"keks": {
+"w": "Keks",
+"a": "ein",
+"d": "der",
+"pl": "Kekse"
+},
+"kuchen": {
+"w": "Kuchen",
+"a": "ein",
+"d": "der",
+"pl": "Kuchen"
+},
+"gabel": {
+"w": "Gabel",
+"a": "eine",
+"d": "die",
+"pl": "Gabeln"
+},
+"gurke": {
+"w": "Gurke",
+"a": "eine",
+"d": "die",
+"pl": "Gurken"
+},
+"kopf": {
+"w": "Kopf",
+"a": "ein",
+"d": "der",
+"pl": "Köpfe"
+},
+"topf": {
+"w": "Topf",
+"a": "ein",
+"d": "der",
+"pl": "Töpfe"
+},
+"kanne": {
+"w": "Kanne",
+"a": "eine",
+"d": "die",
+"pl": "Kannen"
+},
+"tanne": {
+"w": "Tanne",
+"a": "eine",
+"d": "die",
+"pl": "Tannen"
+},
+"tasche": {
+"w": "Tasche",
+"a": "eine",
+"d": "die",
+"pl": "Taschen"
+},
+"tasse": {
+"w": "Tasse",
+"a": "eine",
+"d": "die",
+"pl": "Tassen"
+},
+"schlange": {
+"w": "Schlange",
+"a": "eine",
+"d": "die",
+"pl": "Schlangen"
+},
+"zug": {
+"w": "Zug",
+"a": "ein",
+"d": "der",
+"pl": "Züge"
+},
+"tomate": {
+"w": "Tomate",
+"a": "eine",
+"d": "die",
+"pl": "Tomaten"
+},
+"tisch": {
+"w": "Tisch",
+"a": "ein",
+"d": "der",
+"pl": "Tische"
+},
+"schaf": {
+"w": "Schaf",
+"a": "ein",
+"d": "das",
+"pl": "Schafe"
+},
+"schiff": {
+"w": "Schiff",
+"a": "ein",
+"d": "das",
+"pl": "Schiffe"
+},
+"schuh": {
+"w": "Schuh",
+"a": "ein",
+"d": "der",
+"pl": "Schuhe"
+},
+"schwein": {
+"w": "Schwein",
+"a": "ein",
+"d": "das",
+"pl": "Schweine"
+},
+"schere": {
+"w": "Schere",
+"a": "eine",
+"d": "die",
+"pl": "Scheren"
+},
+"fisch": {
+"w": "Fisch",
+"a": "ein",
+"d": "der",
+"pl": "Fische"
+},
+"flasche": {
+"w": "Flasche",
+"a": "eine",
+"d": "die",
+"pl": "Flaschen"
+},
+"sonne": {
+"w": "Sonne",
+"a": "die",
+"d": "die",
+"pl": null
+},
+"socke": {
+"w": "Socke",
+"a": "eine",
+"d": "die",
+"pl": "Socken"
+},
+"saft": {
+"w": "Saft",
+"a": "",
+"d": "der",
+"pl": null
+},
+"seife": {
+"w": "Seife",
+"a": "",
+"d": "die",
+"pl": null
+},
+"haus": {
+"w": "Haus",
+"a": "ein",
+"d": "das",
+"pl": "Häuser"
+},
+"eis": {
+"w": "Eis",
+"a": "ein",
+"d": "das",
+"pl": null
+},
+"bus": {
+"w": "Bus",
+"a": "ein",
+"d": "der",
+"pl": "Busse"
+},
+"zahn": {
+"w": "Zahn",
+"a": "ein",
+"d": "der",
+"pl": "Zähne"
+},
+"zebra": {
+"w": "Zebra",
+"a": "ein",
+"d": "das",
+"pl": "Zebras"
+},
+"zitrone": {
+"w": "Zitrone",
+"a": "eine",
+"d": "die",
+"pl": "Zitronen"
+},
+"zelt": {
+"w": "Zelt",
+"a": "ein",
+"d": "das",
+"pl": "Zelte"
+},
+"pilz": {
+"w": "Pilz",
+"a": "ein",
+"d": "der",
+"pl": "Pilze"
+},
+"herz": {
+"w": "Herz",
+"a": "ein",
+"d": "das",
+"pl": "Herzen"
+},
+"pizza": {
+"w": "Pizza",
+"a": "eine",
+"d": "die",
+"pl": "Pizzen"
+},
+"gans": {
+"w": "Gans",
+"a": "eine",
+"d": "die",
+"pl": "Gänse"
+},
+"rakete": {
+"w": "Rakete",
+"a": "eine",
+"d": "die",
+"pl": "Raketen"
+},
+"schnecke": {
+"w": "Schnecke",
+"a": "eine",
+"d": "die",
+"pl": "Schnecken"
+},
+"vogel": {
+"w": "Vogel",
+"a": "ein",
+"d": "der",
+"pl": "Vögel"
+},
+"loewe": {
+"w": "Löwe",
+"a": "ein",
+"d": "der",
+"pl": "Löwen"
+},
+"licht": {
+"w": "Licht",
+"a": "ein",
+"d": "das",
+"pl": "Lichter"
+},
+"teller": {
+"w": "Teller",
+"a": "ein",
+"d": "der",
+"pl": "Teller"
+},
+"esel": {
+"w": "Esel",
+"a": "ein",
+"d": "der",
+"pl": "Esel"
+},
+"wolke": {
+"w": "Wolke",
+"a": "eine",
+"d": "die",
+"pl": "Wolken"
+},
+"rad": {
+"w": "Rad",
+"a": "ein",
+"d": "das",
+"pl": "Räder"
+},
+"rose": {
+"w": "Rose",
+"a": "eine",
+"d": "die",
+"pl": "Rosen"
+},
+"ring": {
+"w": "Ring",
+"a": "ein",
+"d": "der",
+"pl": "Ringe"
+},
+"birne": {
+"w": "Birne",
+"a": "eine",
+"d": "die",
+"pl": "Birnen"
+},
+"moehre": {
+"w": "Möhre",
+"a": "eine",
+"d": "die",
+"pl": "Möhren"
+},
+"milch": {
+"w": "Milch",
+"a": "",
+"d": "die",
+"pl": null
+},
+"broetchen": {
+"w": "Brötchen",
+"a": "ein",
+"d": "das",
+"pl": "Brötchen"
+},
+"pfirsich": {
+"w": "Pfirsich",
+"a": "ein",
+"d": "der",
+"pl": "Pfirsiche"
+},
+"frosch": {
+"w": "Frosch",
+"a": "ein",
+"d": "der",
+"pl": "Frösche"
+},
+"fuss": {
+"w": "Fuß",
+"a": "ein",
+"d": "der",
+"pl": "Füße"
+},
+"wal": {
+"w": "Wal",
+"a": "ein",
+"d": "der",
+"pl": "Wale"
+},
+"wurm": {
+"w": "Wurm",
+"a": "ein",
+"d": "der",
+"pl": "Würmer"
+},
+"apfel": {
+"w": "Apfel",
+"a": "ein",
+"d": "der",
+"pl": "Äpfel"
+},
+"dose": {
+"w": "Dose",
+"a": "eine",
+"d": "die",
+"pl": "Dosen"
+},
+"dach": {
+"w": "Dach",
+"a": "ein",
+"d": "das",
+"pl": "Dächer"
+},
+"brot": {
+"w": "Brot",
+"a": "ein",
+"d": "das",
+"pl": "Brote"
+},
+"hund": {
+"w": "Hund",
+"a": "ein",
+"d": "der",
+"pl": "Hunde"
+},
+"baer": {
+"w": "Bär",
+"a": "ein",
+"d": "der",
+"pl": "Bären"
+},
+"hut": {
+"w": "Hut",
+"a": "ein",
+"d": "der",
+"pl": "Hüte"
+},
+"trommel": {
+"w": "Trommel",
+"a": "eine",
+"d": "die",
+"pl": "Trommeln"
+},
+"hand": {
+"w": "Hand",
+"a": "eine",
+"d": "die",
+"pl": "Hände"
+},
+"kiste": {
+"w": "Kiste",
+"a": "eine",
+"d": "die",
+"pl": "Kisten"
+},
+"hase": {
+"w": "Hase",
+"a": "ein",
+"d": "der",
+"pl": "Hasen"
+},
+"hahn": {
+"w": "Hahn",
+"a": "ein",
+"d": "der",
+"pl": "Hähne"
+},
+"tonne": {
+"w": "Tonne",
+"a": "eine",
+"d": "die",
+"pl": "Tonnen"
+},
+"hose": {
+"w": "Hose",
+"a": "eine",
+"d": "die",
+"pl": "Hosen"
+},
+"nuss": {
+"w": "Nuss",
+"a": "eine",
+"d": "die",
+"pl": "Nüsse"
+},
+"bett": {
+"w": "Bett",
+"a": "ein",
+"d": "das",
+"pl": "Betten"
+},
+"buch": {
+"w": "Buch",
+"a": "ein",
+"d": "das",
+"pl": "Bücher"
+},
+"fenster": {
+"w": "Fenster",
+"a": "ein",
+"d": "das",
+"pl": "Fenster"
+},
+"stuhl": {
+"w": "Stuhl",
+"a": "ein",
+"d": "der",
+"pl": "Stühle"
+},
+"blume": {
+"w": "Blume",
+"a": "eine",
+"d": "die",
+"pl": "Blumen"
+},
+"ballon": {
+"w": "Ballon",
+"a": "ein",
+"d": "der",
+"pl": "Ballons"
+},
+"kaese": {
+"w": "Käse",
+"a": "",
+"d": "der",
+"pl": null
+},
+"wurst": {
+"w": "Wurst",
+"a": "eine",
+"d": "die",
+"pl": "Würste"
+},
+"affe": {
+"w": "Affe",
+"a": "ein",
+"d": "der",
+"pl": "Affen"
+},
+"igel": {
+"w": "Igel",
+"a": "ein",
+"d": "der",
+"pl": "Igel"
+},
+"ente": {
+"w": "Ente",
+"a": "eine",
+"d": "die",
+"pl": "Enten"
+},
+"biene": {
+"w": "Biene",
+"a": "eine",
+"d": "die",
+"pl": "Bienen"
+},
+"pferd": {
+"w": "Pferd",
+"a": "ein",
+"d": "das",
+"pl": "Pferde"
+},
+"elefant": {
+"w": "Elefant",
+"a": "ein",
+"d": "der",
+"pl": "Elefanten"
+},
+"feder": {
+"w": "Feder",
+"a": "eine",
+"d": "die",
+"pl": "Federn"
+},
+"fahne": {
+"w": "Fahne",
+"a": "eine",
+"d": "die",
+"pl": "Fahnen"
+},
+"vase": {
+"w": "Vase",
+"a": "eine",
+"d": "die",
+"pl": "Vasen"
+},
+"fee": {
+"w": "Fee",
+"a": "eine",
+"d": "die",
+"pl": "Feen"
+},
+"sofa": {
+"w": "Sofa",
+"a": "ein",
+"d": "das",
+"pl": "Sofas"
+},
+"salat": {
+"w": "Salat",
+"a": "ein",
+"d": "der",
+"pl": null
+},
+"schal": {
+"w": "Schal",
+"a": "ein",
+"d": "der",
+"pl": "Schals"
+},
+"schaukel": {
+"w": "Schaukel",
+"a": "eine",
+"d": "die",
+"pl": "Schaukeln"
+},
+"schneemann": {
+"w": "Schneemann",
+"a": "ein",
+"d": "der",
+"pl": "Schneemänner"
+},
+"schirm": {
+"w": "Schirm",
+"a": "ein",
+"d": "der",
+"pl": "Schirme"
+},
+"roller": {
+"w": "Roller",
+"a": "ein",
+"d": "der",
+"pl": "Roller"
+},
+"lolli": {
+"w": "Lolli",
+"a": "ein",
+"d": "der",
+"pl": "Lollis"
+},
+"leiter": {
+"w": "Leiter",
+"a": "eine",
+"d": "die",
+"pl": "Leitern"
+},
+"koch": {
+"w": "Koch",
+"a": "ein",
+"d": "der",
+"pl": "Köche"
+},
+"becher": {
+"w": "Becher",
+"a": "ein",
+"d": "der",
+"pl": "Becher"
+},
+"kirsche": {
+"w": "Kirsche",
+"a": "eine",
+"d": "die",
+"pl": "Kirschen"
+},
+"koffer": {
+"w": "Koffer",
+"a": "ein",
+"d": "der",
+"pl": "Koffer"
+},
+"kamm": {
+"w": "Kamm",
+"a": "ein",
+"d": "der",
+"pl": "Kämme"
+},
+"kerze": {
+"w": "Kerze",
+"a": "eine",
+"d": "die",
+"pl": "Kerzen"
+},
+"glas": {
+"w": "Glas",
+"a": "ein",
+"d": "das",
+"pl": "Gläser"
+},
+"geschenk": {
+"w": "Geschenk",
+"a": "ein",
+"d": "das",
+"pl": "Geschenke"
+},
+"dino": {
+"w": "Dino",
+"a": "ein",
+"d": "der",
+"pl": "Dinos"
+},
+"tiger": {
+"w": "Tiger",
+"a": "ein",
+"d": "der",
+"pl": "Tiger"
+},
+"telefon": {
+"w": "Telefon",
+"a": "ein",
+"d": "das",
+"pl": "Telefone"
+},
+"nest": {
+"w": "Nest",
+"a": "ein",
+"d": "das",
+"pl": "Nester"
+},
+"muetze": {
+"w": "Mütze",
+"a": "eine",
+"d": "die",
+"pl": "Mützen"
+},
+"pinguin": {
+"w": "Pinguin",
+"a": "ein",
+"d": "der",
+"pl": "Pinguine"
+},
+"bagger": {
+"w": "Bagger",
+"a": "ein",
+"d": "der",
+"pl": "Bagger"
+},
+"brille": {
+"w": "Brille",
+"a": "eine",
+"d": "die",
+"pl": "Brillen"
+},
+"jacke": {
+"w": "Jacke",
+"a": "eine",
+"d": "die",
+"pl": "Jacken"
+},
+"stern": {
+"w": "Stern",
+"a": "ein",
+"d": "der",
+"pl": "Sterne"
+}
+}
+}

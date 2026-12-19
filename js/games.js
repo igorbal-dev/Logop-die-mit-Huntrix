@@ -152,9 +152,9 @@
         `<rect x="76" y="20" width="48" height="34" rx="4" fill="#4a3550"/><rect x="64" y="50" width="72" height="10" rx="4" fill="#4a3550"/><rect x="76" y="40" width="48" height="8" fill="#ff5a5a"/>`,
         `<path d="M70 108 q30 14 60 0 v12 q-30 14 -60 0 z" fill="#ff5a5a" ${S} stroke-width="3"/><path d="M118 116 l8 34 h-14 z" fill="#ff5a5a" ${S} stroke-width="3"/><path class="arm" d="M60 150 l-40 -30 M140 150 l40 -34 m-14 10 l10 -18" fill="none" stroke="#8a5a3b" stroke-width="6" stroke-linecap="round"/>`];
       const sm = put(b, 'left:50%;bottom:6%;height:90%;aspect-ratio:200/290;transform:translateX(-50%)', svg(parts.map((p, i) => `<g data-p="${i}" style="opacity:0">${p}</g>`).join(''), '0 0 200 290'));
-      const gs = [...sm.querySelectorAll('g')], per = Math.ceil(gs.length/ws.length); let shown = 0;
+      const gs = [...sm.querySelectorAll('g')]; let shown = 0;      /* части делятся на слова поровну (при 4 словах раньше последнее слово ничего не добавляло) */
       const add = async () => { const g = gs[shown++]; if (!g) return; chime(shown); g.style.opacity = '1'; g.animate([{transform: 'translateY(-30px)', opacity: 0}, {transform: 'none', opacity: 1}], {duration: 450/SA.SPEED, fill: 'forwards'}); await sleep(350); };
-      return {peek: 'left:3%;top:4%;height:30%', async step(){ for (let i = 0; i < per; i++) await add(); },
+      return {peek: 'left:3%;top:4%;height:30%', async step(w, k){ const to = Math.max(1, Math.round((k + 1)*gs.length/ws.length)); if (shown >= to){ chime(k); sm.classList.add('wobble'); await sleep(400); sm.classList.remove('wobble'); } while (shown < to) await add(); },
         async finish(){ while (shown < gs.length) await add(); A.sfx.sparkle(); sm.classList.add('wobble'); await sleep(900); sm.classList.remove('wobble'); },
         end(){ b.style.background = ''; }};
     }},

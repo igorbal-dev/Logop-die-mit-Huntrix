@@ -41,8 +41,23 @@
     finally { X.mirrorStop(); }
     T.body(1, 'bye'); await say('t1_ende');
   };
-  const listen = parts => async E => {
+  /* «Немецкий уголок» (с 19.12): у Эмили немецкий слабее русского — в каждой станции «слушаем» после звуков
+     одна короткая языковая игра (понимание слов, цвета, счёт, предлоги, глаголы, рифмы, один/много, что лишнее).
+     Каждый раз другая (X.pickFresh), 2 раунда. Ответ нажатием — объективно. */
+  const LANG = {
+    quatsch: () => { const ws = X.MEHRZAHL.length ? [...X.MEHRZAHL, ...Object.keys(SA.WORDS).filter(w => SA.hasPic(w) && A.LINES['t2_n_' + w])] : ['ball']; return X.quatsch(SA.pick(ws), Math.random() < 0.5); },
+    farbe: o => X.farbe(SA.pick(Object.keys(X.FARBEN)), o),
+    zahl: o => X.zahl(1 + Math.floor(Math.random()*(o.level > 0 ? 5 : 3)), SA.pick(X.ZAHL_W)),
+    mehrzahl: () => X.mehrzahl(SA.pick(X.MEHRZAHL)),
+    passt: () => X.passtRandom(),
+    reim: () => X.reimRandom(),
+    verb: o => X.verbRandom(o),
+    wo: o => X.wo(SA.pick(o.level > 0 ? X.WO : ['auf', 'unter', 'in']), o)
+  };
+  const langCorner = (planned) => { const k = X.pickFresh('sa-lang-last', Object.keys(LANG), [planned || 'quatsch'], P.prog().cycle || P.prog().lesson > 1 ? 1 : 0)[0]; return [LANG[k], LANG[k]]; };
+  const listen = (parts, lang) => async E => {
     T.body(2, 'hello'); if (E.first && X.once('hallo2')) await say('t2_hallo'); else await A.sayOne(['t2_los', 't2_los2', 't2_los3']);
+    if (lang !== false && !SA.quick()) parts = [...parts, [null, langCorner(lang)]];
     for (let i = 0; i < parts.length; i++){
       const [pre, fns] = parts[i];
       if (pre) await pre();
@@ -86,6 +101,18 @@
   const W3 = set(['tuer', 'teddy', 'nase', 'nudel', 'loeffel', 'lampe'], ['tasse', 'tanne', 'topf', 'tasche', 'tomate', 'tisch']);
   const W4 = set(['kuh', 'katze', 'keks', 'kuchen', 'gabel', 'gurke'], ['kopf', 'kanne']);
 
+  /* уроки 6–10: новые дыхательные игры и игры-закрепления (js/games3.js) — если какой-то нет, берётся похожая старая */
+  const br = (...ks) => { const old = ['pusteblume', 'kerzen', 'ballon', 'floete', 'suppe', 'blasen', 'windrad', 'blaetter', 'wolke', 'rennen']; return ks.map((k, i) => X.BREATH[k] ? k : old[(i*3 + ks.length) % old.length]); };
+  const gm = (...ks) => { const ok = ks.filter(k => X.GAMES[k]); return [...ok, 'kiste', 'ballons'].slice(0, 2); };
+  const fc = f => T.img['3_face_' + f] ? f : 'talk_open';
+  const storyPick = () => { const ids = X.STORY_IDS || Object.keys(X.STORIES || {}); return X.pickFresh('sa-story-last', ids, [ids[0]], 1)[0]; };      /* каждый раз другая история */
+  const W6 = set(['fisch', 'feder', 'fahne', 'fuss', 'wal', 'wolke'], ['vase', 'hase', 'hose', 'hut', 'hahn', 'frosch', 'apfel', 'sofa']);
+  const W7 = set(['loewe', 'lampe', 'leiter', 'lolli', 'rose', 'roller'], ['rad', 'ring', 'rakete', 'blume', 'ballon', 'igel', 'teller', 'esel']);
+  const W8 = set(['sonne', 'socke', 'salat', 'sofa', 'seife', 'saft'], ['eis', 'bus', 'maus', 'nase', 'hase', 'hose', 'glas', 'nuss']);
+  const W9 = set(['schaf', 'schuh', 'schal', 'schaukel', 'schirm', 'schneemann'], ['fisch', 'tisch', 'tasche', 'flasche', 'schwein', 'schere']);
+  const W10 = set(['geschenk', 'kerze', 'kuchen', 'ballon', 'stern', 'lolli'], ['buch', 'blume', 'dino', 'koffer', 'teddy', 'puppe']);
+  const PHR10 = [['t3_p_h1', 'hase'], ['t3_p_h2', 'hut'], ['t3_p_m1', 'mama'], ['t3_p_b1', 'ball'], ['t3_p_n1', 'nase'], ['t3_p_ich1', 'kind'], ['t3_p_ich2', 'kuchen'], ['t3_p_ich3', 'stern'],
+    ['t3_p_kg1', 'kuh'], ['t3_p_s2', 'maus'], ['t3_p_l3', 'ball'], ['t3_p_td1', 'teddy']];
   SA.LESSONS = [
     {n: 1, name: 'Гласные и голоса животных', ex: [
       {id: 'warmup', t: 1, icon: 'pusteblume', name: 'Одуванчик, шарик, рот и язык', run: warmup(['pusteblume', 'ballon'], ['frosch', 'kuss', 'loewe', 'zaun', 'pfannkuchen', 'uhr'])},
@@ -126,7 +153,50 @@
       {id: 'sounds', t: 3, icon: 'schlange', name: 'ссс и шшш с картинкой рта', run: sounds([() => X.syll('t3_sss', {face: 'snd_s', intro: 't3_zisch_intro'}), () => X.syll('t3_schsch', {face: 'snd_sch', hear: true}),
         () => X.syll('t3_r_s', {face: 'snd_s'}), () => X.syll('t3_r_sch', {face: 'snd_sch'})])},
       {id: 'words', t: 3, icon: 'tasse', name: 'Повторяем трудные слова', run: words(hardWords, 't3_wiederholen')},
-      {id: 'game', t: 3, icon: 'kiste', name: 'Дорожка к кладу и картинка-загадка', run: game(['weg', 'puzzle'], hardWords)}]}
+      {id: 'game', t: 3, icon: 'kiste', name: 'Дорожка к кладу и картинка-загадка', run: game(['weg', 'puzzle'], hardWords)}]},
+    /* ---------- уроки 6–10 (с 19.12): второй вводный круг — звуки, которые у немецких детей 5 лет ещё в работе ---------- */
+    {n: 6, name: 'Ветерок: F, W, H', ex: [
+      {id: 'warmup', t: 1, icon: 'feder', name: 'Пёрышко, самолётик, губы и зубы', run: warmup(br('feder', 'papierflieger'), ['zaun', 'kuss', 'wechsel', 'hamster', 'pfannkuchen'])},
+      {id: 'listen', t: 2, icon: 'ohr', name: 'Хлопни на «Ф», что начинается на F и H', run: listen([[null, [() => X.klatsch('f', SA.shuffle(['fa', 'sa', 'fo', 'ma', 'fu', 'ta', 'wa', 'fa', 'ha']).map(s => 't2_s_' + s))]],
+        [null, [o => X.anlautRandom('f', o), o => X.anlautRandom('h', o)]]], 'farbe')},
+      {id: 'sounds', t: 3, icon: 'flamme', name: 'ффф, fa-fo-fu, wa-wo-wu, ha-ho-hu', run: sounds([() => X.syll('t3_laut_f', {face: fc('snd_f'), intro: 't3_wind_intro'}), () => X.syll('t3_r_f', {face: fc('snd_f'), hear: true}),
+        () => X.syll('t3_r_w', {face: fc('snd_f')}), () => X.syll('t3_r_h', {face: 'talk_open', intro: 't3_h_intro'})])},
+      {id: 'words', t: 3, icon: 'fisch', name: 'Fisch, Feder, Fahne, Wal…', run: words(W6)},
+      {id: 'game', t: 3, icon: 'eis', name: 'Мороженое и радуга', run: game(gm('eis', 'regenbogen'), W6)}]},
+    {n: 7, name: 'Язык вверх и горло: L и R', ex: [
+      {id: 'warmup', t: 1, icon: 'drachen', name: 'Костёр, воздушный змей, лошадка, язык вверх', run: warmup(br('lagerfeuer', 'drachen'), ['nadel', 'schaukel', 'maler', 'pilz', 'zaehne'], [o => X.pferd(o)])},
+      {id: 'listen', t: 2, icon: 'ohr', name: 'Хлопни на «Л», рифмы', run: listen([[null, [() => X.klatsch('l', SA.shuffle(['la', 'na', 'la', 'da', 'ma', 'la', 'ta', 'ra', 'la']).map(s => 't2_s_' + s))]],
+        [null, [() => X.reimRandom(), o => X.anlautRandom('l', o), o => X.anlautRandom('r', o)]]], 'verb')},
+      {id: 'sounds', t: 3, icon: 'lampe', name: 'la-la, all-oll, ra-ro-ru, la-ra', run: sounds([() => X.syll('t3_r_la', {face: fc('snd_l'), intro: 't3_laut_intro_l'}), () => X.syll('t3_rr_l', {face: fc('snd_l'), hear: true}),
+        () => X.syll('t3_r_r', {face: 'talk_open', intro: 't3_laut_intro_r'}), () => X.syll('t3_r_lr', {face: 'talk_open'})])},
+      {id: 'words', t: 3, icon: 'loewe', name: 'Löwe, Lampe, Leiter, Rose…', run: words(W7)},
+      {id: 'game', t: 3, icon: 'stern', name: 'Бусы и аквариум', run: game(gm('kette', 'aquarium'), W7)}]},
+    {n: 8, name: 'Змейка: S', ex: [
+      {id: 'warmup', t: 1, icon: 'schlange', name: 'Бабочка, футбол языком, заборчик и горка', run: warmup([o => X.BREATH[X.BREATH.schmetterling ? 'schmetterling' : 'pusteblume'](o), () => X.hiss('schlange'), o => X.football(o)], ['zaun', 'berg', 'zaehne', 'pfannkuchen'])},
+      {id: 'listen', t: 2, icon: 'schlange', name: 'Змея или поезд? Хлопни на «С»', run: listen([[null, [() => X.schlangeZug()]],
+        [null, [() => X.klatsch('s', SA.shuffle(['sa', 'scha', 'su', 'ma', 'si', 'schu', 'so', 'ta', 'sa']).map(s => 't2_s_' + s))]],
+        [null, [o => X.anlautRandom('s', o), () => X.zeig(['tasse', 'tasche'])]]], 'mehrzahl')},
+      {id: 'sounds', t: 3, icon: 'schlange', name: 'ссс, sa-so-su, ass-oss, za-sa', run: sounds([() => X.syll('t3_sss', {face: fc('snd_s'), intro: 't3_laut_intro_s'}), () => X.syll('t3_r_s', {face: fc('snd_s'), hear: true}),
+        () => X.syll('t3_rr_s', {face: fc('snd_s')}), () => X.syll('t3_r_zs', {face: fc('snd_s')})])},
+      {id: 'words', t: 3, icon: 'sonne', name: 'Sonne, Socke, Salat, Sofa…', run: words(W8)},
+      {id: 'game', t: 3, icon: 'pizza', name: 'Пицца и замок', run: game(gm('pizza', 'burg', 'marienkaefer'), W8)}]},
+    {n: 9, name: 'Паровоз: Sch', ex: [
+      {id: 'warmup', t: 1, icon: 'zug', name: 'Ватные шарики, паровоз, чашечка и грибок', run: warmup([o => X.BREATH[X.BREATH.watte ? 'watte' : 'kerzen'](o), () => X.hiss('zug')], ['kuss', 'tasse', 'pilz', 'marmelade', 'maler'], [o => X.pferd(o)])},
+      {id: 'listen', t: 2, icon: 'zug', name: 'Хлопни на «Ш», Fisch или Tisch?', run: listen([[null, [() => X.klatsch('sch', SA.shuffle(['scha', 'sa', 'schu', 'su', 'ma', 'scho', 'so', 'scha']).map(s => 't2_s_' + s))]],
+        [null, [o => X.anlautRandom('sch', o), () => X.zeig(['fisch', 'tisch'])]]], 'passt')},
+      {id: 'sounds', t: 3, icon: 'zug', name: 'шшш, scha-scho-schu, asch-osch, sa-scha', run: sounds([() => X.syll('t3_schsch', {face: fc('snd_sch'), intro: 't3_laut_intro_sch'}), () => X.syll('t3_r_sch', {face: fc('snd_sch'), hear: true}),
+        () => X.syll('t3_rr_sch', {face: fc('snd_sch')}), () => X.syll('t3_r_ssch', {face: fc('snd_sch')})])},
+      {id: 'words', t: 3, icon: 'schaf', name: 'Schaf, Schuh, Schal, Schirm…', run: words(W9)},
+      {id: 'game', t: 3, icon: 'zug', name: 'Паровозик и аквариум', run: game(gm('zug', 'aquarium'), W9)}]},
+    {n: 10, name: 'Истории и фразы', ex: [
+      {id: 'warmup', t: 1, icon: 'ballon', name: 'Пузыри, змей, весь рот', run: warmup(br('blasen', 'drachen'), ['frosch', 'kuss', 'loewe', 'zaun', 'nadel', 'uhr'])},
+      {id: 'listen', t: 2, icon: 'buch', name: 'История с Mira, где мяч?', run: listen([[null, [o => X.story ? X.story(storyPick(), o) : X.reimRandom()]],
+        [null, [o => X.wo(SA.pick(X.WO), o), o => X.verbRandom(o)]]], false)},
+      {id: 'sounds', t: 3, icon: 'mund', name: 'Маленькие фразы', run: async E => { T.face(3); await say('t3_saetze_los');
+        await fill(E, E.sec - 12, SA.shuffle(PHR10).slice(0, 6).map(([key, pic]) => async () => { const b = X.board(); X.bigCard(b, SA.pic(pic)); await X.repeatItem({id: 'satz:' + key, model: key, vis: 'talk_open', words: 3, showPic: b}); })); }},
+      {id: 'words', t: 3, icon: 'geschenk', name: 'Что пропало? и слова', run: async E => { T.face(3); await A.sayOne(['t3_los', 't3_los2', 't3_los3']); const ws = W10();
+        await fill(E, E.sec - 12, [() => X.wasFehlt(SA.shuffle(ws).slice(0, 3)), ...ws.slice(0, 4).map(w => () => X.word(w, false)), () => X.wasFehlt(SA.shuffle(ws).slice(0, 3))], {rounds: 1}); }},
+      {id: 'game', t: 3, icon: 'kerze', name: 'Подарки и салют', run: game(['geschenke', 'feuerwerk'], W10)}]}
   ];
 
   /* ========== УРОК ПОД ТРУДНЫЙ ЗВУК (js/sounds.js) ==========
@@ -163,7 +233,9 @@
     const name = `Звук ${S.name} — ${SA.STAGE_RU[st]}`;
     return {n: 'snd', code, name, ex: [
       {id: 'warmup', t: 1, icon: 'pusteblume', name: `Гимнастика для ${S.name}`, run: E => warmup(breathFns(), S.mirror, extra)(E)},
-      {id: 'listen', t: 2, icon: 'ohr', name: `Слышишь ${S.name}?`, run: E => listen([[null, hoerFns()], ...(S.pairs ? [[null, S.pairs.map(p => () => X.zeig(p))]] : [])])(E)},
+      {id: 'listen', t: 2, icon: 'ohr', name: `Слышишь ${S.name}?`, run: E => listen([[null, hoerFns()], ...(S.pairs ? [[null, S.pairs.map(p => () => X.zeig(p))]] : []),
+        /* через урок — история с Mira, где много слов с этим звуком (понимание + звук на слух); в другие уроки — «немецкий уголок» */
+        ...(X.storyFor && lid() % 2 ? [[null, [o => X.storyFor(code) ? X.story(X.storyFor(code), o) : X.reimRandom()]]] : [])], lid() % 2 ? false : undefined)(E)},
       {id: 'sounds', t: 3, icon: S.sym, name: st === 'allein' || st === 'hoeren' ? `${S.name} отдельно` : `Слоги с ${S.name}`, run: async E => {
         T.face(3); await A.sayOne(LOS3);
         if (X.once('laut_intro_' + code)){ const b = X.board(); if (face()) X.bigCard(b, `<img class="pic" style="object-fit:contain" src="${T.src(3, 'face_' + face())}" alt="">`); else X.bigCard(b, SA.pic(S.sym)); T.face(3); await say('t3_laut_intro_' + code); }

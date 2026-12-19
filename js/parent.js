@@ -87,6 +87,7 @@ ${soundsHtml(d)}
         <label>Награда: <input type="text" id="sName" value="${esc(st.rewardName)}" style="flex:1 1 220px"></label>
         <label>Картинка награды: <input type="file" id="sImg" accept="image/*"> ${st.rewardImg ? `<img src="${st.rewardImg}" style="height:48px;border-radius:8px"> <button class="btn light" id="sImgDel">убрать</button>` : '<span class="muted">(без картинки — рисованное яйцо)</span>'}</label>
         <p>Сейчас в яйце: <b>${d.egg.filled} из ${st.eggTarget}</b> · всего наград заработано: <b>${d.egg.earned}</b></p>
+        ${SA.Album ? `<p>Наклеек в альбоме: <b>${SA.Album.have()} из ${SA.Album.total()}</b>${d.album.got.length > SA.Album.have() ? ` (с повторами — ${d.album.got.length})` : ''}. Наклейка даётся за каждую сделанную станцию; альбом — кнопка-книжка на стартовом экране и на карте.</p>` : ''}
         <p class="muted">Яйцо заполняется за каждый законченный урок (все 5 станций; можно за несколько дней). Когда оно полное, учительницы говорят, что Эмили заработала настоящую награду — её выдаёте вы. Название награды в озвучке не звучит, поэтому его можно менять.</p>
       </div>
       <h2>Пройденные занятия</h2>
@@ -99,6 +100,17 @@ ${soundsHtml(d)}
       <details class="box"><summary>Все реплики занятия (${Object.keys(SA.A.LINES).length}) — прослушать</summary>
         <p class="muted">Если какая-то реплика звучит неправильно (обрывается, лишние звуки, неверное слово) — напишите мне её номер или текст, я переозвучу.</p>
         <table>${Object.entries(SA.A.LINES).map(([k, v], i) => `<tr><td>${i + 1}</td><td><button class="btn light" data-line="${k}">▶</button></td><td>${esc(T.name(v.t))}</td><td>${esc(v.text)}</td></tr>`).join('')}</table></details>
+      <h2>Перенос на другое устройство</h2>
+      <div class="box">
+        <p class="muted">Прогресс хранится отдельно на каждом устройстве. Чтобы продолжить на планшете с того же места, что на телефоне: здесь сохраните прогресс, на другом устройстве откройте этот же раздел и загрузите его. Переносятся уроки, звёзды, яйцо, наклейки, отметки и настройки. Записи голоса Эмили не переносятся.</p>
+        <button class="btn" id="xSave">Сохранить прогресс в файл</button> <button class="btn light" id="xCopy">Скопировать как текст</button>
+        <textarea id="xOutText" readonly hidden rows="4" style="width:100%;font:12px monospace;margin:6px 0"></textarea>
+        <p><b>Загрузить прогресс на это устройство</b></p>
+        <label>Из файла: <input type="file" id="xFile" accept=".json,application/json,text/plain"></label>
+        <textarea id="xText" rows="3" placeholder="…или вставьте сюда скопированный текст" style="width:100%;font:12px monospace;margin:6px 0"></textarea>
+        <button class="btn light" id="xLoad">Загрузить из текста</button>
+        <div id="xMsg" class="muted" role="status"></div>
+      </div>
       <h2>Данные</h2>
       <div class="box"><p class="muted">Всё хранится только на этом устройстве (телефон и планшет — отдельно). Камера работает только в «зеркале», видео никуда не отправляется и не записывается. Записи попыток Эмили хранятся только здесь (последние 120), чтобы вы могли послушать и отметить потом.</p>
         <label><input type="checkbox" id="sKeep" ${st.keepRec !== false ? 'checked' : ''}> хранить записи попыток на этом устройстве</label>
@@ -111,6 +123,7 @@ ${soundsHtml(d)}
     SA.$('#sImg').onchange = e => { const f = e.target.files[0]; if (f) shrink(f).then(u => { if (!P.setSetting('rewardImg', u)) alert('Картинка слишком большая'); render(); }); };
     const del = SA.$('#sImgDel'); if (del) del.onclick = () => { P.setSetting('rewardImg', null); render(); };
     SA.$('#sReset').onclick = () => { if (confirm('Удалить все занятия, отметки и яйцо на этом устройстве?')){ P.reset(); SA.Rec.clear(); render(); } };
+    transferUI();
     SA.$('#sKeep').onchange = e => { P.setSetting('keepRec', e.target.checked); if (!e.target.checked) SA.Rec.clear(); };
     const sv = SA.$('#sSndSave'); if (sv) sv.onclick = () => { P.setSounds([...box.querySelectorAll('[data-snd]:checked')].map(c => c.dataset.snd)); render(); };
     box.querySelectorAll('[data-stage]').forEach(b => b.onclick = () => { const [c, dir] = b.dataset.stage.split(':'), S = SA.SOUNDS[c], i = S.stages.indexOf(P.sndStage(c)) + (+dir);
@@ -126,6 +139,48 @@ ${soundsHtml(d)}
     SA.$('#tBreath').onclick = () => testBreath();
     SA.$('#tCam').onclick = () => testCam();
     box.querySelectorAll('[data-line]').forEach(b => b.onclick = async () => { if (!SA.A.ctx) SA.A.unlock(); await SA.A.loadSounds([b.dataset.line]); SA.A.say(b.dataset.line, {always: true}).catch(() => {}); });
+  }
+  /* ---------- перенос прогресса между устройствами: файл или текст (весь объект 'speech-academy', без записей голоса) ---------- */
+  const exportText = () => { const d = P.load(); for (const s of d.sessions) for (const it of s.items || []) delete it.audio;      /* записи голоса остаются на этом устройстве */
+    return JSON.stringify(Object.assign({app: 'speech-academy', exported: new Date().toISOString()}, d)); };
+  /* проверка, что это действительно наш прогресс; возвращает объект или текст ошибки */
+  function parseImport(txt){
+    let d; try { d = JSON.parse(String(txt).trim()); } catch(e){ return 'Это не похоже на сохранённый прогресс: текст повреждён или скопирован не целиком.'; }
+    const obj = x => x && typeof x === 'object' && !Array.isArray(x);
+    if (!obj(d) || typeof d.v !== 'number' || !obj(d.settings) || !obj(d.prog) || !obj(d.egg) || !Array.isArray(d.sessions)
+      || !Array.isArray(d.prog.done) || d.prog.done.length !== 5 || !(+d.prog.lesson >= 1)) return 'Это не прогресс Speech Academy (не тот файл или текст).';
+    if (d.v > P.load().v) return 'Этот прогресс сохранён в более новой версии приложения. Сначала обновите приложение на этом устройстве (закройте и откройте снова).';
+    if (d.sessions.some(s => !obj(s) || !Array.isArray(s.items))) return 'Файл повреждён: список занятий не читается.';
+    delete d.app; delete d.exported;
+    for (const s of d.sessions) for (const it of s.items) delete it.audio;
+    return d;
+  }
+  function transferUI(){
+    const msg = (t, ok) => { const m = SA.$('#xMsg'); if (m){ m.textContent = t; m.style.color = ok ? '#1f8a5a' : '#a33'; } };
+    const day = () => { const n = new Date(), z = x => String(x).padStart(2, '0'); return `${n.getFullYear()}-${z(n.getMonth() + 1)}-${z(n.getDate())}`; };
+    SA.$('#xSave').onclick = () => {
+      const url = URL.createObjectURL(new Blob([exportText()], {type: 'application/json'})), a = document.createElement('a');
+      a.href = url; a.download = `speech-academy-progress-${day()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
+      msg('Файл сохранён в загрузки. Перешлите его на другое устройство (почта, мессенджер, AirDrop) и там нажмите «Из файла».', true);
+    };
+    SA.$('#xCopy').onclick = async () => {
+      const txt = exportText(), ta = SA.$('#xOutText');
+      let ok = false; try { await navigator.clipboard.writeText(txt); ok = true; } catch(e){}
+      if (ok){ ta.hidden = true; msg('Скопировано. Вставьте этот текст в поле «вставьте сюда» на другом устройстве (переслать можно через заметки или мессенджер).', true); }
+      else { ta.hidden = false; ta.value = txt; ta.focus(); ta.select(); msg('Не удалось скопировать автоматически. Текст выделен в поле выше — скопируйте его вручную.', false); }
+    };
+    const load = txt => {
+      const d = parseImport(txt); if (typeof d === 'string'){ msg(d, false); return; }
+      const when = (d.sessions.slice(-1)[0] || {}).date;
+      if (!confirm(`Заменить прогресс на этом устройстве?\n\nБудет загружено: урок ${d.prog.lesson}, занятий ${d.sessions.length}${when ? ', последнее ' + new Date(when).toLocaleDateString('ru-RU') : ''}.\nТо, что сейчас на этом устройстве, будет стёрто.`)){ msg('Отменено, ничего не изменилось.', true); return; }
+      const before = localStorage.getItem('speech-academy');
+      if (!P.save(d)){ try { if (before !== null) localStorage.setItem('speech-academy', before); } catch(e){} msg('Не хватило памяти браузера, прогресс не загружен. Ничего не изменилось.', false); return; }
+      SA.Rec.clear();                              /* старые записи относятся к прежним занятиям */
+      if (SA.Album) SA.Album.refresh();
+      render(); msg('Прогресс загружен.', true);
+    };
+    SA.$('#xFile').onchange = e => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => load(r.result); r.onerror = () => msg('Файл не читается.', false); r.readAsText(f); e.target.value = ''; };
+    SA.$('#xLoad').onclick = () => { const t = SA.$('#xText').value; if (!t.trim()){ msg('Сначала вставьте текст в поле выше.', false); return; } load(t); };
   }
   /* ---------- трудные звуки и паспорт звука ---------- */
   function soundsHtml(d){
