@@ -204,13 +204,16 @@
     const first = await X.answer(cards, order.indexOf(right), {cue: () => say('t2_tier_' + right), prompts: [null, 't2_tier2_' + right, 't2_ru_tier_' + right]}, {block: 'listen', id: 'tier:' + right});
     if (first !== null){ T.body(2, 'point'); await say('t2_tiern_' + right); }
   };
+  let lastTier = null;
   X.tierRandom = (o = {}) => {
-    const right = SA.pick(X.TIERE);
+    const right = lastTier = SA.pick(X.TIERE.filter(w => w !== lastTier));      /* не то же животное, что в прошлом раунде */
     return X.tierlaut(right, SA.shuffle(X.TIERE.filter(w => w !== right)).slice(0, o.level > 0 ? 2 : 1));
   };
 
   /* ---------- 8б. Groß oder klein? (19.12) — одна и та же картинка большая и маленькая; «Wo ist der kleine Ball?» ---------- */
   X.GROSS = ['ball', 'hund', 'katze', 'haus', 'auto', 'baum', 'apfel', 'fisch', 'teddy', 'maus', 'elefant', 'stern'].filter(w => inW(w) && (SA.hasPic(w) || w === 'stern'));
+  let lastGross = null;
+  X.grossRandom = () => { const w = lastGross = SA.pick(X.GROSS.filter(x => x !== lastGross)); return X.gross(w); };
   X.gross = async (word, big = Math.random() < 0.5) => {
     const order = SA.shuffle([true, false]);                     /* true — большая картинка */
     const b = X.board(), cards = X.row(b, order.map(() => pic(word)));

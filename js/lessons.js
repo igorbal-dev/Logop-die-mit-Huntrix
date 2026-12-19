@@ -53,7 +53,7 @@
     reim: () => X.reimRandom(),
     verb: o => X.verbRandom(o),
     tier: o => X.tierRandom(o),
-    gross: () => X.gross(SA.pick(X.GROSS)),
+    gross: () => X.grossRandom(),
     wo: o => X.wo(SA.pick(o.level > 0 ? X.WO : ['auf', 'unter', 'in']), o)
   };
   const langCorner = (planned) => { const k = X.pickFresh('sa-lang-last', Object.keys(LANG), [planned || 'quatsch'], P.prog().cycle || P.prog().lesson > 1 ? 1 : 0)[0]; return [LANG[k], LANG[k]]; };
