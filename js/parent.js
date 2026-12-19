@@ -100,7 +100,7 @@ ${soundsHtml(d)}
       <h2>Озвучка</h2>
       <details class="box"><summary>Все реплики занятия (${Object.keys(SA.A.LINES).length}) — прослушать</summary>
         <p class="muted">Если какая-то реплика звучит неправильно (обрывается, лишние звуки, неверное слово) — запишите её номер или текст (переозвучить можно в следующей сессии с Claude: <code>python3 tools/tts.py --keys …</code>). Пропуск одной реплики занятию не мешает.</p>
-        <table>${Object.entries(SA.A.LINES).map(([k, v], i) => `<tr><td>${i + 1}</td><td><button class="btn light" data-line="${k}">▶</button></td><td>${esc(T.name(v.t))}</td><td>${esc(v.text)}</td></tr>`).join('')}</table></details>
+        <table id="pLines"></table></details>
       <h2>Перенос на другое устройство</h2>
       <div class="box">
         <p class="muted">Прогресс хранится отдельно на каждом устройстве. Чтобы продолжить на планшете с того же места, что на телефоне: здесь сохраните прогресс, на другом устройстве откройте этот же раздел и загрузите его. Переносятся уроки, звёзды, яйцо, наклейки, отметки и настройки. Записи голоса Эмили не переносятся.</p>
@@ -139,7 +139,11 @@ ${soundsHtml(d)}
     SA.$('#sQuick').onchange = e => P.setSetting('quick', e.target.checked);
     SA.$('#tBreath').onclick = () => testBreath();
     SA.$('#tCam').onclick = () => testCam();
-    box.querySelectorAll('[data-line]').forEach(b => b.onclick = async () => { if (!SA.A.ctx) SA.A.unlock(); await SA.A.loadSounds([b.dataset.line]); SA.A.say(b.dataset.line, {always: true}).catch(() => {}); });
+    /* таблица всех реплик (≈1700 строк) строится только при раскрытии — иначе раздел на телефоне тормозил при каждом изменении */
+    const tbl = SA.$('#pLines');
+    if (tbl) tbl.parentElement.ontoggle = () => { if (!tbl.parentElement.open || tbl.rows.length) return;
+      tbl.innerHTML = Object.entries(SA.A.LINES).map(([k, v], i) => `<tr><td>${i + 1}</td><td><button class="btn light" data-line="${k}">▶</button></td><td>${esc(T.name(v.t))}</td><td>${esc(v.text)}</td></tr>`).join('');
+      tbl.querySelectorAll('[data-line]').forEach(b => b.onclick = async () => { if (!SA.A.ctx) SA.A.unlock(); await SA.A.loadSounds([b.dataset.line]); SA.A.say(b.dataset.line, {always: true}).catch(() => {}); }); };
   }
   /* ---------- перенос прогресса между устройствами: файл или текст (весь объект 'speech-academy', без записей голоса) ---------- */
   const exportText = () => { const d = P.load(); for (const s of d.sessions) for (const it of s.items || []) delete it.audio;      /* записи голоса остаются на этом устройстве */
