@@ -189,9 +189,9 @@
       const n = Math.max(ws.length, 2), box = put(b, 'left:4%;right:4%;top:30%;height:66%;transform-origin:50% 0;transition:transform .9s ease-in-out');
       const yAt = t => 6 + 50*(1 - Math.pow(2*t - 1, 2));          /* провисающая нитка (доля высоты) */
       put(box, 'inset:0', `<svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;overflow:visible"><path d="M2 ${yAt(0)} ${Array.from({length: 21}, (_, i) => `L${2 + i*4.8} ${yAt(i/20)}`).join(' ')}" fill="none" stroke="#4a3550" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>`);
-      const d = Math.min(15, 84/n);
+      const d = Math.min(17, 94/n);                                  /* бусины крупнее и вплотную — картинку видно и на iPad */
       return {peek: 'left:38%;top:2%;height:26%', async step(w, k, peek){
-        const t = n === 1 ? .5 : (k + .5)/n, bead = put(box, `left:${2 + t*96 - d/2}%;top:${yAt(t)}%;width:${d}%;aspect-ratio:1;margin-top:-${d/5}%;border-radius:50%;background:${COLORS[k % 7]};border:5px solid #4a3550;box-sizing:border-box`, mini(w, 'inset:10%;background:#fff;border-radius:50%;padding:8%;box-sizing:border-box'));
+        const t = n === 1 ? .5 : (k + .5)/n, bead = put(box, `left:${2 + t*96 - d/2}%;top:${yAt(t)}%;width:${d}%;aspect-ratio:1;margin-top:-${d/5}%;border-radius:50%;background:${COLORS[k % 7]};border:5px solid #4a3550;box-sizing:border-box`, mini(w, 'inset:7%;background:#fff;border-radius:50%;padding:5%;box-sizing:border-box'));
         peek.style.opacity = '0'; chime(k);
         await anim(bead, [{transform: `translateX(${-W()*0.9}px) rotate(-360deg)`}, {transform: 'none'}], 700); },
         async finish(){ const bear = put(b, 'left:36%;top:1%;width:28%;aspect-ratio:1;z-index:0', SA.pic('baer'), 'pop'); void bear; await sleep(400); box.style.zIndex = 2; box.style.transform = 'translateY(-14%) scale(.5)'; await sleep(900); A.sfx.sparkle(); SA.starEl(b); await sleep(600); }};

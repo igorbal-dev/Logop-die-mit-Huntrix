@@ -23,9 +23,11 @@
 
   /* ---------- 1. Richtig oder Quatsch? ---------- */
   /* truth: true — Mira называет картинку правильно; false — называет другое слово (случайное); строка — какое слово сказать */
+  /* похожие на вид/по смыслу — «ерундой» друг для друга не называть (стаканчик на картинке и «Glas» — не ерунда) */
+  const LOOKALIKE = {becher: ['glas', 'tasse'], glas: ['becher', 'tasse'], tasse: ['becher', 'glas']};
   X.quatsch = async (word, truth = true) => {
     let said = word;
-    if (truth !== true){ const pool = Object.keys(SA.WORDS || {}).filter(w => w !== word && has('t2_n_' + w) && SA.hasPic(w)); said = typeof truth === 'string' ? truth : pool.length ? SA.pick(pool) : word; }
+    if (truth !== true){ const pool = Object.keys(SA.WORDS || {}).filter(w => w !== word && !(LOOKALIKE[word] || []).includes(w) && has('t2_n_' + w) && SA.hasPic(w)); said = typeof truth === 'string' ? truth : pool.length ? SA.pick(pool) : word; }
     const right = said === word;
     const b = X.board(); topPic(b, pic(word));
     const cards = X.row(b, [SA.pic('ja'), SA.pic('quatsch')], '46%');
