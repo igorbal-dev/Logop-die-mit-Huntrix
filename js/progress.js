@@ -3,11 +3,11 @@
    Урок = 5 упражнений; каждое сделанное упражнение сохраняется сразу (можно продолжить с того же места).
    Урок сделан целиком → часть яйца, открывается следующий урок. Каждое задание внутри упражнения тоже пишется сразу. */
 (function(){
-  const KEY = 'speech-academy';
+  const KEY = 'speech-academy', KEEP = 250;       /* KEEP — сколько последних занятий (станций) хранить целиком ≈ 50 уроков */
   const DEF = {v: 2, settings: {minutes: 15, eggTarget: 2, rewardName: 'Kinder Überraschung', rewardImg: null, breathSens: 1}, egg: {filled: 0, earned: 0},
     prog: {lesson: 1, cycle: 0, done: [false, false, false, false, false], k: 0, kind: 'general', snd: null},
     /* программа по звукам: list — трудные звуки (родитель), st[код] = {stage, log: [{stage, date}]}, next — чей черёд */
-    snd: {list: [], st: {}, next: 0},
+    snd: {list: [], st: {}, next: 0, done: []},          /* done — освоенные звуки (прошли все этапы), в уроки звуков больше не идут */
     /* альбом наклеек: got — имена картинок по порядку получения (повторы — «золотые»), seen — сколько уже показано в альбоме */
     album: {got: [], seen: 0}, sessions: []};
   const P = SA.P = {
@@ -21,7 +21,25 @@
       d.album = Object.assign({}, structuredClone(DEF.album), d.album || {}); if (!Array.isArray(d.album.got)) d.album.got = [];
       return d;
     },
-    save(d){ try { localStorage.setItem(KEY, JSON.stringify(d)); return true; } catch(e){ return false; } },
+    /* память сайта ≈ 5 МБ (и делится с Emily-game на том же адресе), а урок пишет ≈ 5–8 КБ: старые занятия сжимаются,
+       иначе через год-полтора прогресс тихо перестанет сохраняться. Номера занятий не меняются (на них ссылаются записи голоса). */
+    save(d){
+      if (d.sessions.length - (d.packed || 0) > KEEP + 50) P.pack(d, KEEP);
+      try { localStorage.setItem(KEY, JSON.stringify(d)); return true; }
+      catch(e){ try { P.pack(d, 40); localStorage.setItem(KEY, JSON.stringify(d)); return true; } catch(e2){ return false; } }
+    },
+    /* занятия старше последних keep: вместо заданий — итог для паспорта звука (sum) и слова, отмеченные родителем */
+    pack(d, keep){
+      const upto = Math.max(0, d.sessions.length - keep);
+      for (let i = d.packed || 0; i < upto; i++){ const s = d.sessions[i]; if (!s || s.sum) continue;
+        const sum = {taps: 0, tapOk: 0, ok: 0, hard: 0};
+        for (const it of s.items || []){ if (s.snd && (it.snd !== s.snd || it.stage !== s.stage)) continue;
+          if (it.kind === 'tap'){ sum.taps++; if (it.result === 'ok') sum.tapOk++; } else if (it.mark === 'ok') sum.ok++; else if (it.mark === 'hard') sum.hard++; }
+        s.sum = sum;
+        s.items = (s.items || []).filter(it => it.mark && it.id).map(it => ({id: it.id, kind: it.kind, mark: it.mark}));
+      }
+      d.packed = Math.max(d.packed || 0, upto);
+    },
     settings(){ return P.load().settings; },
     setSetting(k, v){ const d = P.load(); d.settings[k] = v; return P.save(d); },
     reset(){ try { localStorage.removeItem(KEY); } catch(e){} },
@@ -33,10 +51,16 @@
     /* родитель выбрал трудные звуки. Если текущий урок ещё не начат — он сразу становится уроком нужного звука */
     setSounds(list){
       const d = P.load(); d.snd.list = list.filter(c => SA.SOUNDS[c]);
+      d.snd.done = (d.snd.done || []).filter(c => !d.snd.list.includes(c));     /* родитель вернул освоенный звук в занятия */
       for (const c of d.snd.list) if (!d.snd.st[c]) d.snd.st[c] = {stage: SA.SOUNDS[c].stages[0], log: [{stage: SA.SOUNDS[c].stages[0], date: new Date().toISOString()}]};
       if (!d.prog.done.some(Boolean)){ P._plan(d, true); }
       else if (d.prog.kind === 'sound' && !d.snd.list.includes(d.prog.snd)) d.prog.done = [false, false, false, false, false], P._plan(d, true);
       P.save(d);
+    },
+    master(d, code){
+      d.snd.list = d.snd.list.filter(c => c !== code); d.snd.done = [...new Set([...(d.snd.done || []), code])];
+      const st = d.snd.st[code]; if (st){ st.mastered = new Date().toISOString(); st.log.push({stage: 'mastered', date: st.mastered}); }
+      if (d.prog.kind === 'sound' && d.prog.snd === code && !d.prog.done.some(Boolean)) P._plan(d, true);   /* следующий урок уже был назначен на этот звук */
     },
     setStage(code, stage){ const d = P.load(); const st = d.snd.st[code] = d.snd.st[code] || {log: []}; st.stage = stage; st.log.push({stage, date: new Date().toISOString(), by: 'parent'}); P.save(d); },
     /* какой урок следующий: если есть трудные звуки — два урока звуков, потом один общий (для разнообразия) */
@@ -49,6 +73,7 @@
     sndLessons(code){
       const d = P.load(), by = {};
       d.sessions.forEach(s => { if (s.snd !== code) return; const r = by[s.lid] = by[s.lid] || {lid: s.lid, stage: s.stage, ok: 0, hard: 0, tapOk: 0, taps: 0, date: s.date};
+        if (s.sum){ for (const k of ['ok', 'hard', 'tapOk', 'taps']) r[k] += s.sum[k] || 0; return; }      /* сжатое старое занятие */
         for (const it of s.items){ if (it.snd !== code || it.stage !== s.stage) continue;
           if (it.kind === 'tap'){ r.taps++; if (it.result === 'ok') r.tapOk++; }
           else if (it.mark === 'ok') r.ok++; else if (it.mark === 'hard') r.hard++; } });
@@ -65,6 +90,8 @@
       if (last2.length === 2 && last2.every(pass)){
         const i = S.stages.indexOf(cur);
         if (i < S.stages.length - 1){ const st = d.snd.st[code]; st.stage = S.stages[i + 1]; st.log.push({stage: st.stage, date: new Date().toISOString()}); P.save(d); return st.stage; }
+        /* последний этап («во фразе») пройден — звук освоен: из уроков звуков уходит, в общих уроках повторяется сам */
+        if (d.snd.list.includes(code)){ P.master(d, code); P.save(d); return 'mastered'; }
       }
       return null;
     },

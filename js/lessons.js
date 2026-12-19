@@ -89,8 +89,9 @@
   /* слова, которые родитель отметил «пока трудно» (или давно не повторяли) — для урока-повторения */
   function hardWords(){
     const d = P.load(), cnt = {};
-    for (const s of d.sessions) for (const it of s.items) if (it.mark === 'hard' && /^(wort|spiel):/.test(it.id)) { const w = it.id.split(':')[1]; cnt[w] = (cnt[w] || 0) + 1; }
-    const hard = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 6);
+    /* «трудно» +1, потом «получилось» −1: слово, которое уже получается, из повторения уходит */
+    for (const s of d.sessions) for (const it of s.items) if (it.mark && /^(wort|spiel):/.test(it.id || '')) { const w = it.id.split(':')[1]; cnt[w] = (cnt[w] || 0) + (it.mark === 'hard' ? 1 : -1); }
+    const hard = Object.keys(cnt).filter(w => cnt[w] > 0).sort((a, b) => cnt[b] - cnt[a]).slice(0, 6);
     const pool = ['ball', 'mama', 'nase', 'kuh', 'auto', 'teddy', 'maus', 'keks', 'lampe', 'puppe'];
     return [...hard, ...SA.shuffle(pool.filter(w => !hard.includes(w)))].slice(0, 6);
   }

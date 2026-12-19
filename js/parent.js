@@ -33,7 +33,7 @@
 
   function render(){
     const d = P.load(), st = d.settings, box = SA.$('#parent');
-    const sess = d.sessions.slice().reverse();
+    const sess = d.sessions.slice(-60).reverse();          /* последние 60 станций — иначе через полгода раздел будет тормозить */
     const rows = sess.map((s, i) => {
       const marks = s.items.filter(x => x.mark), ok = marks.filter(x => x.mark === 'ok').length, hard = marks.length - ok;
       const taps = s.items.filter(x => x.kind === 'tap'), tapOk = taps.filter(x => x.result === 'ok').length;
@@ -184,7 +184,7 @@ ${soundsHtml(d)}
   }
   /* ---------- трудные звуки и паспорт звука ---------- */
   function soundsHtml(d){
-    const SS = SA.SOUNDS, list = d.snd.list;
+    const SS = SA.SOUNDS, list = d.snd.list, done = d.snd.done || [];
     const ex = {sch: 'Schaf, Fisch', s: 'Sonne, Maus', z: 'Zug, Katze', kg: 'Kuh, Gabel', l: 'Löffel, Ball', r: 'Rose, Rad', ch: 'ich, Milch', fw: 'Fisch, Wolke', td: 'Tisch, Dose'};
     const pass = c => { const S = SS[c], cur = P.sndStage(c), ci = S.stages.indexOf(cur), ls = P.sndLessons(c).slice(-4).reverse();
       const steps = S.stages.map((st, i) => `<span class="stp ${i < ci ? 'ok' : i === ci ? 'cur' : ''}">${i < ci ? '✅' : i === ci ? '▶' : '⬜'} ${esc(SA.STAGE_RU[st])}</span>`).join(' → ');
@@ -195,10 +195,13 @@ ${soundsHtml(d)}
         <button class="btn light" data-stage="${c}:-1">← этап назад</button> <button class="btn light" data-stage="${c}:1">этап вперёд →</button></div>`; };
     return `<h2>Трудные звуки</h2>
       <div class="box"><p>Отметьте звуки, которые Эмили пока говорит неправильно. Уроки будут строиться под них: гимнастика для этого звука → слушаем → звук отдельно → слоги → слова → фраза. Два урока со звуком, потом один общий.</p>
-        <div class="grid">${Object.entries(SS).map(([c, S]) => `<label class="spr"><input type="checkbox" data-snd="${c}" ${list.includes(c) ? 'checked' : ''}> <b>${esc(S.name)}</b> (${esc(S.ru)})<br><span class="muted">${esc(ex[c])}</span></label>`).join('')}</div>
+        <div class="grid">${Object.entries(SS).map(([c, S]) => `<label class="spr"><input type="checkbox" data-snd="${c}" ${list.includes(c) ? 'checked' : ''}> <b>${esc(S.name)}</b> (${esc(S.ru)})${done.includes(c) && !list.includes(c) ? ' ✅ освоен' : ''}<br><span class="muted">${esc(ex[c])}</span></label>`).join('')}</div>
         <button class="btn" id="sSndSave">сохранить звуки</button>
         <p class="muted">Логопед советует начинать с 1–2 звуков (обычно Sch, S, K/G, L), R — последним: у 5-летних он часто ещё не готов.</p></div>
-      ${list.map(pass).join('')}`;
+      ${list.map(pass).join('')}
+      ${done.filter(c => SS[c] && !list.includes(c)).map(c => { const st = d.snd.st[c] || {};
+        return `<div class="box"><b>Звук ${esc(SS[c].name)} (${esc(SS[c].ru)}) — освоен ✅</b>${st.mastered ? ' ' + new Date(st.mastered).toLocaleDateString('ru-RU', {day: 'numeric', month: 'short', year: 'numeric'}) : ''}
+          <p class="muted">Прошёл все этапы до фразы. В уроки звуков больше не ставится, в общих уроках повторяется. Если в обычной речи Эмили снова его путает — поставьте галочку выше и «сохранить звуки»: занятия продолжатся с фразы.</p></div>`; }).join('')}`;
   }
   /* попытки, которые можно послушать и отметить потом (если вас не было рядом) */
   function reviewHtml(d){

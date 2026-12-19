@@ -713,7 +713,8 @@
     while (SA.now() - t0 < 1200){ const k = (SA.now() - t0)/1200; eggBox.innerHTML = SA.eggSVG(before + (to - before)*k, res.target, img); await new Promise(r => requestAnimationFrame(r)); }
     eggBox.innerHTML = SA.eggSVG(to, res.target, img);
     T.body(3, 'point');
-    if (res.stageUp){ A.sfx.sparkle(); SA.starEl(b); await say('t3_level_up'); }
+    if (res.stageUp === 'mastered'){ A.sfx.fanfare(); SA.starEl(b); SA.starEl(b); await say('t3_laut_geschafft'); }
+    else if (res.stageUp){ A.sfx.sparkle(); SA.starEl(b); await say('t3_level_up'); }
     if (res.full){ A.sfx.fanfare(); eggBox.classList.add('wobble'); SA.starEl(b); await say('t3_ei_voll'); SA.P.emptyEgg(); }
     else if (res.target - res.filled === 1) await say('t3_ei_bald');
     else await say('t3_ei');
