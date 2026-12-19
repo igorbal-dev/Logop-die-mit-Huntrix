@@ -33,7 +33,7 @@
   const BUF_MAX = 150, NO = {};
   const fetchRaw = async k => {
     if (A.RAW[k] || NO[k]) return;
-    try { const r = await fetch(SA.ver(`assets/snd/${k}.mp3`)); if (!r.ok){ NO[k] = 1; return; } A.RAW[k] = await r.arrayBuffer(); } catch(e){}
+    try { const r = await fetch(SA.ver(`assets/snd/${k}.mp3`)); if (!r.ok){ if (r.status === 404) NO[k] = 1; return; } A.RAW[k] = await r.arrayBuffer(); } catch(e){}   /* 503 и обрыв сети — не навсегда: докачается при проигрывании */
   };
   A.loadSounds = async (keys) => {
     if (!A.ctx) return;

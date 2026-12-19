@@ -193,7 +193,8 @@
   /* ---------- 8а. Кто как говорит: Wer macht Wau, wau? (19.12) ----------
      Mira говорит звук животного по-немецки, Эмили находит животное; русская подсказка — русским звукоподражанием
      («гав-гав»), которое она знает; после ответа — образец фразы с артиклем («Der Hund macht Wau, wau!»). */
-  X.TIERE = ['hund', 'katze', 'kuh', 'schaf', 'frosch', 'hahn', 'esel', 'schwein', 'vogel', 'biene', 'gans'].filter(w => SA.hasPic(w));
+  const TIERE = ['hund', 'katze', 'kuh', 'schaf', 'frosch', 'hahn', 'esel', 'schwein', 'vogel', 'biene', 'gans'];
+  Object.defineProperty(X, 'TIERE', {get: () => TIERE.filter(w => SA.hasPic(w))});     /* в момент задания: картинки pics3/pics4 подключаются позже этого файла */
   X.tierlaut = async (right, wrongs) => {
     const order = SA.shuffle([right, ...wrongs]);
     const b = X.board(), cards = X.row(b, order.map(w => SA.pic(w)));
@@ -211,7 +212,8 @@
   };
 
   /* ---------- 8б. Groß oder klein? (19.12) — одна и та же картинка большая и маленькая; «Wo ist der kleine Ball?» ---------- */
-  X.GROSS = ['ball', 'hund', 'katze', 'haus', 'auto', 'baum', 'apfel', 'fisch', 'teddy', 'maus', 'elefant', 'stern'].filter(w => inW(w) && (SA.hasPic(w) || w === 'stern'));
+  const GROSS = ['ball', 'hund', 'katze', 'haus', 'auto', 'baum', 'apfel', 'fisch', 'teddy', 'maus', 'elefant', 'stern'];
+  Object.defineProperty(X, 'GROSS', {get: () => GROSS.filter(w => inW(w) && (SA.hasPic(w) || w === 'stern'))});
   let lastGross = null;
   X.grossRandom = () => { const w = lastGross = SA.pick(X.GROSS.filter(x => x !== lastGross)); return X.gross(w); };
   X.gross = async (word, big = Math.random() < 0.5) => {
